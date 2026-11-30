@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-11-30T00:15:03.078689+00:00",
+  "stazeno": "2026-11-30T22:34:02.258688+00:00",
   "terminy": [
     {
       "akce_id": 11850,
@@ -5499,6 +5499,38 @@
       "zdarma": false
     },
     {
+      "akce_id": 12047,
+      "cena": 0,
+      "cena_pozn": "Vstup volný, platí se jen za jídlo a pití.",
+      "id": 21974,
+      "konec": "2026-12-05T20:00:00",
+      "misto": "Earnest café, kitchen, catering",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Tovačovského 2828"
+      },
+      "misto_gps": [
+        49.298196,
+        17.399044
+      ],
+      "misto_web": "http://www.earnest.cz",
+      "nazev": "Zabijačkové hody v Earnestu",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12047.jpg",
+      "perex": "Tradiční zabijačkové speciality a polévka přímo z kotle. Maso z rodinné farmy Sedlářových z Cvrčovic.",
+      "poznamka": "Vaříme do vyprodání.",
+      "pro_deti": true,
+      "typ": "Jarmarky, trhy a gastro",
+      "typ_id": 15,
+      "upraveno": "2026-11-30T07:05:21",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.earnest.cz/zabijackove-hody",
+      "youtube": "",
+      "zacatek": "2026-12-05T11:00:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 11912,
       "cena": 250,
       "cena_pozn": "Běh pro děti bez startovného",
@@ -5625,7 +5657,7 @@
       "pro_deti": false,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-11-19T09:34:57",
+      "upraveno": "2026-11-30T16:36:29",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/silena-noc-2",
@@ -6195,7 +6227,7 @@
       "pro_deti": false,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-11-19T09:34:57",
+      "upraveno": "2026-11-30T16:36:29",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/silena-noc-2",
@@ -6480,6 +6512,38 @@
       "web": "",
       "youtube": "",
       "zacatek": "2026-12-12T10:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12048,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 21975,
+      "konec": "2026-12-13T21:00:00",
+      "misto": "Sokolský dům Kroměříž",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "1.máje 214"
+      },
+      "misto_gps": [
+        49.296266,
+        17.393215
+      ],
+      "misto_web": "https://tj-sokol-kromeriz.webnode.cz/",
+      "nazev": "MS ve florbale na Sokolce",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12048.jpg",
+      "perex": "Společné sledování MS ve florbale v Kroměřížské Sokolovně. Akce otevřená všem, vstup ZDARMA 2 bloky 12.12. od 15:00 do 21:00 13.12. od 12:30 do 19:00",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Sport",
+      "typ_id": 13,
+      "upraveno": "2026-11-30T07:04:01",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2026-12-12T15:00:00",
       "zdarma": false
     },
     {
@@ -7125,6 +7189,44 @@
       "zdarma": false
     },
     {
+      "akce_id": 12056,
+      "cena": 160,
+      "cena_pozn": "děti: 140 Kč",
+      "id": 21985,
+      "kino": {
+        "format": "dabing | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "Julenissens verksted",
+        "stopaz": "asi 1 hodina a 13 minut"
+      },
+      "konec": "2026-12-18T15:43:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Santova kouzelná dílna (NOR 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12056.jpg",
+      "perex": "Animovaný / Rodinný / Muzikál / Dobrodružný / Komedie Režie: Mette Tange, Rasmus A. Sivertsen Hrají: Hennie Vanay-Almaas, Jan Gunnar Røise, Lene Kongsvik Johansen, Gisken Armand a další",
+      "poznamka": "dabing",
+      "pro_deti": true,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-11-30T16:35:49",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/santova-kouzelna-dilna",
+      "youtube": "5UTKlmEG4Q4",
+      "zacatek": "2026-12-18T14:30:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 12016,
       "cena": 180,
       "cena_pozn": "",
@@ -7319,6 +7421,44 @@
       "zdarma": false
     },
     {
+      "akce_id": 12023,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 21986,
+      "kino": {
+        "format": "titulky | 2D",
+        "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
+        "puvodni_nazev": "Violent Night 2",
+        "stopaz": "asi 1 hodina a 50 minut"
+      },
+      "konec": "2026-12-19T22:20:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Šílená noc 2 (USA 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12023.jpg",
+      "perex": "Akční / Komedie / Thriller Režie: Tommy Wirkola Hrají: David Harbour, Kristen Bell, Jared Harris, Joe Pantoliano, Daniela Melchior, Andrew Bachelor a další",
+      "poznamka": "titulky",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-11-30T16:36:29",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/silena-noc-2",
+      "youtube": "0Avn2QAxyMc",
+      "zacatek": "2026-12-19T20:30:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 10986,
       "cena": 70,
       "cena_pozn": "Děti do 150 cm, držitelé ZTP a ZTP/P ZDARMA",
@@ -7377,6 +7517,44 @@
       "web": "https://www.detskysvetkromeriz.cz/akce/2026-12-20-ctvrta-adventni-nedele",
       "youtube": "",
       "zacatek": "2026-12-20T13:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12057,
+      "cena": 160,
+      "cena_pozn": "děti: 140 Kč",
+      "id": 21987,
+      "kino": {
+        "format": "dabing | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "The Angry Birds Movie 3",
+        "stopaz": "asi 1 hodina a 36 minut"
+      },
+      "konec": "2026-12-20T15:36:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Angry Birds ve filmu 3 (USA 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12057.jpg",
+      "perex": "Animovaný / Komedie / Dobrodružný Režie: John Rice Hrají: Jason Sudeikis, Josh Gad, Emma Myers, Lily James, Danny McBride, Keke Palmer a další",
+      "poznamka": "dabing, předpremiéra",
+      "pro_deti": true,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-11-30T16:37:34",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
+      "youtube": "vgj9TYn26I4",
+      "zacatek": "2026-12-20T14:00:00",
       "zdarma": false
     },
     {
@@ -7592,6 +7770,82 @@
       "zdarma": false
     },
     {
+      "akce_id": 12057,
+      "cena": 160,
+      "cena_pozn": "děti: 140 Kč",
+      "id": 21988,
+      "kino": {
+        "format": "dabing | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "The Angry Birds Movie 3",
+        "stopaz": "asi 1 hodina a 36 minut"
+      },
+      "konec": "2026-12-23T15:36:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Angry Birds ve filmu 3 (USA 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12057.jpg",
+      "perex": "Animovaný / Komedie / Dobrodružný Režie: John Rice Hrají: Jason Sudeikis, Josh Gad, Emma Myers, Lily James, Danny McBride, Keke Palmer a další",
+      "poznamka": "dabing",
+      "pro_deti": true,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-11-30T16:37:34",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
+      "youtube": "vgj9TYn26I4",
+      "zacatek": "2026-12-23T14:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12049,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 21976,
+      "kino": {
+        "format": "dabing | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "Jumanji: Open World",
+        "stopaz": "asi 2 hodiny a 1 minuta"
+      },
+      "konec": "2026-12-23T18:31:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Jumanji: Velký útěk (USA 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12049.jpg",
+      "perex": "Akční / Dobrodružný / Komedie / Fantasy Režie: Jake Kasdan Hrají: Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Awkwafina, Nick Jonas a další",
+      "poznamka": "dabing, předpremiéra",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-11-30T14:29:07",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/jumanji-velky-utek",
+      "youtube": "8KuFi3_jr3M",
+      "zacatek": "2026-12-23T16:30:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 12015,
       "cena": 180,
       "cena_pozn": "3D: 190 Kč",
@@ -7686,6 +7940,44 @@
       "zdarma": false
     },
     {
+      "akce_id": 12057,
+      "cena": 160,
+      "cena_pozn": "děti: 140 Kč",
+      "id": 21989,
+      "kino": {
+        "format": "dabing | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "The Angry Birds Movie 3",
+        "stopaz": "asi 1 hodina a 36 minut"
+      },
+      "konec": "2026-12-27T16:06:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Angry Birds ve filmu 3 (USA 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12057.jpg",
+      "perex": "Animovaný / Komedie / Dobrodružný Režie: John Rice Hrají: Jason Sudeikis, Josh Gad, Emma Myers, Lily James, Danny McBride, Keke Palmer a další",
+      "poznamka": "dabing",
+      "pro_deti": true,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-11-30T16:37:34",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
+      "youtube": "vgj9TYn26I4",
+      "zacatek": "2026-12-27T14:30:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 12035,
       "cena": 0,
       "cena_pozn": "Vstupné dobrovolné.",
@@ -7715,6 +8007,44 @@
       "web": "",
       "youtube": "",
       "zacatek": "2026-12-27T16:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12049,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 21977,
+      "kino": {
+        "format": "dabing | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "Jumanji: Open World",
+        "stopaz": "asi 2 hodiny a 1 minuta"
+      },
+      "konec": "2026-12-27T19:01:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Jumanji: Velký útěk (USA 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12049.jpg",
+      "perex": "Akční / Dobrodružný / Komedie / Fantasy Režie: Jake Kasdan Hrají: Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Awkwafina, Nick Jonas a další",
+      "poznamka": "dabing",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-11-30T14:29:07",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/jumanji-velky-utek",
+      "youtube": "8KuFi3_jr3M",
+      "zacatek": "2026-12-27T17:00:00",
       "zdarma": false
     },
     {
@@ -7822,6 +8152,44 @@
       "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
       "youtube": "gVndBKAeoYM",
       "zacatek": "2026-12-28T19:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12049,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 21978,
+      "kino": {
+        "format": "dabing | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "Jumanji: Open World",
+        "stopaz": "asi 2 hodiny a 1 minuta"
+      },
+      "konec": "2026-12-29T18:01:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Jumanji: Velký útěk (USA 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12049.jpg",
+      "perex": "Akční / Dobrodružný / Komedie / Fantasy Režie: Jake Kasdan Hrají: Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Awkwafina, Nick Jonas a další",
+      "poznamka": "dabing",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-11-30T14:29:07",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/jumanji-velky-utek",
+      "youtube": "8KuFi3_jr3M",
+      "zacatek": "2026-12-29T16:00:00",
       "zdarma": false
     },
     {

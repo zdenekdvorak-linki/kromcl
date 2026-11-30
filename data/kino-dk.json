@@ -1,4 +1,10 @@
 {
+  "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3": {
+    "format": "dabing | 2D",
+    "pristupnost": "přístupné bez omezení",
+    "puvodni_nazev": "The Angry Birds Movie 3",
+    "stopaz": "asi 1 hodina a 36 minut"
+  },
   "https://www.dk-kromeriz.cz/asterix-a-obelix-kralovstvi-nubie": {
     "format": "dabing | 2D",
     "pristupnost": "přístupné bez omezení",
@@ -173,6 +179,12 @@
     "puvodni_nazev": "How to Rob a Bank",
     "stopaz": "asi 2 hodiny a 3 minuty"
   },
+  "https://www.dk-kromeriz.cz/jumanji-velky-utek": {
+    "format": "dabing | 2D",
+    "pristupnost": "přístupné bez omezení",
+    "puvodni_nazev": "Jumanji: Open World",
+    "stopaz": "asi 2 hodiny a 1 minuta"
+  },
   "https://www.dk-kromeriz.cz/kdyby-se-holubi-promenili-ve-zlato": {
     "format": "česky | 2D",
     "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
@@ -242,6 +254,12 @@
     "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
     "puvodni_nazev": "Sense and Sensibility",
     "stopaz": "asi 2 hodiny a 11 minut"
+  },
+  "https://www.dk-kromeriz.cz/santova-kouzelna-dilna": {
+    "format": "dabing | 2D",
+    "pristupnost": "přístupné bez omezení",
+    "puvodni_nazev": "Julenissens verksted",
+    "stopaz": "asi 1 hodina a 13 minut"
   },
   "https://www.dk-kromeriz.cz/silena-noc-2": {
     "format": "titulky | 2D",
