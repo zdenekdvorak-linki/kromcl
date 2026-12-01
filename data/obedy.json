@@ -1,18 +1,18 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-11-30",
+      "den": "2026-12-01",
       "menu": {
         "jidla": [
           {
-            "alergeny": "1a, 3, 7, 9",
+            "alergeny": "1a, 7, 9",
             "cena": 30,
-            "nazev": "Polévka: Hovězí vývar se svítkem (0,33 l), a zeleninou"
+            "nazev": "Polévka: Rajčatová s bazalkový olejem (0,33 l), a orzo rýží"
           },
           {
-            "alergeny": "7, 9",
+            "alergeny": "1a, 3, 9",
             "cena": 175,
-            "nazev": "Valašská kotleta (150 g), (zapečená s anglickou a zelím), šťouchané brambory"
+            "nazev": "Kuřecí stehno na způsob bažanta (150 g), bramborovo-dýňová roláda"
           },
           {
             "alergeny": "1a, 3, 7",
@@ -43,21 +43,21 @@
         "polevky": [],
         "poznamky": []
       },
-      "stazeno": "2026-11-30T08:31:13+00:00"
+      "stazeno": "2026-12-01T11:50:35+00:00"
     },
     "earnest": {
-      "den": "2026-11-30",
+      "den": "2026-12-01",
       "menu": {
         "jidla": [
           {
-            "alergeny": "1a, 3, 7, 9",
+            "alergeny": "1a, 7, 9",
             "cena": 30,
-            "nazev": "Polévka: Hovězí vývar se svítkem (0,33 l), a zeleninou"
+            "nazev": "Polévka: Rajčatová s bazalkový olejem (0,33 l), a orzo rýží"
           },
           {
-            "alergeny": "7, 9",
+            "alergeny": "1a, 3, 9",
             "cena": 175,
-            "nazev": "Valašská kotleta (150 g), (zapečená s anglickou a zelím), šťouchané brambory"
+            "nazev": "Kuřecí stehno na způsob bažanta (150 g), bramborovo-dýňová roláda"
           },
           {
             "alergeny": "1a, 3, 7",
@@ -88,23 +88,23 @@
         "polevky": [],
         "poznamky": []
       },
-      "stazeno": "2026-11-30T08:31:15+00:00"
+      "stazeno": "2026-12-01T11:50:37+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-11-30",
+      "den": "2026-12-01",
       "menu": {
         "jidla": [
           {
             "cena": 139,
-            "nazev": "Květáková tikka masala s červenou čočkou a koriandrem, bulgur"
+            "nazev": "Těstoviny Alfredo (s máslovo-smetanovou omáčkou s česnekem a sýrem)"
           },
           {
             "cena": 149,
-            "nazev": "Vepřové medailonky na hrášku, jasmínová rýže"
+            "nazev": "Frankfurtská vepřová pečeně, knedlík"
           },
           {
             "cena": 159,
-            "nazev": "Kuřecí filírované prsíčko na zeleném pepři, opékané brambory"
+            "nazev": "Kuřecí rarášci v sýrovém těstíčku, šťouchané brambory s cibulkou, okurek"
           },
           {
             "cena": 199,
@@ -114,20 +114,20 @@
         "polevky": [
           {
             "cena": 20,
-            "nazev": "Valašská kyselice"
+            "nazev": "Karotkový krém"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-11-30T08:31:17+00:00"
+      "stazeno": "2026-12-01T11:50:38+00:00"
     },
     "nova-bohemia": {
-      "den": "2026-11-30",
+      "den": "2026-12-01",
       "menu": {
         "jidla": [
           {
             "cena": 175,
-            "nazev": "M1: Caprese grilovaná kuřecí prsíčka 150g gratinovaná rajčaty a mozzarellou, bazalková omáčka, rýže/hranolky"
+            "nazev": "M1: Bramborák plněný pikantními kuřecími nudličkami 150g, listovým špenátem, slaninou a cibulkou"
           },
           {
             "cena": 180,
@@ -149,47 +149,19 @@
         "polevky": [
           {
             "cena": 35,
-            "nazev": "Brokolicový krém"
+            "nazev": "Vývar se zeleninou a fritátovými nudlemi"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-11-30T08:31:17+00:00"
+      "stazeno": "2026-12-01T11:50:39+00:00"
     },
     "sladovna": {
-      "den": "2026-11-30",
-      "menu": {
-        "jidla": [
-          {
-            "cena": 190,
-            "nazev": "Bramborová lokše plněná trhaným vepřovým masem, nakládané červené zelí, švestková mayo, vídeňská cibulka, silná šťáva (1,3,7,9,10)"
-          },
-          {
-            "cena": 195,
-            "nazev": "Vídeňská hovězí roštěná, jasmínová rýže, nakládaná hořčice a cibulka (1,7,9,10)"
-          },
-          {
-            "cena": 185,
-            "nazev": "Steak z vepřové krkovice, sázené vejce, americké brambory, silná šťáva (3,7)"
-          },
-          {
-            "cena": 180,
-            "nazev": "Kuřecí stripsy, hranolky, chipotle mayo (1,3,7)"
-          }
-        ],
-        "polevky": [
-          {
-            "cena": 35,
-            "nazev": "Hovězí vývar se zeleninou a nudlemi (1,3,9)"
-          }
-        ],
-        "poznamky": [
-          "pondělí 30. listopadu - pátek 4. prosince 2026"
-        ]
-      },
+      "den": "2026-12-01",
+      "menu": {},
       "otisk": "b3bee0cf0b04a577",
       "otisk_od": "2026-11-30",
-      "stazeno": "2026-11-30T08:31:18+00:00"
+      "stazeno": "2026-12-01T11:50:40+00:00"
     }
   }
 }

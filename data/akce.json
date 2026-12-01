@@ -4231,65 +4231,8 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-11-30T22:34:02.258688+00:00",
+  "stazeno": "2026-12-01T11:50:32.860760+00:00",
   "terminy": [
-    {
-      "akce_id": 11850,
-      "cena": 170,
-      "cena_pozn": "dle ceníku Arcibiskupského zámku",
-      "id": 21709,
-      "konec": "2026-11-30T23:45:00",
-      "misto": "Arcibiskupský zámek Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Sněmovní náměstí 1"
-      },
-      "misto_gps": [
-        49.300236,
-        17.393244
-      ],
-      "misto_web": "http://www.zamek-kromeriz.cz",
-      "nazev": "Fotografická výstava - Sklo ve věži",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11850.jpg",
-      "perex": "Fotografická výstava žáků výtvarného oboru ZUŠ Kroměříž - Sklo ve věži",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-09-30T10:40:29",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-09-15T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11778,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21615,
-      "konec": "2026-11-30T17:00:00",
-      "misto": "",
-      "misto_adresa": {},
-      "misto_gps": [],
-      "misto_web": "",
-      "nazev": "Kroměříž. Stavební a architektonický vývoj města od 13. do poloviny 17. století",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11778.jpg",
-      "perex": "Výstava přibližuje podobu města ve středověku a raném novověku, tedy před jeho zásadními barokními proměnami. Prostřednictvím výsledků odborných průzkumů, historických pramenů, plánů, vedut a rekonstrukcí představuje vývoj městské struktury i nejvýznamnějších staveb Kroměříže.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-09-14T07:35:48",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-10-01T08:00:00",
-      "zdarma": false
-    },
     {
       "akce_id": 11116,
       "cena": 80,
@@ -4451,70 +4394,6 @@
       "zdarma": false
     },
     {
-      "akce_id": 11860,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21729,
-      "konec": "2026-11-30T18:00:00",
-      "misto": "Knihovna Kroměřížska",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Slovanské náměstí 3920"
-      },
-      "misto_gps": [
-        49.292074,
-        17.395305
-      ],
-      "misto_web": "http://www.knihkm.cz/",
-      "nazev": "Dopisy z vězení – výstava ukázek dopisů nespravedlivě odsouzených komunistickým režimem",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11860.jpg",
-      "perex": "Výstava představuje několik dopisů, na které blízcí nespravedlivě odsouzených v napětí čekali, a díky kterým s nimi mohli v těžkých dobách zůstat alespoň v omezeném kontaktu.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-10-06T08:51:07",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "https://www.knihkm.cz/kalendar-akci.html",
-      "youtube": "",
-      "zacatek": "2026-11-02T09:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11861,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21730,
-      "konec": "2026-11-30T18:00:00",
-      "misto": "Knihovna Kroměřížska",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Slovanské náměstí 3920"
-      },
-      "misto_gps": [
-        49.292074,
-        17.395305
-      ],
-      "misto_web": "http://www.knihkm.cz/",
-      "nazev": "Jizvy – výstava k roku 1989",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11861.jpg",
-      "perex": "Interaktivní výstava Jizvy dává prostor vzpomínkám, které se v souvislosti s rozkladem komunistického režimu obvykle neobjevují. Vzpomínkám na to, jak se systém křečovitě snažil udržet u moci všemi možnými způsoby - údery obušků, ponižováním nebo vyhrožováním.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-10-06T08:50:42",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "https://www.knihkm.cz/kalendar-akci.html",
-      "youtube": "",
-      "zacatek": "2026-11-02T09:00:00",
-      "zdarma": false
-    },
-    {
       "akce_id": 11842,
       "cena": 0,
       "cena_pozn": "",
@@ -4608,76 +4487,6 @@
       "web": "https://www.dk-kromeriz.cz/stastne-a-vesele-2026",
       "youtube": "",
       "zacatek": "2026-11-29T10:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 10514,
-      "cena": 100,
-      "cena_pozn": "",
-      "id": 21769,
-      "konec": "2026-11-30T18:30:00",
-      "misto": "Klubíčko Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Albertova 4062"
-      },
-      "misto_gps": [
-        49.290614,
-        17.385099
-      ],
-      "misto_web": "http://www.klubickokm.cz/",
-      "nazev": "Beseda: Jak mluvit, aby druhé srdce lásku nejen slyšelo, ale i cítilo?",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/10514.jpg",
-      "perex": "Beseda pro všechny, kteří chtějí o svůj vztah pečovat nebo v něm znovu nacházet blízkost.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Přednášky a besedy",
-      "typ_id": 12,
-      "upraveno": "2026-10-11T20:11:06",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.klubickokm.cz",
-      "youtube": "",
-      "zacatek": "2026-11-30T16:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11931,
-      "cena": 160,
-      "cena_pozn": "",
-      "id": 21859,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "puvodni_nazev": "You Can See Everything",
-        "stopaz": "asi 2 hodiny a 54 minut"
-      },
-      "konec": "2026-11-30T20:54:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Uvidíš všechno (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11931.jpg",
-      "perex": "Dokumentární Režie: Nathan Fielder, Lance Oppenheim Hrají: Elizabeth Holmes, Nathan Fielder, Amanda Seyfried",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-05T18:28:05",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/uvidis-vsechno",
-      "youtube": "9Mp0KI0BItI",
-      "zacatek": "2026-11-30T18:00:00",
       "zdarma": false
     },
     {
@@ -7218,7 +7027,7 @@
       "pro_deti": true,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-11-30T16:35:49",
+      "upraveno": "2026-12-01T07:29:50",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/santova-kouzelna-dilna",
@@ -7549,7 +7358,7 @@
       "pro_deti": true,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-11-30T16:37:34",
+      "upraveno": "2026-12-01T07:29:40",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
@@ -7799,7 +7608,7 @@
       "pro_deti": true,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-11-30T16:37:34",
+      "upraveno": "2026-12-01T07:29:40",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
@@ -7969,7 +7778,7 @@
       "pro_deti": true,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-11-30T16:37:34",
+      "upraveno": "2026-12-01T07:29:40",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
@@ -8302,6 +8111,38 @@
       "web": "https://www.dk-kromeriz.cz/duna-cast-treti",
       "youtube": "jNcdoqcOdgk",
       "zacatek": "2026-12-30T19:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11985,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 21888,
+      "konec": "2026-12-31T20:00:00",
+      "misto": "Hanácké náměstí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Hanácké náměstí"
+      },
+      "misto_gps": [
+        49.293428,
+        17.389753
+      ],
+      "misto_web": "",
+      "nazev": "Silvestr 2026",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11985.jpg",
+      "perex": "Silvestrovský program s laser show a kapelou Polygon.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Zábava",
+      "typ_id": 14,
+      "upraveno": "2026-11-11T10:41:42",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/silvestr-2026",
+      "youtube": "",
+      "zacatek": "2026-12-31T18:00:00",
       "zdarma": false
     }
   ],
