@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-01T11:50:32.860760+00:00",
+  "stazeno": "2026-12-02T10:52:33.392789+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4551,102 +4551,6 @@
       "web": "",
       "youtube": "",
       "zacatek": "2026-12-01T09:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11956,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21851,
-      "konec": "2026-12-01T17:00:00",
-      "misto": "Knihovna Kroměřížska",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Slovanské náměstí 3920"
-      },
-      "misto_gps": [
-        49.292074,
-        17.395305
-      ],
-      "misto_web": "http://www.knihkm.cz/",
-      "nazev": "Peníze v době digitální",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11956.jpg",
-      "perex": "Jak AI, technologie a udržitelnost mění finance? Přednáška Ondřeje Mikulčíka z Czech Wealthtech Association.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Přednášky a besedy",
-      "typ_id": 12,
-      "upraveno": "2026-11-05T10:58:56",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.knihkm.cz/kalendar-akci.html",
-      "youtube": "",
-      "zacatek": "2026-12-01T17:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11963,
-      "cena": 0,
-      "cena_pozn": "Vstupné dobrovolné",
-      "id": 21861,
-      "konec": "2026-12-01T20:15:00",
-      "misto": "Konzervatoř P. J. Vejvanovského",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Pilařova 7/1"
-      },
-      "misto_gps": [
-        49.298036,
-        17.390947
-      ],
-      "misto_web": "https://www.konzkm.cz",
-      "nazev": "Klavírní duo Eliška Novotná/Lukáš Michel",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11963.jpg",
-      "perex": "Dva vynikající klavíristé a zároveň pedagogové ostravské Fakulty umění Eliška Novotná a Lukáš Michel Vám zahrají na koncertě v aule Konzervatoře P. J. Vejvanovského program ze skladeb Antonína Dvořáka a Antonína Tučapského.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-11-09T07:07:04",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.konzkm.cz",
-      "youtube": "",
-      "zacatek": "2026-12-01T19:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12019,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21941,
-      "konec": "2026-12-01T21:00:00",
-      "misto": "Konzervatoř P. J. Vejvanovského",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Pilařova 7/1"
-      },
-      "misto_gps": [
-        49.298036,
-        17.390947
-      ],
-      "misto_web": "https://www.konzkm.cz",
-      "nazev": "Koncert - klavírní duo",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12019.jpg",
-      "perex": "komorní koncert konzervatoře klavírní duo Eliška Novotná a Lukáš Michel 1.12.2026 v 19:00",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-11-18T14:43:03",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-01T19:00:00",
       "zdarma": false
     },
     {
