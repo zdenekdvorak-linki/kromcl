@@ -1,0 +1,50 @@
+{
+  "body": [
+    "Tohle je fr W. Čtvrtý Háčkovací maraton v Kroměříži pokořil všechny dosavadní ročníky. Lidi na konci odevzdali bezmála tisíc věcí uháčkovaných vlastníma rukama: postavičky, zvířátka, čepičky, ponožky a další doplňky. Část vznikla přímo na akci, zbytek si háčkaři dovezli hotový z domu. Háčkovalo se čtyřiadvacet hodin bez přestávky.",
+    "Zapojilo se 114 lidí. V partě samých žen háčkoval i jeden chlap, +1000 aura. Přímo na místě vzniklo 506 hraček. K nim přibylo 20 párů ponožek, 10 čepiček pro miminka a 10 dalších doplňků. Z domu lidi přivezli 255 hraček. Dorazilo i 70 párů ponožek a 72 čepiček pro miminka. Navrch ještě 40 kousků typu šátek, šála nebo pléd.",
+    "Highlight letošního ročníku je klokan, co měří zhruba 70 centimetrů. Mezi nejmenšími hračkami vládly chobotničky. Jedna háčkařka si to namířila přes celou republiku z Ostrohu nad Ohří, který je od Kroměříže 400 kilometrů. To je built different. Další háčkaři přijeli i ze Slovenska.",
+    "Hračky rozdá Kroměřížská nemocnice hlavně dětem na dětském oddělení a v porodnici. Dostanou je i dlouhodobě ležící pacienti na oddělení ošetřovatelské péče. Část míří k Zdravotnické záchranné službě Zlínského kraje. Místostarostka Vladimíra Vondráčková si přeje, aby hračky pomohly lidem v nemocnici zvládnout strach a samotu, a háčkařům poděkovala. Akci připravilo Zdravé město Kroměříž s Pavlou Škorníkovou, která maraton vymyslela. Hudbu obstaraly děti ze školek, konzervatoře a zušky i místní kapely. Tohle je přesně ten druh rekordu, co chceš vidět padat každý rok."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 5,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.586,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-03T13:29:53.706859+00:00"
+  },
+  "headline": "Háčkovací maraton ate and left no crumbs: skoro tisíc kousků jde do nemocnice",
+  "id": "mesto-kromeriz:5cdda9807c125fa7",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-02T11:16:05+01:00",
+  "rewritten_at": "2026-12-03T13:29:53.706899+00:00",
+  "sensitivity": "volny",
+  "slug": "hackovaci-maraton-ate-and-left-no-crumbs-skoro-tisic-kousku-jde-do-nemocnice",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "akce",
+    "lidé"
+  ],
+  "tldr": [
+    {
+      "emoji": "🧶🏆",
+      "label": "New Record",
+      "text": "Čtvrtý Háčkovací maraton v Kroměříži přepsal rekordy v počtu lidí i výrobků."
+    },
+    {
+      "emoji": "🏥🧸",
+      "label": "Hospital Drop",
+      "text": "Bezmála tisíc háčkovaných kousků dostane Kroměřížská nemocnice a část i záchranka Zlínského kraje."
+    },
+    {
+      "emoji": "🦘",
+      "label": "Big Boss",
+      "text": "Největší výtvor je klokan zhruba 70 centimetrů vysoký."
+    }
+  ]
+}

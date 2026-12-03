@@ -1,0 +1,51 @@
+{
+  "body": [
+    "Tvoje město má víc aury, než si připouštíš. Klub UNESCO Kroměříž letos slaví 35 let. Parta jeho členů a fanoušků to oslavila prohlídkou Arcibiskupského zámku. Pak se přesunuli do Muzea Kroměřížska a probírali, co bylo a co čeká zámek, Podzámeckou i Květnou zahradu. Starosta Tomáš Opatrný k tomu poznamenal, že místní tu světovost často přehlížejí, a poděkoval každému, kdo se o památky stará.",
+    "Klub vznikl v září 1991 s jasným cílem dostat kroměřížské památky mezi ty světové, připomněla předsedkyně Michaela Šojdrová. Ten achievement odemkli v prosinci 1998. Tehdy se zámek i obě zahrady ocitly na Seznamu světového kulturního a přírodního dědictví UNESCO. Ředitel Územní památkové správy NPÚ Petr Šubík ocenil, že lidi z klubu to tehdy nevzdali a dotlačili až do cíle.",
+    "Glow-up nebyl zadarmo. Projekt Národního centra zahradní kultury vyšel zhruba na 337 milionů korun. Hotový byl v roce 2014 a patřila k němu obnova Květné zahrady. Velká obnova Arcibiskupského zámku pak spolkla kolem čtvrt miliardy. Skončila v roce 2024 a opravila i Mlýnskou bránu a vodní systém Podzámecké zahrady.",
+    "Teď kdo to platí. Arcibiskupství olomoucké převzalo zámek a Podzámeckou zahradu od státu v roce 2020. Podle arcibiskupa Josefa Nuzíka do nich dalo ze svého a z darů asi 80 milionů. Město letos pustilo 3 miliony na provoz a údržbu Podzámecké zahrady. Přispívá i Zlínský kraj, majitel Maxmiliánova dvora, a podle radního Ivana Lásky by bylo ostudné se nestarat. Tolik majitelů a táhnou za jeden provaz? Green flag jak hrom."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 6,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.616,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-03T13:26:36.716687+00:00"
+  },
+  "headline": "Klub UNESCO slaví 35 let a zámek se zahradami pořád jede s aurou světové ligy",
+  "id": "mesto-kromeriz:0dd11af7b58fd0e3",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-03T08:59:57+01:00",
+  "rewritten_at": "2026-12-03T13:26:36.716739+00:00",
+  "sensitivity": "volny",
+  "slug": "klub-unesco-slavi-35-let-a-zamek-se-zahradami-porad-jede-s-aurou-svetove-ligy",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "kultura",
+    "peníze",
+    "lidé"
+  ],
+  "tldr": [
+    {
+      "emoji": "🎂🏰",
+      "label": "Birthday Mode",
+      "text": "Klub UNESCO Kroměříž letos oslavil 35 let fungování."
+    },
+    {
+      "emoji": "💸",
+      "label": "Big Money",
+      "text": "Od zápisu na seznam UNESCO šly do zámku a zahrad stovky milionů korun."
+    },
+    {
+      "emoji": "🎻🌳",
+      "label": "Fan Club",
+      "text": "Klub má zhruba 130 členů a pomáhá chystat festival Hudba v zahradách a zámku."
+    }
+  ]
+}

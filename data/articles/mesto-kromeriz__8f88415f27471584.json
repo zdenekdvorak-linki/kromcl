@@ -1,0 +1,51 @@
+{
+  "body": [
+    "Bruh, tohle je fakt o tobě. Na středních školách v Kroměříži je zhruba 3500 studentů. Po maturitě většina vyrazí studovat nebo makat jinam a zpátky se vrátí jen pár lidí. Místostarosta Pavel Motyčka z toho udělal main quest radnice. Chce ti ukázat, že práce je i tady ve městě a v okolí, a chce ti pomoct s výběrem povolání.",
+    "Plán už má i papír. Memorandum na podporu školství na Kroměřížsku zatím podepsalo 10 významných zaměstnavatelů. Spolu s obcemi mají firmy podporovat kariérní poradenství a víc propojit střední školy s konkrétními podniky. Pro tebe to znamená šanci zjistit, kde se dá pracovat, ještě než si zabalíš kufr. Green flag.",
+    "Renata Brázdilová, předsedkyně Krajské hospodářské komory Zlínského kraje, přinesla firmám nabídku. Školáci se můžou podívat na exkurze přímo k zaměstnavatelům. Komora dotuje praxe pro budoucí kolegy a firmám dává peníze na vzdělávání lidí. Zaměstnanci si můžou vylepšit digitální, manažerské i odborně technické skills. Jako side quest komora radí firmám, pořádá odborné konference a pomáhá jim sdílet zkušenosti.",
+    "Všichni se sešli v zasedačce na radnici. Starosta Tomáš Opatrný tím navázal na grémium podnikatelů z minulého volebního období a chce se se zaměstnavateli z regionu potkávat dál. Firmám taky ukázal hlavní projekty, které město chystá na další 4 roky. Jestli to Kroměříži dá buff, nebo se po maturitě zase všichni vypaří, ukáže až pár dalších ročníků."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 6,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.502,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-03T13:28:40.673658+00:00"
+  },
+  "headline": "Radnice a firmy mají nový main quest: aby ti po škole nezmizela Kroměříž z mapy",
+  "id": "mesto-kromeriz:8f88415f27471584",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-02T13:21:07+01:00",
+  "rewritten_at": "2026-12-03T13:28:40.673704+00:00",
+  "sensitivity": "volny",
+  "slug": "radnice-a-firmy-maji-novy-main-quest-aby-ti-po-skole-nezmizela-kromeriz-z-mapy",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "školství",
+    "lidé",
+    "radnice"
+  ],
+  "tldr": [
+    {
+      "emoji": "🎒➡️",
+      "label": "Brain Drain",
+      "text": "V Kroměříži studuje asi 3500 středoškoláků a většina z nich pak odejde jinam."
+    },
+    {
+      "emoji": "🤝🏭",
+      "label": "Big Deal",
+      "text": "K Memorandu na podporu školství na Kroměřížsku se zatím přidalo 10 významných zaměstnavatelů."
+    },
+    {
+      "emoji": "🧑‍🏭💸",
+      "label": "Free Stuff",
+      "text": "Krajská hospodářská komora nabízí exkurze ve firmách a praxe, které sama dotuje."
+    }
+  ]
+}

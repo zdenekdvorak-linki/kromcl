@@ -1,0 +1,50 @@
+{
+  "body": [
+    "Tohle tankování mělo lowkey jiný konec, než by čekal kdokoliv. Kroměřížští strážníci v těchto dnech zastavili řidičku, která v noci dojela na benzinku, natankovala a zase odfrčela. Hlídka si všimla, že žena po cestě k pokladně několikrát zavrávorala, a to pro ni byl jasný red flag.",
+    "Jakmile se auto rozjelo, strážníci pustili majáky a vyrazili za ním. Po zastavení si řekli o doklady. Šéf strážníků Libor Kubiš popsal, že žena měla potíže s výslovností a z dechu z ní byl silně cítit alkohol. Podezření tak sedělo hned na první dobrou, no cap.",
+    "Dechovka pak u 36leté ženy ukázala legit víc než 2 promile. Podle Kubiše měla hned po ruce vysvětlení: před cestou víno, k tomu ústní voda. Na pumpu se prý stavila jen doplnit nádrž, ať se s tím ráno nemusí zdržovat.",
+    "Protože jde o podezření z trestného činu ohrožení pod vlivem návykové látky, zavolali strážníci na místo Policii ČR. Ta si celou věc převzala a vyšetřuje ji dál. Víno a volant prostě dohromady nejdou, period."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 7,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.524,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-03T13:28:11.631140+00:00"
+  },
+  "headline": "Noční tankování skončilo L: strážníci naměřili řidičce přes 2 promile",
+  "id": "mesto-kromeriz:62d7a30018ee47db",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-03T08:03:36+01:00",
+  "rewritten_at": "2026-12-03T13:28:11.631175+00:00",
+  "sensitivity": "volny",
+  "slug": "nocni-tankovani-skoncilo-l-straznici-namerili-ridicce-pres-2-promile",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "lidé",
+    "doprava"
+  ],
+  "tldr": [
+    {
+      "emoji": "🌙⛽",
+      "label": "Night Shift",
+      "text": "Strážníci si v noci na benzince všimli ženy, která cestou k pokladně vrávorala."
+    },
+    {
+      "emoji": "🍷📈",
+      "label": "Breath Check",
+      "text": "Dechovka ukázala u 36leté řidičky víc než 2 promile."
+    },
+    {
+      "emoji": "🚓📁",
+      "label": "Case Handover",
+      "text": "Kvůli podezření z trestného činu si případ vzala Policie ČR."
+    }
+  ]
+}

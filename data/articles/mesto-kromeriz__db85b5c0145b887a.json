@@ -1,0 +1,50 @@
+{
+  "body": [
+    "Tohle je aura, kterou si nekoupíš. Kroměřížský sbor dobrovolných hasičů bere v 16. ročníku ankety Dobrovolní hasiči roku 2. místo v rámci celého Česka. Ve druhé kategorii, kde se hodnotí jednotky, dosáhla ta kroměřížská na 4. místo.",
+    "Za nominací je vážná věc. Jednotka zasahovala v noci na 2. ledna u požáru rodinného domu, který skončil tragicky. Jedna parta hasičů dostala muže ven z plamenů a oživovala ho, druhá mezitím krotila oheň, který už přeskakoval na vedlejší dům. Potom hasiči s městem natočili video o požárních hlásičích. Ten malý detektor legit pozná požár hned v začátku, takže máš čas utéct a zavolat pomoc. Právě s tímhle videem sbor vybojoval stříbro. Najdeš ho na webu města Kroměříže.",
+    "Finalisty nejdřív vybrala odborná porota. Koukala na náročnost zásahů i na to, co sbory dlouhodobě dělají pro svoje obce. Pak rozhodovali lidi z celé republiky. Vybírali z 25 sborů. Jednotek bylo ve hře 23. Kroměřížský sbor posbíral 807 hlasů. Jednotka jich dostala 1055. Velitel jednotky Adam Fuksa poslal shoutout všem, kdo hlasovali, a starosta Tomáš Opatrný hasičům gratuloval a poděkoval za práci pro město.",
+    "Kroměřížská jednotka už ve finále dvakrát byla a svou kategorii ovládla v letech 2019 i 2021. Sbor navíc letos slaví 120 let od založení. Přes sto let v akci a pořád mezi nejlepšími v republice? Built different."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 6,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.612,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-03T13:27:10.369078+00:00"
+  },
+  "headline": "Kroměřížští dobráci od hadice berou stříbro v celé republice, +1000 aura",
+  "id": "mesto-kromeriz:db85b5c0145b887a",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-03T08:07:23+01:00",
+  "rewritten_at": "2026-12-03T13:27:10.369119+00:00",
+  "sensitivity": "volny",
+  "slug": "kromerizsti-dobraci-od-hadice-berou-stribro-v-cele-republice-1000-aura",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "lidé",
+    "peníze"
+  ],
+  "tldr": [
+    {
+      "emoji": "🥈🚒",
+      "label": "Silver Medal",
+      "text": "Sbor dobrovolných hasičů z Kroměříže je druhý v celostátní anketě Dobrovolní hasiči roku a jednotka obsadila 4. místo."
+    },
+    {
+      "emoji": "🔥📹",
+      "label": "Smoke Alarm",
+      "text": "Sbor bodoval s videem o požárních hlásičích, které hasiči natočili s městem po nočním požáru domu 2. ledna."
+    },
+    {
+      "emoji": "💰🧯",
+      "label": "Prize Pack",
+      "text": "Kromě věcných cen a poukazů na vybavení si hasiči odnášejí 60 tisíc korun."
+    }
+  ]
+}

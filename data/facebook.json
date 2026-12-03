@@ -1,5 +1,26 @@
 {
-  "fronta": [],
+  "fronta": [
+    {
+      "id": "mesto-kromeriz:0dd11af7b58fd0e3",
+      "zarazeno": "2026-12-03T13:29:56+00:00"
+    },
+    {
+      "id": "mesto-kromeriz:db85b5c0145b887a",
+      "zarazeno": "2026-12-03T13:29:56+00:00"
+    },
+    {
+      "id": "mesto-kromeriz:62d7a30018ee47db",
+      "zarazeno": "2026-12-03T13:29:56+00:00"
+    },
+    {
+      "id": "mesto-kromeriz:8f88415f27471584",
+      "zarazeno": "2026-12-03T13:29:56+00:00"
+    },
+    {
+      "id": "mesto-kromeriz:5cdda9807c125fa7",
+      "zarazeno": "2026-12-03T13:29:56+00:00"
+    }
+  ],
   "odeslane": {
     "ctenar:1d5a940f783e1457": {
       "kdy": "2026-10-26T11:08:30+00:00",
