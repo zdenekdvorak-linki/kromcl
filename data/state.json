@@ -38,6 +38,10 @@
       "duvod": "Věty skoro totožné s oznámením (shoda 0.84)",
       "pocet": 1
     },
+    "mesto-kromeriz:4794b96779386a70": {
+      "duvod": "Doslova převzaté formulace z oznámení",
+      "pocet": 1
+    },
     "mesto-kromeriz:51d5b9d1940b2b8f": {
       "duvod": "Věty skoro totožné s oznámením (shoda 0.76)",
       "pocet": 1
@@ -221,6 +225,7 @@
     "mesto-kromeriz:72dda50e9ac42414",
     "mesto-kromeriz:74caaa625a7c5c36",
     "mesto-kromeriz:78e09dced56b5dc9",
+    "mesto-kromeriz:79b6b05ef675bb9f",
     "mesto-kromeriz:79ca8ae30008ee6f",
     "mesto-kromeriz:7a300644d209ad65",
     "mesto-kromeriz:7a8122a58ba16495",

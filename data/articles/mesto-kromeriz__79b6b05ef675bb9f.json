@@ -1,0 +1,50 @@
+{
+  "body": [
+    "Bruh, je teprve začátek prosince a zastupitelé už sahají na peníze pro celý příští rok. Druhé zasedání startuje ve čtvrtek 10. prosince 2026 v 16:00 v zasedačce na radnici a jedním z bodů je rozpočet Kroměříže na rok 2027. K tomu přibydou rozpočtová opatření pro letošek, tedy patche rozpočtu, který platí teď. Jednání je otevřené pro veřejnost, takže si to můžeš checknout naživo.",
+    "Lowkey nejblíž k běžnému životu má balík kolem dotací. Zastupitelé řeší programy, přes které bude město rozdávat dotace v roce 2027. Ke stolu přijdou i 2 programy pro sociální služby. První míří na služby ve městě obecně, druhý na ty, které spadají do Dočasné sítě sociálních služeb Zlínského kraje. Na řadu přijde taky memorandum o spolupráci s Collegium musicale z. s.",
+    "Pro fanoušky katastru je připravený niche obsah. Město chce zveřejnit, že by prodalo kusy 3 parcel v Kroměříži. Dvě nemovitosti má získat bezúplatným převodem a jeden pozemek přibere v Miňůvkách. Stavba Bytový dům C-Tyršova Kroměříž může dostat výjimku, díky které by nemusela platit za zábor veřejného prostranství.",
+    "Highlight pro ty, kdo vydrží do konce: na programu je Cena města Kroměříže za rok 2026. Zastupitelé dál delegují lidi do představenstva a dozorčí rady firmy Vodovody a kanalizace Kroměříž, a. s., a projdou směrnici o osadních výborech. Upravit chtějí i zřizovací listinu příspěvkovky Sociální služby města Kroměříže a řeší dohodu o narovnání se ZHT Group s.r.o. Rozpočet celého města naživo a bez lístku, to je na čtvrteční odpoledne docela deal."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 7,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.498,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-04T17:59:42.027443+00:00"
+  },
+  "headline": "Rozpočet na 2027 jde k zastupitelům a ty se můžeš přijít podívat, no cap",
+  "id": "mesto-kromeriz:79b6b05ef675bb9f",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-04T10:39:41+01:00",
+  "rewritten_at": "2026-12-04T17:59:42.027481+00:00",
+  "sensitivity": "volny",
+  "slug": "rozpocet-na-2027-jde-k-zastupitelum-a-ty-se-muzes-prijit-podivat-no-cap",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "radnice",
+    "peníze"
+  ],
+  "tldr": [
+    {
+      "emoji": "🏛️🕓",
+      "label": "When And Where",
+      "text": "Ve čtvrtek 10. prosince 2026 v 16:00 se zastupitelé sejdou v zasedačce na radnici a dovnitř může kdokoli."
+    },
+    {
+      "emoji": "💰📊",
+      "label": "Big Money",
+      "text": "Na programu je rozpočet Kroměříže na rok 2027 i úpravy toho letošního."
+    },
+    {
+      "emoji": "🏆📝",
+      "label": "Also Included",
+      "text": "Dál se probírají dotace na rok 2027, peníze pro sociální služby a Cena města Kroměříže za rok 2026."
+    }
+  ]
+}
