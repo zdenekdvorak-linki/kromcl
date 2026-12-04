@@ -4231,8 +4231,72 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-03T13:25:04.629782+00:00",
+  "stazeno": "2026-12-04T08:37:03.694919+00:00",
   "terminy": [
+    {
+      "akce_id": 11895,
+      "cena": 180,
+      "cena_pozn": "snížené vstupné: 140 Kč (mládež, senioři 65+, ZTP, ZTP/P) / 50 Kč (děti 6–17 let)",
+      "id": 21778,
+      "konec": "2026-12-13T23:45:00",
+      "misto": "Květná zahrada",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Generála Svobody 1192"
+      },
+      "misto_gps": [
+        49.297759,
+        17.383352
+      ],
+      "misto_web": "http://www.zamek-kromeriz.cz/zahrady/kvetna-zahrada/",
+      "nazev": "Stavby inspirované středověkou kulturou v památkách zahradního umění v ČR",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11895.jpg",
+      "perex": "Objevte krásu středověké kultury v památkách zahradního umění na území České republiky.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "typ_id": 9,
+      "upraveno": "2026-12-03T17:29:03",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "https://www.kvetnazahrada-kromeriz.cz",
+      "youtube": "",
+      "zacatek": "2026-09-25T00:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11896,
+      "cena": 180,
+      "cena_pozn": "snížené vstupné: 140 Kč (mládež, senioři 65+, ZTP, ZTP/P) / 50 Kč (děti 6–17 let)",
+      "id": 21779,
+      "konec": "2026-12-13T23:45:00",
+      "misto": "Květná zahrada",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Generála Svobody 1192"
+      },
+      "misto_gps": [
+        49.297759,
+        17.383352
+      ],
+      "misto_web": "http://www.zamek-kromeriz.cz/zahrady/kvetna-zahrada/",
+      "nazev": "Vegetační prvky v památkách zahradního umění v ČR",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11896.jpg",
+      "perex": "Výstava obrací pozornost k vegetačním prvkům jako součásti našeho zahradního dědictví.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "typ_id": 9,
+      "upraveno": "2026-12-03T17:27:31",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "https://www.kvetnazahrada-kromeriz.cz",
+      "youtube": "",
+      "zacatek": "2026-09-25T00:00:00",
+      "zdarma": false
+    },
     {
       "akce_id": 11116,
       "cena": 80,
@@ -4522,35 +4586,35 @@
       "zdarma": false
     },
     {
-      "akce_id": 11997,
+      "akce_id": 12059,
       "cena": 0,
       "cena_pozn": "",
-      "id": 21900,
-      "konec": "2026-12-03T18:30:00",
-      "misto": "Muzeum Kroměřížska",
+      "id": 21991,
+      "konec": "2026-12-31T00:00:00",
+      "misto": "Flow yoga studio",
       "misto_adresa": {
         "mesto": "Kroměříž",
         "psc": "767 01",
-        "ulice": "Velké náměstí 38"
+        "ulice": "Ztracená 68"
       },
       "misto_gps": [
-        49.299106,
-        17.392644
+        49.299527,
+        17.39467
       ],
-      "misto_web": "http://www.muzeum-km.cz/",
-      "nazev": "Aktuality z kroměřížských památek UNESCO",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11997.jpg",
-      "perex": "Přednáška z cyklu Zahradní kultura v souvislostech přiblíží aktuální dění v kroměřížských zahradách a zámku. Přednáškou provede Michaela Šojdrová, site manažerka památky světového dědictví UNESCO Zahrady a zámek v Kroměříži a členka Klubu UNESCO Kroměříž.",
+      "misto_web": "https://www.flow-yoga.cz",
+      "nazev": "JÓGA NA ZKOUŠKU ve FLOW YOGA STUDIU",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12059.jpg",
+      "perex": "první návštěva zdarma",
       "poznamka": "",
       "pro_deti": false,
-      "typ": "Přednášky a besedy",
-      "typ_id": 12,
-      "upraveno": "2026-11-13T15:28:11",
-      "vicedenni": false,
+      "typ": "Sport",
+      "typ_id": 13,
+      "upraveno": "2026-12-04T07:05:17",
+      "vicedenni": true,
       "vstupenky": "",
-      "web": "https://www.muzeum-km.cz",
+      "web": "https://www.flow-yoga.cz",
       "youtube": "",
-      "zacatek": "2026-12-03T17:00:00",
+      "zacatek": "2026-12-03T00:00:00",
       "zdarma": false
     },
     {
@@ -4583,172 +4647,6 @@
       "web": "https://www.dk-kromeriz.cz/dialog",
       "youtube": "",
       "zacatek": "2026-12-03T17:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11955,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21850,
-      "konec": "2026-12-03T18:30:00",
-      "misto": "Knihovna Kroměřížska",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Slovanské náměstí 3920"
-      },
-      "misto_gps": [
-        49.292074,
-        17.395305
-      ],
-      "misto_web": "http://www.knihkm.cz/",
-      "nazev": "Jaképak soužití, sakra!",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11955.jpg",
-      "perex": "Promítání filmu.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-05T10:58:47",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.knihkm.cz/kalendar-akci.html",
-      "youtube": "",
-      "zacatek": "2026-12-03T17:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11957,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21852,
-      "konec": "2026-12-03T19:00:00",
-      "misto": "Kostel Nanebevzetí Panny Marie",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Riegrovo náměstí 165"
-      },
-      "misto_gps": [
-        49.297705,
-        17.395866
-      ],
-      "misto_web": "http://www.farnostpm.cz/",
-      "nazev": "Benefiční koncert",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11957.jpg",
-      "perex": "Tradiční benefiční koncert Dívčího pěveckého sboru SPgŠ Kroměříž",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-11-06T09:52:56",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://sites.google.com/ped-km.cz/dipsspgskm",
-      "youtube": "",
-      "zacatek": "2026-12-03T18:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 7701,
-      "cena": 150,
-      "cena_pozn": "",
-      "id": 21870,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "puvodni_nazev": "Dune",
-        "stopaz": "asi 2 hodiny a 46 minut"
-      },
-      "konec": "2026-12-03T20:46:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Duna (USA 2021)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/7701.jpg",
-      "perex": "Dobrodružný / Sci-Fi Režie: Denis Villeneuve Hrají: Timothée Chalamet, Rebecca Ferguson, Josh Brolin, Zendaya, Oscar Isaac, Javier Bardem, Dave Bautista a další",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-09T15:50:27",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/duna",
-      "youtube": "7eV7nmHu7Ns",
-      "zacatek": "2026-12-03T18:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11924,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21807,
-      "konec": "2026-12-03T20:00:00",
-      "misto": "Galerie Pekelné sáně",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Malý Val 1512"
-      },
-      "misto_gps": [
-        49.297769,
-        17.389164
-      ],
-      "misto_web": "https://www.pekelnesane.cz",
-      "nazev": "Jan Poupě: Stopy paměti v nekonečnu",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11924.jpg",
-      "perex": "Jan Poupě je jeden z aktuálně vystavujících umělců na 15. výstavním bloku Galerie Pekelné sáně, kde jsou jeho díla nepřehlédnutelnou součástí výstavy Podmínky viditelnosti. Návštěvníky zaujmou především precizním a dokonale technickým ztvárněním malby a nadčasového pojetí odkazujícího na nekonečnost času a prostoru. Jako autor má za sebou řadu výstav a spoluprací v zahraničí, při besedě se ho tedy budeme ptát na cestu, která k těmto jedinečným příležitostem dovedla, na jeho vidění světa a všechny rozměru nekonečného prostoru. Přijďte si jeho vyprávění poslechnout ve čtvrtek 3. 12. 2026 v 18:00 na Malý Val 1552.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Přednášky a besedy",
-      "typ_id": 12,
-      "upraveno": "2026-10-20T06:42:15",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.pekelnesane.cz/ctvrtky/jan-poupe-119",
-      "youtube": "",
-      "zacatek": "2026-12-03T18:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11695,
-      "cena": 150,
-      "cena_pozn": "zahájení předprodeje 17. 8. 2026",
-      "id": 21524,
-      "konec": "2026-12-03T19:30:00",
-      "misto": "Klub Starý pivovar",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Prusinovského 114"
-      },
-      "misto_gps": [
-        49.29772,
-        17.393386
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24802-stary-pivovar",
-      "nazev": "Tomáš Rendl",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11695.jpg",
-      "perex": "Vydejte se na 2700 km dlouhé dobrodružství Japonskem, zemí, jejíž kultura se vyvíjí bez ovlivnění cizími vlivy už od období bohů. Co dnes znamená žít jako Japonec? Jak přemýšlí, pracují a užívají si? To vše detailně prozkoumáme.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Přednášky a besedy",
-      "typ_id": 12,
-      "upraveno": "2026-08-17T08:20:15",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/tomas-rendl",
-      "youtube": "",
-      "zacatek": "2026-12-03T18:00:00",
       "zdarma": false
     },
     {

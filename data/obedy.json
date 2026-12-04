@@ -1,110 +1,30 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-02",
-      "menu": {
-        "jidla": [
-          {
-            "alergeny": "1a, 1b, 9",
-            "cena": 30,
-            "nazev": "Polévka: Hrachová s klobásou (0,33 l), a chlebovými krutony"
-          },
-          {
-            "alergeny": "1a, 7, 9",
-            "cena": 175,
-            "nazev": "Sloppy Joe tortilla (150 g), mleté hovězí maso, čedar, zeleninový salátek"
-          },
-          {
-            "alergeny": "1a, 3, 7",
-            "cena": 185,
-            "nazev": "Bramborovo-batátové nočky (300 g), se smetanovým špenátem, sypané sýrem pecorino"
-          },
-          {
-            "alergeny": "9",
-            "cena": 225,
-            "nazev": "B&B high protein talíř (200 g), Filírovaná krůtí prsa, ragú z podzimní zeleniny, pečené brambory"
-          },
-          {
-            "alergeny": "1a, 3, 7, 10",
-            "cena": 195,
-            "nazev": "Kuřecí řízek (150 g), náš bramborový salát"
-          },
-          {
-            "alergeny": "1a, 3, 7, 10",
-            "cena": 195,
-            "nazev": "Signature B&B burger, hranolky, vepřový smash burger (2x 75 g), uzený sýr, umami mayo, čerstvá a nakládaná zelenina, máslová brioška, hranolky"
-          },
-          {
-            "alergeny": "1a, 3, 7, 10",
-            "cena": 195,
-            "nazev": "Smažený sýr (100 g), petrželkové brambory, zeleninový salátek"
-          }
-        ],
-        "polevky": [],
-        "poznamky": []
-      },
-      "stazeno": "2026-12-02T10:52:35+00:00"
+      "den": "2026-12-04",
+      "menu": {},
+      "stazeno": "2026-12-04T08:37:05+00:00"
     },
     "earnest": {
-      "den": "2026-12-02",
-      "menu": {
-        "jidla": [
-          {
-            "alergeny": "1a, 1b, 9",
-            "cena": 30,
-            "nazev": "Polévka: Hrachová s klobásou (0,33 l), a chlebovými krutony"
-          },
-          {
-            "alergeny": "1a, 7, 9",
-            "cena": 175,
-            "nazev": "Sloppy Joe tortilla (150 g), mleté hovězí maso, čedar, zeleninový salátek"
-          },
-          {
-            "alergeny": "1a, 3, 7",
-            "cena": 185,
-            "nazev": "Bramborovo-batátové nočky (300 g), se smetanovým špenátem, sypané sýrem pecorino"
-          },
-          {
-            "alergeny": "9",
-            "cena": 225,
-            "nazev": "B&B high protein talíř (200 g), Filírovaná krůtí prsa, ragú z podzimní zeleniny, pečené brambory"
-          },
-          {
-            "alergeny": "1a, 3, 7, 10",
-            "cena": 195,
-            "nazev": "Kuřecí řízek (150 g), náš bramborový salát"
-          },
-          {
-            "alergeny": "1a, 3, 7, 10",
-            "cena": 195,
-            "nazev": "Signature B&B burger, hranolky, vepřový smash burger (2x 75 g), uzený sýr, umami mayo, čerstvá a nakládaná zelenina, máslová brioška, hranolky"
-          },
-          {
-            "alergeny": "1a, 3, 7, 10",
-            "cena": 195,
-            "nazev": "Smažený sýr (100 g), petrželkové brambory, zeleninový salátek"
-          }
-        ],
-        "polevky": [],
-        "poznamky": []
-      },
-      "stazeno": "2026-12-02T10:52:37+00:00"
+      "den": "2026-12-04",
+      "menu": {},
+      "stazeno": "2026-12-04T08:37:07+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-02",
+      "den": "2026-12-04",
       "menu": {
         "jidla": [
           {
             "cena": 139,
-            "nazev": "Alpský kynutý knedlík plněný borůvkami, sypaný mákem, vanilkový přeliv"
+            "nazev": "Vepřová játra na slanině, jasmínová rýže"
           },
           {
             "cena": 149,
-            "nazev": "Segedínský guláš z vepřové plece, knedlík"
+            "nazev": "Vepřová kýta na smetaně, knedlík"
           },
           {
             "cena": 159,
-            "nazev": "Kuřecí ragú v sýrové omáčce, bramborové gnocchi"
+            "nazev": "Biftečky z kuřecího mletého masa se sázeným vejcem, bramborová kaše, okurek"
           },
           {
             "cena": 199,
@@ -114,20 +34,20 @@
         "polevky": [
           {
             "cena": 20,
-            "nazev": "Chalupářská bramboračka s houbami"
+            "nazev": "Písmenková"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-12-02T10:52:38+00:00"
+      "stazeno": "2026-12-04T08:37:08+00:00"
     },
     "nova-bohemia": {
-      "den": "2026-12-02",
+      "den": "2026-12-04",
       "menu": {
         "jidla": [
           {
-            "cena": 180,
-            "nazev": "M1: Steak z vepřové kotlety 160g, zelené fazolky s restovanými žampióny, pepřová omáčka a pečené brambory s cheddarem a červenou cibulkou"
+            "cena": 175,
+            "nazev": "M1: Steak z kuřecích prsíček 150g s bylinkovým máslem, gratin z květáku, cukety a mozzarelly, pažitkové brambory"
           },
           {
             "cena": 180,
@@ -149,19 +69,21 @@
         "polevky": [
           {
             "cena": 40,
-            "nazev": "Hříbkový krém s bylinkovými krutony"
+            "nazev": "Valašská kyselice s uzeným masem, klobásou a hříbky"
           }
         ],
-        "poznamky": []
+        "poznamky": [
+          "Informace o alergenech žádejte u obsluhy."
+        ]
       },
-      "stazeno": "2026-12-02T10:52:39+00:00"
+      "stazeno": "2026-12-04T08:37:09+00:00"
     },
     "sladovna": {
-      "den": "2026-12-02",
+      "den": "2026-12-04",
       "menu": {},
       "otisk": "b3bee0cf0b04a577",
       "otisk_od": "2026-11-30",
-      "stazeno": "2026-12-02T10:52:40+00:00"
+      "stazeno": "2026-12-04T08:37:09+00:00"
     }
   }
 }
