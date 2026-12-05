@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-04T08:37:03.694919+00:00",
+  "stazeno": "2026-12-05T00:57:34.082974+00:00",
   "terminy": [
     {
       "akce_id": 11895,
@@ -4679,102 +4679,6 @@
       "web": "https://www.vystavistekromeriz.cz/akce/2026-12-04-vanoce-na-vystavisti",
       "youtube": "",
       "zacatek": "2026-12-04T09:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11965,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21863,
-      "konec": "2026-12-04T19:00:00",
-      "misto": "Sokolský dům Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "1.máje 214"
-      },
-      "misto_gps": [
-        49.296266,
-        17.393215
-      ],
-      "misto_web": "https://tj-sokol-kromeriz.webnode.cz/",
-      "nazev": "Adventní odpoledne na Sokolském domě... a možná přijde i Mikuláš",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11965.jpg",
-      "perex": "Odpoledne plné her, zábavy a advetního tvoření.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-11-09T07:06:51",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.sokolkromeriz.eu/adventni-odpoledne-2026/",
-      "youtube": "",
-      "zacatek": "2026-12-04T16:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 10047,
-      "cena": 400,
-      "cena_pozn": "Cena je za pár. Čas ukončení workshopu je pouze orientační.",
-      "id": 21880,
-      "konec": "2026-12-04T18:30:00",
-      "misto": "Klubíčko Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Albertova 4062"
-      },
-      "misto_gps": [
-        49.290614,
-        17.385099
-      ],
-      "misto_web": "http://www.klubickokm.cz/",
-      "nazev": "Workshop pro páry: Vše, co potřebujete vědět k porodu a šestinedělí",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/10047.jpg",
-      "perex": "Workshop vhodný pro nastávající rodiče na téma porod a šestinedělí - jasně, výstižně a prakticky.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Přednášky a besedy",
-      "typ_id": 12,
-      "upraveno": "2026-10-10T11:09:15",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.klubickokm.cz/vzdelani-pro-rodice/",
-      "youtube": "",
-      "zacatek": "2026-12-04T16:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11438,
-      "cena": 750,
-      "cena_pozn": "základní od 9. řady: 650 Kč, základní od 16. řady: 600 Kč, zahájení předprodeje 5. 5. 2026",
-      "id": 21133,
-      "konec": "2026-12-04T19:30:00",
-      "misto": "Dům kultury v Kroměříži",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Tovačovského 2828"
-      },
-      "misto_gps": [
-        49.298481,
-        17.399122
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/",
-      "nazev": "Najkrajšie vianoce s Kollárovcami",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11438.jpg",
-      "perex": "Vánoční koncert Kollárovci v Kroměříži.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-05-05T07:04:45",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/najkrajsie-vianoce-s-kollarovcami",
-      "youtube": "",
-      "zacatek": "2026-12-04T18:00:00",
       "zdarma": false
     },
     {
