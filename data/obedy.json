@@ -1,89 +1,119 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-04",
+      "den": "2026-12-07",
       "menu": {},
-      "stazeno": "2026-12-04T08:37:05+00:00"
+      "stazeno": "2026-12-07T08:09:41+00:00"
     },
     "earnest": {
-      "den": "2026-12-04",
+      "den": "2026-12-07",
       "menu": {},
-      "stazeno": "2026-12-04T08:37:07+00:00"
+      "stazeno": "2026-12-07T08:09:43+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-04",
+      "den": "2026-12-07",
       "menu": {
         "jidla": [
           {
             "cena": 139,
-            "nazev": "Vepřová játra na slanině, jasmínová rýže"
+            "nazev": "Kovbojské fazole s mletým masem a papričkami jalapeňo, chléb"
           },
           {
             "cena": 149,
-            "nazev": "Vepřová kýta na smetaně, knedlík"
+            "nazev": "Vepřové nudličky po cikánsku, jasmínová rýže"
           },
           {
             "cena": 159,
-            "nazev": "Biftečky z kuřecího mletého masa se sázeným vejcem, bramborová kaše, okurek"
+            "nazev": "Smažený kuřecí řízek, bramborová kaše, okurek"
           },
           {
-            "cena": 199,
-            "nazev": "Pikantní směs z vepřové panenky se zeleninou a žampióny, hranolky, tatarka"
+            "cena": 209,
+            "nazev": "Hovězí svíčková na smetaně s brusinkovým terčíkem, knedlík"
           }
         ],
         "polevky": [
           {
             "cena": 20,
-            "nazev": "Písmenková"
+            "nazev": "Pórková s vejci"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-12-04T08:37:08+00:00"
+      "stazeno": "2026-12-07T08:09:44+00:00"
     },
     "nova-bohemia": {
-      "den": "2026-12-04",
+      "den": "2026-12-07",
       "menu": {
         "jidla": [
           {
-            "cena": 175,
-            "nazev": "M1: Steak z kuřecích prsíček 150g s bylinkovým máslem, gratin z květáku, cukety a mozzarelly, pažitkové brambory"
+            "cena": 170,
+            "nazev": "M1: Grilovaná kuřecí prsíčka 150g ve slanině, smetanová kapusta, vlastní jus, pečené brambory s cibulkou"
           },
           {
-            "cena": 180,
-            "nazev": "M2: Smažená krůtí jatýrka 150g, vařené brambory s cibulkou, domácí tatarka, okurkový salátek"
+            "cena": 185,
+            "nazev": "M2: Máslový holandský řízek 150g s cheddarem a goudou, bramborová kaše, rajčatový salátek"
+          },
+          {
+            "cena": 185,
+            "nazev": "M3: Jitrnicový a jelítkový prejt 260g, tuřanské kysané zelí z bečky, vařené brambory s cibulkou"
           },
           {
             "cena": 200,
-            "nazev": "M3: Hovězí roštěná 170g se sázeným vejcem a slaninou, hranolky a domácí tatarka/rýže a okurkový salátek"
+            "nazev": "M4: Řecký talíř - grilované kuřecí souvlaki 120g a halloumi sýr 70g, řecký salát s olivami a červenou cibulkou, tzatziki, pita/hranolky"
           },
           {
-            "cena": 195,
-            "nazev": "M4: Tortilla plněná grilovanými kuřecími prsíčky 150g a zeleninou, hranolky, tvarohovo-bylinkový dip"
+            "cena": 250,
+            "nazev": "M5: Ribeye hovězí steak 230g (mladý býk Biofarma Podhoran), krémová omáčka s hříbky a zeleným pepřem, mladé kapustičky, brambůrky grenaille grilované ve slanině"
           },
           {
-            "cena": 210,
-            "nazev": "M5: Grilovaná BBQ vepřová žebírka 330g, coleslaw, pečené brambory s cheddarem a červenou cibulkou, bluecheese dip, medovo-hořčicový křen"
+            "cena": null,
+            "nazev": "M6: Domácí bavoráky 3ks s povidly, tvarohem a šlehačkou 170,- (1ks - 60,-)"
           }
         ],
         "polevky": [
           {
             "cena": 40,
-            "nazev": "Valašská kyselice s uzeným masem, klobásou a hříbky"
+            "nazev": "Fazolová s párkem"
+          }
+        ],
+        "poznamky": []
+      },
+      "stazeno": "2026-12-07T08:09:45+00:00"
+    },
+    "sladovna": {
+      "den": "2026-12-07",
+      "menu": {
+        "jidla": [
+          {
+            "cena": 170,
+            "nazev": "Domácí sekaná pečeně, bramborová kaše, okurkový salát (1,3,7,10)"
+          },
+          {
+            "cena": 185,
+            "nazev": "Hamburská vepřová kýta s kynutým knedlíkem (1,3,7,9,10)"
+          },
+          {
+            "cena": 185,
+            "nazev": "Tagliatelle Bolognese se sýrem pecorino (1,3,7,9)"
+          },
+          {
+            "cena": 205,
+            "nazev": "Krokety z lososa, bramborové pyré se špenátem a pečeným česnekem, nakládaná zelenina (3,4,7)"
+          }
+        ],
+        "polevky": [
+          {
+            "cena": 35,
+            "nazev": "Čočková s uzeninou (1,9)"
           }
         ],
         "poznamky": [
-          "Informace o alergenech žádejte u obsluhy."
+          "pondělí 7. prosince - pátek 11. prosince 2026"
         ]
       },
-      "stazeno": "2026-12-04T08:37:09+00:00"
-    },
-    "sladovna": {
-      "den": "2026-12-04",
-      "menu": {},
-      "otisk": "b3bee0cf0b04a577",
-      "otisk_od": "2026-11-30",
-      "stazeno": "2026-12-04T08:37:09+00:00"
+      "otisk": "3e56f71ba97703e9",
+      "otisk_od": "2026-12-07",
+      "stazeno": "2026-12-07T08:09:46+00:00"
     }
   }
 }
