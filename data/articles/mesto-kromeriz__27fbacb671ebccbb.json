@@ -1,0 +1,48 @@
+{
+  "body": [
+    "Tak tohle je side quest, o kterém jsi možná vůbec netušil. Radnice natočila video o žákovském zastupitelstvu a ukazuje v něm, jak celá ta věc funguje. Online je od 7. prosince 2026.",
+    "Zajímá tě, jak vypadá politika, když ji dělají žáci? Video si checkni a máš to vysvětlené bez luštění úředních papírů. Úřad, co místo vyhlášky točí video? Green flag."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 2,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.143,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-07T21:53:30.900147+00:00"
+  },
+  "headline": "Radnice vysvětluje žákovské zastupitelstvo videem, no cap",
+  "id": "mesto-kromeriz:27fbacb671ebccbb",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-07T14:04:18+01:00",
+  "rewritten_at": "2026-12-07T21:53:30.900167+00:00",
+  "sensitivity": "volny",
+  "slug": "radnice-vysvetluje-zakovske-zastupitelstvo-videem-no-cap",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "školství",
+    "radnice"
+  ],
+  "tldr": [
+    {
+      "emoji": "🎥🏛️",
+      "label": "What Dropped",
+      "text": "Radnice v Kroměříži pustila ven video o žákovském zastupitelstvu."
+    },
+    {
+      "emoji": "🧠",
+      "label": "Main Point",
+      "text": "Ve videu uvidíš, jak to žákovské zastupitelstvo chodí."
+    },
+    {
+      "emoji": "📅",
+      "label": "Release Date",
+      "text": "Video je venku od 7. prosince 2026."
+    }
+  ]
+}
