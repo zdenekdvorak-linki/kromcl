@@ -1,0 +1,51 @@
+{
+  "body": [
+    "Konečně zpráva, ze které nebudeš mít crash out. Klienti a personál Domova pro seniory U Kašny na Riegrově náměstí už se vozí novými výtahy. Glow-up dostaly budovy A, B i D. Staré kabiny sloužily přes 20 let a byly na konci sil. Nové jsou bezbariérové, takže se do nich dostane každý.",
+    "A teď highlight: celé to bylo hotové o měsíc dřív, než se plánovalo. Stavba, co nepřetáhne termín? Achievement odemčen. Práci si vzala firma STCH z Brna. Vymontovala staré stroje, nainstalovala nové s elektrickým trakčním pohonem a předělala elektřinu. Vyměnila i dveře do šachet a nakonec opravila omítky a vymalovala.",
+    "Celá akce vyšla těsně pod 4 miliony korun. Většinu ale Kroměříž ze svého neplatí, protože Ministerstvo práce a sociálních věcí poslalo dotaci 2,86 milionu. To pokryje skoro tři čtvrtiny účtu, takže městská kasa dostala slušný buff. Město na tom makalo se Sociálními službami města Kroměříže a starosta Tomáš Opatrný ocenil hlavně rychlost a tu dotaci.",
+    "Nové výtahy, hotovo dřív a většinu zaplatil někdo jiný. Tohle je čisté W."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 7,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.489,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-08T20:27:34.473981+00:00"
+  },
+  "headline": "Výtahy v domově U Kašny dostaly glow-up a hotovo bylo o měsíc dřív",
+  "id": "mesto-kromeriz:01df83d540f74124",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-08T14:11:00+01:00",
+  "rewritten_at": "2026-12-08T20:27:34.474007+00:00",
+  "sensitivity": "volny",
+  "slug": "vytahy-v-domove-u-kasny-dostaly-glow-up-a-hotovo-bylo-o-mesic-driv",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "stavba",
+    "peníze",
+    "lidé"
+  ],
+  "tldr": [
+    {
+      "emoji": "🛗✨",
+      "label": "Main Quest",
+      "text": "Klienti Domova pro seniory U Kašny teď v budovách A, B i D jezdí novými bezbariérovými výtahy."
+    },
+    {
+      "emoji": "💸",
+      "label": "Who Pays",
+      "text": "Ministerstvo práce a sociálních věcí na to přihodí dotaci 2,86 milionu korun."
+    },
+    {
+      "emoji": "⏱️",
+      "label": "Speed Run",
+      "text": "Brněnská firma STCH měla hotovo o měsíc dřív, než stál plán."
+    }
+  ]
+}

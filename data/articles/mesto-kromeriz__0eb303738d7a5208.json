@@ -1,0 +1,50 @@
+{
+  "body": [
+    "Bruh. Pod vánočním stromem na Velkém náměstí se dva kluci pokusili dostat bankovky z kasičky, do které lidi přispívají na Dětský domov Kroměříž. Jako nářadí si přinesli vlastní výrobek ze špejlí. Jenže náměstí hlídají kamery a operátorka u monitoru si celé akce všimla. Špejle proti kamerovému systému, tohle bylo cooked ještě před prvním pokusem.",
+    "Za kluky vyrazila hlídka strážníků a oba zadržela. Pak vyšlo najevo, že je oběma 12. Ředitel městské policie Libor Kubiš popsal, že jim strážníci domluvili: peníze z kasičky jsou pro děti, které pomoc legit potřebují, a takhle se to nedělá. Potom kluky odvedli k rodičům. Protože jsou tak mladí, dostal o celé věci zprávu i odbor sociálních věcí a zdravotnictví na radnici.",
+    "Lowkey smutné je, že kasičku pod stromem zkoušel vybrat už někdo dřív. Díky kamerám ale každý takový pokus zatím dopadl stejně jako ten letošní. Co do kasičky hodíš, má dva příjemce a je to tak už roky. Jedním je Dětský domov Kroměříž. Druhým spolek Korálky, který podporuje žáky ze ZŠ a MŠ Kroměříž, F. Vančury. Loni lidi do kasiček nasypali víc než 53 tisíc korun.",
+    "Tak ať se letos kasička plní, a ne vybírá. Kdo jde kolem stromu, ať tam pustí aspoň drobný. Bet?"
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 8,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.458,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-08T20:28:41.057928+00:00"
+  },
+  "headline": "Špejle proti kamerám na Velkém náměstí: pokus vybrat vánoční kasičku chytil L",
+  "id": "mesto-kromeriz:0eb303738d7a5208",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-08T09:13:00+01:00",
+  "rewritten_at": "2026-12-08T20:28:41.057954+00:00",
+  "sensitivity": "volny",
+  "slug": "spejle-proti-kameram-na-velkem-namesti-pokus-vybrat-vanocni-kasicku-chytil-l",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "lidé",
+    "akce"
+  ],
+  "tldr": [
+    {
+      "emoji": "🎄🥢",
+      "label": "What Happened",
+      "text": "Dva 12letí kluci zkoušeli doma vyrobeným nástrojem ze špejlí vytáhnout bankovky z kasičky pod stromem na Velkém náměstí."
+    },
+    {
+      "emoji": "📹👮",
+      "label": "Camera Check",
+      "text": "Operátorka kamer je zahlédla, strážníci je zadrželi a pak je předali rodičům."
+    },
+    {
+      "emoji": "💸❤️",
+      "label": "Where Money Goes",
+      "text": "Kasičky jsou pro Dětský domov Kroměříž a spolek Korálky, loni do nich lidi dali přes 53 tisíc korun."
+    }
+  ]
+}
