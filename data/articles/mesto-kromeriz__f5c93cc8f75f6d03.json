@@ -1,0 +1,50 @@
+{
+  "body": [
+    "Tohle si přepošli do rodinného chatu. Radnice skládá plán obnovy historického centra Kroměříže na roky 2028 až 2032 a na seznam může přidat i domy, které na něm zatím nejsou. Stačí, když o to majitel stojí a do 31. ledna 2027 se radnici ozve. Další postup si pak domluví přímo s ní. Jestli vaše rodina vlastní starou budovu v centru, checkni to s nimi.",
+    "Proč to řešit? Budova zapsaná v plánu otevírá cestu k penězům. Ministerstvo kultury má Program regenerace MPR a MPZ, ze kterého jde čerpat dotace na restaurování, opravu nebo rekonstrukci památky. Něco přihodí i město. Týká se to samotných památek a taky věcí, které jsou se stavbou pevně spojené. Pro oprýskané fasády je to fr velká šance na glow-up.",
+    "Starosta Tomáš Opatrný připomněl, že auru Kroměříži nedělá jen Arcibiskupský zámek, Podzámecká a Květná zahrada ze seznamu UNESCO. Váhu má podle něj i staré centrum, kterému modernizace ani dějiny moc nezměnily tvář. Jádro uvnitř dávno zmizelých hradeb je památkovou rezervací od roku 1978. Do programu obnovy se město zapojilo v roce 1992 a plán se skládá vždy na 5 let. Ten současný běží do roku 2027. Mít doma památku a nechat tohle ležet by byl zbytečný L."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 4,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.508,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-08T07:43:25.100144+00:00"
+  },
+  "headline": "Máš barák v památkové rezervaci? Stát a město nabízí buff na opravy, hlas se do ledna",
+  "id": "mesto-kromeriz:f5c93cc8f75f6d03",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-08T05:59:11+01:00",
+  "rewritten_at": "2026-12-08T07:43:25.100165+00:00",
+  "sensitivity": "volny",
+  "slug": "mas-barak-v-pamatkove-rezervaci-stat-a-mesto-nabizi-buff-na-opravy-hlas-se-do-le",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "stavba",
+    "peníze",
+    "radnice"
+  ],
+  "tldr": [
+    {
+      "emoji": "🏛️",
+      "label": "Who Can Apply",
+      "text": "Žádat může každý majitel památky v městské památkové rezervaci, tedy město, církev, firma i soukromník."
+    },
+    {
+      "emoji": "⏰",
+      "label": "Hard Deadline",
+      "text": "Radnici se musíš ozvat nejpozději 31. ledna 2027."
+    },
+    {
+      "emoji": "💸",
+      "label": "Money Source",
+      "text": "Na restaurování, opravu nebo rekonstrukci památky může přispět ministerstvo kultury a k tomu i město."
+    }
+  ]
+}

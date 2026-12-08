@@ -1,5 +1,14 @@
 {
-  "fronta": [],
+  "fronta": [
+    {
+      "id": "mesto-kromeriz:1d456f72e6abcf3f",
+      "zarazeno": "2026-12-08T07:43:27+00:00"
+    },
+    {
+      "id": "mesto-kromeriz:f5c93cc8f75f6d03",
+      "zarazeno": "2026-12-08T07:43:27+00:00"
+    }
+  ],
   "odeslane": {
     "ctenar:1d5a940f783e1457": {
       "kdy": "2026-10-26T11:08:30+00:00",
