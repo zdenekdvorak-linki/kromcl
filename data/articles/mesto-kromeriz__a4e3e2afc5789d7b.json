@@ -1,0 +1,51 @@
+{
+  "body": [
+    "Tohle je W pro tvoje prarodiče. Senior taxi jezdí v Kroměříži od roku 2017 a od letošního září ho má na starosti soukromá taxislužba. Nabídka se tím rozšířila: lidé od 65 let a lidé se zdravotním postižením můžou teď využívat až 3 auta současně. Počet jízd od té doby výrazně vyskočil, takže tenhle patch zabral.",
+    "Novinky zazněly na každoročním společném setkání komunitního plánování sociálních služeb na Kroměřížsku. Radnice na něj svolala 4 pracovní skupiny, které řeší seniory, lidi se zdravotním postižením, rodiny s dětmi a lidi ohrožené sociálním vyloučením. Dorazily třeba Charita Kroměříž, ADRA, Sociální služby města Kroměříže, Knihovna Kroměřížska i Klubíčko. Místostarosta Pavel Motyčka popsal, že přes rok se skupiny scházejí po menších partách a na konci roku se sejdou všichni, aby probrali, co vyšlo a kde je co zlepšovat. Takový roční recap, no cap.",
+    "Řeč přišla i na peníze: organizace se dozvěděly, jak město financuje sociální a zdravotní oblast a do kdy podat žádosti o dotace. Kdo se doma stará o někoho z rodiny, může zhruba jednou za 2 měsíce chodit do podpůrné skupiny pečujících pro rady. A radnice letos na podzim vydala brožuru s kontakty, kam se obrátit, když se život zamotá. Je zdarma pro každého, kdo o ni stojí. Green flag.",
+    "Jestli hledáš místo, kde felit s kámoši, checkni Arkádu. Komunitní centrum v SVČ Šipka na Riegrově náměstí hostí pravidelné programy jako studentský nebo dámský klub i jednorázové akce a má spojovat různé komunity, generace i lidi s odlišnými názory. Pozvánka zazněla i na výstavu o sociálních službách pro rodiny s dětmi v knihovně a na vánoční polévku 16. prosince na Velkém náměstí. Polévka pod stromečkem uprostřed prosince? To hits different."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 6,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.619,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-09T20:57:52.410580+00:00"
+  },
+  "headline": "Senior taxi dostalo buff: pro prarodiče teď v Kroměříži jezdí až 3 auta",
+  "id": "mesto-kromeriz:a4e3e2afc5789d7b",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-09T12:04:50+01:00",
+  "rewritten_at": "2026-12-09T20:57:52.410610+00:00",
+  "sensitivity": "volny",
+  "slug": "senior-taxi-dostalo-buff-pro-prarodice-ted-v-kromerizi-jezdi-az-3-auta",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "lidé",
+    "doprava",
+    "akce"
+  ],
+  "tldr": [
+    {
+      "emoji": "🚕👵",
+      "label": "Taxi Upgrade",
+      "text": "Senior taxi od září provozuje soukromá taxislužba, lidé od 65 let a zdravotně postižení teď mají k dispozici až 3 vozy a jízd výrazně přibylo."
+    },
+    {
+      "emoji": "🏠✨",
+      "label": "New Spot",
+      "text": "V budově SVČ Šipka na Riegrově náměstí funguje komunitní centrum Arkáda, kde běží třeba studentský klub."
+    },
+    {
+      "emoji": "🍲🎄",
+      "label": "Soup Drop",
+      "text": "Vánoční polévka se bude rozlévat 16. prosince u stromečku na Velkém náměstí."
+    }
+  ]
+}

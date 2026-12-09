@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-08T20:26:36.130318+00:00",
+  "stazeno": "2026-12-09T20:57:11.822648+00:00",
   "terminy": [
     {
       "akce_id": 11895,
@@ -4679,70 +4679,6 @@
       "web": "https://www.zamek-kromeriz.cz/navstevni-trasy/advent/",
       "youtube": "",
       "zacatek": "2026-12-05T09:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11964,
-      "cena": 0,
-      "cena_pozn": "Vstupné dobrovolné",
-      "id": 21862,
-      "konec": "2026-12-08T20:30:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Koncert studentů konzervatoře",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11964.jpg",
-      "perex": "Na koncertě studentů kroměřížské konzervatoře uslyšíte nejmladší generaci hudebníků, kteří získávají ocenění na národních i mezinárodních soutěžích. Uslyšíte pestrý program skladeb pro hoboj, trubku, saxofon, zpěv, violu, klavír a další.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-11-09T07:06:40",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.konzkm.cz",
-      "youtube": "",
-      "zacatek": "2026-12-08T19:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12020,
-      "cena": 0,
-      "cena_pozn": "vstupné dobrovolné",
-      "id": 21942,
-      "konec": "2026-12-08T21:00:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Koncert studentů konzervatoře",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12020.jpg",
-      "perex": "Koncert studentů konzervatoře 8.12.2026 v 19:00",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-11-18T14:44:20",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-08T19:00:00",
       "zdarma": false
     },
     {
@@ -5424,6 +5360,35 @@
       "zdarma": false
     },
     {
+      "akce_id": 12099,
+      "cena": 50,
+      "cena_pozn": "Doporučené dobrovolné",
+      "id": 22034,
+      "konec": "2026-12-13T17:00:00",
+      "misto": "Komunitní centrum Arkáda",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Riegrovo náměstí 142"
+      },
+      "misto_gps": [],
+      "misto_web": "https://www.kcarkada.cz/",
+      "nazev": "Předvánoční SWAP",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12099.jpg",
+      "perex": "Komunitní akce pro veřejnost, kde se mohou volně vyměňovat vánoční ozdoby i dárky.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Zábava",
+      "typ_id": 14,
+      "upraveno": "2026-12-09T18:51:27",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2026-12-13T15:00:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 11989,
       "cena": 50,
       "cena_pozn": "Vstupné je doporučené dobrovolné.",
@@ -5717,6 +5682,31 @@
       "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
       "youtube": "gVndBKAeoYM",
       "zacatek": "2026-12-16T16:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12097,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 22032,
+      "konec": "2026-12-16T18:30:00",
+      "misto": "",
+      "misto_adresa": {},
+      "misto_gps": [],
+      "misto_web": "",
+      "nazev": "Vánoční koncert",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12097.jpg",
+      "perex": "Vánoční koncert ZUŠ Kroměříž ve Společenském sále Domu kultury",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Hudba a tanec",
+      "typ_id": 10,
+      "upraveno": "2026-12-09T16:59:48",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2026-12-16T17:00:00",
       "zdarma": false
     },
     {
@@ -6074,6 +6064,38 @@
       "zdarma": false
     },
     {
+      "akce_id": 12090,
+      "cena": 350,
+      "cena_pozn": "od 15.let",
+      "id": 22025,
+      "konec": "2026-12-20T00:00:00",
+      "misto": "Stará masna",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Hulínská 2352"
+      },
+      "misto_gps": [
+        49.307275,
+        17.406919
+      ],
+      "misto_web": "https://www.stara-masna.cz/",
+      "nazev": "Ingott",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12090.jpg",
+      "perex": "Vánoční koncert-pocta Karlu Krylovi",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Hudba a tanec",
+      "typ_id": 10,
+      "upraveno": "2026-12-09T07:29:19",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "zqJ8e-Q-aL0",
+      "zacatek": "2026-12-19T00:00:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 11991,
       "cena": 0,
       "cena_pozn": "",
@@ -6228,6 +6250,31 @@
       "web": "https://www.vystavistekromeriz.cz/akce/2026-12-20-chovatelske-trhy---prosinec",
       "youtube": "",
       "zacatek": "2026-12-20T06:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12098,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 22033,
+      "konec": "2026-12-20T11:30:00",
+      "misto": "",
+      "misto_adresa": {},
+      "misto_gps": [],
+      "misto_web": "",
+      "nazev": "Vánoční koncert kapely ZUSHOW",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12098.jpg",
+      "perex": "Vánoční vystoupení kapely ZUSHOW na Velkém náměstí",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Hudba a tanec",
+      "typ_id": 10,
+      "upraveno": "2026-12-09T17:02:09",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2026-12-20T10:30:00",
       "zdarma": false
     },
     {
@@ -7074,6 +7121,63 @@
       "web": "https://www.dk-kromeriz.cz/silvestr-2026",
       "youtube": "",
       "zacatek": "2026-12-31T18:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12092,
+      "cena": 0,
+      "cena_pozn": "Benefice pro DOZP Barborka",
+      "id": 22027,
+      "konec": "2027-01-06T17:30:00",
+      "misto": "",
+      "misto_adresa": {},
+      "misto_gps": [],
+      "misto_web": "",
+      "nazev": "Tříkrálový koncert s beneficí",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12092.jpg",
+      "perex": "Tradiční Tříkrálový koncert s beneficí. Tentokrát výtěžek půjde DOZP Barborka Kroměříž.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Hudba a tanec",
+      "typ_id": 10,
+      "upraveno": "2026-12-09T11:59:57",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-06T16:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12091,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 22026,
+      "konec": "2027-01-07T18:30:00",
+      "misto": "Muzeum Kroměřížska",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Velké náměstí 38"
+      },
+      "misto_gps": [
+        49.299106,
+        17.392644
+      ],
+      "misto_web": "http://www.muzeum-km.cz/",
+      "nazev": "Středověké inspirace v evropských zahradách",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12091.jpg",
+      "perex": "Přednáška z cyklu Zahradní kultura v souvislostech. Michaela Letá z Metodického centra zahradní kultury NPÚ v Kroměříži přiblíží proměny zájmu o středověk v evropském zahradním umění 18. a 19. století.",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-09T10:06:46",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-07T17:00:00",
       "zdarma": false
     }
   ],
