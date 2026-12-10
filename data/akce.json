@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-09T20:57:11.822648+00:00",
+  "stazeno": "2026-12-10T09:36:43.063863+00:00",
   "terminy": [
     {
       "akce_id": 11895,
@@ -4679,172 +4679,6 @@
       "web": "https://www.zamek-kromeriz.cz/navstevni-trasy/advent/",
       "youtube": "",
       "zacatek": "2026-12-05T09:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11968,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21866,
-      "konec": "2026-12-09T15:00:00",
-      "misto": "Horizont Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Mánesova 3880"
-      },
-      "misto_gps": [
-        49.295752,
-        17.403984
-      ],
-      "misto_web": "https://www.cspzlin.cz/zarizeni/horizont_kromeriz.htm",
-      "nazev": "DEN OTEVŘENÝCH DVEŘÍ V HORIZONTU",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11968.jpg",
-      "perex": "Den otevřených dveří v Horizontu nabídne možnost poznat prostředí a činnost sociální rehabilitace. Součástí programu bude vánoční workshop, prohlídka prostor a další doprovodné aktivity.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-11-09T15:25:44",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-09T10:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12014,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21917,
-      "konec": "2026-12-09T18:00:00",
-      "misto": "Knihovna Kroměřížska",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Slovanské náměstí 3920"
-      },
-      "misto_gps": [
-        49.292074,
-        17.395305
-      ],
-      "misto_web": "http://www.knihkm.cz/",
-      "nazev": "Představení publikace Kroměříž. Stavební a architektonický vývoj města od 13. do poloviny 17. století",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12014.jpg",
-      "perex": "Představení odborné publikace věnované stavebnímu a urbanistickému vývoji města. Publikace přibližuje proměny Kroměříže i jejích významných staveb na základě historických pramenů, stavebněhistorického a archeologického poznání.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Přednášky a besedy",
-      "typ_id": 12,
-      "upraveno": "2026-11-13T07:29:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.npu.cz/cs/uop-kromeriz",
-      "youtube": "",
-      "zacatek": "2026-12-09T16:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12029,
-      "cena": 140,
-      "cena_pozn": "",
-      "id": 21955,
-      "konec": "2026-12-09T20:15:00",
-      "misto": "Zimní stadion",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Obvodová 3474"
-      },
-      "misto_gps": [
-        49.293456,
-        17.406441
-      ],
-      "misto_web": "http://www.szmk.cz/sportoviste/zimni-stadion-kromeriz/page1.html",
-      "nazev": "2. hokejová liga / HK Kroměříž – HC Orli Znojmo",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12029.jpg",
-      "perex": "2. hokejová liga",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Sport",
-      "typ_id": 13,
-      "upraveno": "2026-11-19T09:35:07",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.hkkm.cz",
-      "youtube": "",
-      "zacatek": "2026-12-09T18:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11851,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21719,
-      "konec": "2026-12-09T23:00:00",
-      "misto": "Hvězdárna Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Braunerova 2397"
-      },
-      "misto_gps": [
-        49.2962,
-        17.419075
-      ],
-      "misto_web": "https://www.dk-kromeriz.cz/hvezdarna-kromeriz",
-      "nazev": "Pravidelná pozorování hvězd",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11851.jpg",
-      "perex": "Pravidelná pozorování podzim 2026",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-09-30T10:44:50",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-09T20:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12023,
-      "cena": 160,
-      "cena_pozn": "",
-      "id": 21948,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
-        "puvodni_nazev": "Violent Night 2",
-        "stopaz": "asi 1 hodina a 50 minut"
-      },
-      "konec": "2026-12-09T21:50:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Šílená noc 2 (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12023.jpg",
-      "perex": "Akční / Komedie / Thriller Režie: Tommy Wirkola Hrají: David Harbour, Kristen Bell, Jared Harris, Joe Pantoliano, Daniela Melchior, Andrew Bachelor a další",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-30T16:36:29",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/silena-noc-2",
-      "youtube": "0Avn2QAxyMc",
-      "zacatek": "2026-12-09T20:00:00",
       "zdarma": false
     },
     {
@@ -5380,7 +5214,7 @@
       "pro_deti": true,
       "typ": "Zábava",
       "typ_id": 14,
-      "upraveno": "2026-12-09T18:51:27",
+      "upraveno": "2026-12-10T07:19:41",
       "vicedenni": false,
       "vstupenky": "",
       "web": "",
@@ -5701,7 +5535,7 @@
       "pro_deti": true,
       "typ": "Hudba a tanec",
       "typ_id": 10,
-      "upraveno": "2026-12-09T16:59:48",
+      "upraveno": "2026-12-10T07:19:53",
       "vicedenni": false,
       "vstupenky": "",
       "web": "",
@@ -6269,7 +6103,7 @@
       "pro_deti": true,
       "typ": "Hudba a tanec",
       "typ_id": 10,
-      "upraveno": "2026-12-09T17:02:09",
+      "upraveno": "2026-12-10T07:19:28",
       "vicedenni": false,
       "vstupenky": "",
       "web": "",
@@ -7178,6 +7012,38 @@
       "web": "",
       "youtube": "",
       "zacatek": "2027-01-07T17:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12101,
+      "cena": 250,
+      "cena_pozn": "",
+      "id": 22040,
+      "konec": "2027-01-09T12:00:00",
+      "misto": "Klubíčko Kroměříž",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Albertova 4062"
+      },
+      "misto_gps": [
+        49.290614,
+        17.385099
+      ],
+      "misto_web": "http://www.klubickokm.cz/",
+      "nazev": "Workshop: Vše o porodu",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12101.jpg",
+      "perex": "Workshop pro těhotné ženy pro fit těhotenství, snadný porod, rychlý návrat do kondice.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-10T07:19:17",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.klubickokm.cz/vzdelani-pro-rodice/",
+      "youtube": "",
+      "zacatek": "2027-01-09T09:00:00",
       "zdarma": false
     }
   ],
