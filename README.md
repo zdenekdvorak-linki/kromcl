@@ -508,7 +508,7 @@ porovnává `og:title` se slugifikovaným titulkem z feedu.
 | `kromka/cli.py` | příkazy `nove`, `run`, `backfill`, `detail`, `akce`, `build`, `all`, `indexnow`, `facebook` |
 | `kromka/znacka.py` | geometrie značky (K na dlaždici) — z ní jde SVG favicona i všechny PNG ikony |
 | `bin/ikony.py` | vyrobí ikony do `static/`; pouští se ručně po změně značky, výsledek se commituje |
-| `static/` | kopíruje se do kořene webu i s podsložkami: ikony, `fonts/`, `sw.js` (service worker), `app.js` (výzva k instalaci) |
+| `static/` | kopíruje se do kořene webu i s podsložkami: ikony, `fonts/`, `sw.js` (service worker), `app.js` (výzva k instalaci), `foto/` (fotky se souhlasem majitele k poli `fotky` článku) |
 | `bin/fonty.py` | stáhne Syne a Space Grotesk do `static/fonts/` (woff2) a `kromka/pisma/` (TTF pro kartu) i s licencí OFL; pouští se ručně jednou |
 | `kromka/pisma/` | TTF pro víkendovou kartu a `fonty.css` s pravidly `@font-face`, který si render přidá před ostatní styly |
 | `kromka/karta.py` | víkendová karta 1080 × 1920 do instagramového příběhu: výběr akcí, zalamování textu, kreslení v Pillow |
@@ -664,6 +664,7 @@ Smoke checklist po refaktoru:
 | 2026-11-05 | `net.get(…, agent=)` | Výchozí User-Agent mluví o přepisu zpráv města, což u webu restaurace není pravda |
 | 2026-11-24 | **Nasazení na Pages se v běhu zkouší až třikrát** (`update.yml`: `nasazeni`, po 30 s `nasazeni2`, po 90 s `nasazeni3`) | `deploy-pages` hledá artefakt hned po nahrání a API ho někdy ještě nevidí (actions/deploy-pages#451). Od 22. 11. to shodilo dva běhy po sobě, web stál a IndexNow nedostal dva nové články. Re-run nepomůže, nahraje druhý artefakt. Čekání přes REST API nejde, `deploy-pages` se ptá jiného, interního API |
 
+| 2026-12-11 | **Fotky v článku** (`render._fotky_html`, pole `fotky` v JSONu: soubor, rozměry, popisek, autor, zdroj, odkaz, `za_odstavcem`); soubory ve `static/foto/` jako WebP bez EXIF, nejvýš 1 200 px, servírované z `/foto/`. Hero i karta og:image zůstávají piktogram. První použití: ručně psaný příspěvek o retrokromeriz.cz se čtyřmi fotkami Retro Kroměříž | Zadání Zdeňka. Fotky města dál nepřebíráme; tohle je výjimka pro fotky, k nimž má redakce souhlas majitele (Retro Kroměříž, potvrdil Zdeněk 11. 12. 2026). Pole píše jen redakce ručně, model ani formulář ho nevyplní. Popisek nese autora a odkaz na detail fotky u zdroje. Článek nevznikl přepisem modelem v cronu: text psal Claude podle podkladu z webu, pojistky (čísla, citace, kontakty, slang, antiteze) proběhly ručně proti podkladu |
 ## Appka a favicona
 
 Značka je jedna geometrie v `kromka/znacka.py`. Z ní `bin/ikony.py` vyrobí
@@ -1030,7 +1031,7 @@ Enforce HTTPS (certifikát se vydá až po ověření domény).
 | Blokovat AI crawlery v robots.txt | Rozhodnuto 24. 10. 2026: web chce dosah a AI odpovědi jsou pro mladé čtenáře další vstup |
 | Hlásit přes IndexNow i program | Přestavuje se každou hodinu, vyhledávače by hlášení braly jako spam |
 | `twitter:site` | KROMCL nemá účet na X; doplní se s `config.PROFILY` |
-| Fotka v příspěvku čtenáře | Licence k cizí fotce, EXIF s polohou a úložiště; zatím jen text a odkaz |
+| Fotka v příspěvku čtenáře (nahraná přes formulář) | Licence k cizí fotce, EXIF s polohou a úložiště; zatím jen text a odkaz. Fotky se souhlasem majitele vkládá redakce ručně polem `fotky` (11. 12. 2026) |
 | Vlastní HTML formulář posílající rovnou do formResponse Googlu | Odpověď Googlu nejde z cizí stránky přečíst a formulář by hlásil „odesláno" naslepo. Vyřešeno přes Apps Script, viz Příspěvky čtenářů |
 | Motiv Google Formu (barva, písmo, záhlaví) místo vlastního formuláře | Pořád by vypadal jako Google; naše písma ani rámečky tam nejdou |
 | Příspěvky přes Cloudflare Worker do issues soukromého repa | Zdeněk zvolil Google Form; Worker by byl další účet a služba |

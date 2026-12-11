@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from kromka import (akce, config, htmlutil, ilustrace, kino_dk, piktogramy,  # noqa: E402
                     karta, znacka, og, indexnow,
-                    pipeline, pozvanka, render, rewrite, styl)
+                    pipeline, pozvanka, render, rewrite, store, styl)
 from kromka.sources import mesto_kromeriz  # noqa: E402
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
@@ -1512,6 +1512,53 @@ class OgKarta(unittest.TestCase):
             for _, body, _ in tvary:
                 for x, y in body:
                     self.assertTrue(-4 <= x <= 68 and -4 <= y <= 68, (tema, x, y))
+class FotkyVClanku(unittest.TestCase):
+    """Fotky s autorem u ručně psaného článku (pole `fotky`)."""
+
+    FOTO = {"soubor": "retro-kromeriz-zimak.webp", "sirka": 1200, "vyska": 774,
+            "popisek": "Zimák bez střechy", "autor": "Aleš Karban",
+            "zdroj": "Retro Kroměříž", "odkaz": "https://retrokromeriz.cz/photo/x",
+            "za_odstavcem": 2}
+
+    def stranka(self, *fotky):
+        return render._clanek({"headline": "T", "slug": "t", "tags": ["lidé"], "tldr": [],
+                               "body": ["První.", "Druhý.", "Třetí."],
+                               "fotky": list(fotky)}, [])
+
+    def test_fotka_stoji_za_svym_odstavcem(self):
+        html = self.stranka(self.FOTO)
+        self.assertLess(html.index("Druhý."), html.index('<figure class="foto">'))
+        self.assertLess(html.index('<figure class="foto">'), html.index("Třetí."))
+        self.assertIn('src="/foto/retro-kromeriz-zimak.webp" width="1200" height="774"', html)
+        self.assertIn("Foto: Aleš Karban, <a href=", html)
+        self.assertIn("utm_campaign=foto", html)
+
+    def test_bez_autora_jen_zdroj(self):
+        html = self.stranka(dict(self.FOTO, autor=""))
+        self.assertIn('Zimák bez střechy. Foto: <a href="https://retrokromeriz.cz/photo/x?', html)
+
+    def test_vadna_fotka_se_vynecha(self):
+        html = self.stranka(dict(self.FOTO, soubor="../../etc/passwd"),
+                            dict(self.FOTO, soubor="x.webp\" onerror=\"alert(1)"),
+                            "neni-slovnik")
+        self.assertNotIn("<figure", html)
+
+    def test_odkaz_jen_http(self):
+        html = self.stranka(dict(self.FOTO, odkaz="javascript:alert(1)"))
+        self.assertNotIn("javascript:", html)
+        self.assertIn("Foto: Aleš Karban, Retro Kroměříž</figcaption>", html)
+
+    def test_clanek_bez_fotek_beze_zmeny(self):
+        html = render._clanek({"headline": "T", "slug": "t", "tags": [], "tldr": [],
+                               "body": ["Jen text."]}, [])
+        self.assertNotIn("<figure", html)
+
+    def test_kazda_fotka_z_archivu_existuje(self):
+        for clanek in store.vsechny():
+            for foto in clanek.get("fotky") or []:
+                self.assertTrue((config.STATIC / "foto" / foto["soubor"]).exists(), foto["soubor"])
+
+
 
     def test_titulek_se_zmensi_jen_kdyz_musi(self):
         sirka = lambda velikost: (lambda text: len(text) * velikost * 0.62)  # noqa: E731

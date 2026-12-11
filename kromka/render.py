@@ -91,6 +91,9 @@ article.clanek h1 { font-size: clamp(27px, 6vw, 44px); margin: 10px 0 14px; }
 article.clanek img.hero { width: 100%; border: 3px solid var(--ram); box-shadow: 6px 6px 0 var(--ram); display: block; }
 figure { margin: 0 0 8px; }
 figcaption { font-size: 13px; color: var(--slabe); margin-top: 10px; }
+.foto { margin: 26px 0 30px; }
+.foto img { display: block; max-width: 100%; max-height: 80vh; width: auto; height: auto; margin: 0 auto; border: 3px solid var(--ram); box-shadow: 6px 6px 0 var(--ram); }
+@media (max-width: 640px) { .foto img { box-shadow: 4px 4px 0 var(--ram); } }
 .tldr { border: 3px solid var(--ram); background: var(--karta); box-shadow: 6px 6px 0 var(--ram); padding: 18px 20px; margin: 28px 0; }
 .tldr h2 { margin: 0 0 12px; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; }
 .tldr ul { margin: 0; padding-left: 20px; }
@@ -830,6 +833,7 @@ def _clanek(clanek, souvisejici):
                 _e(odstavec)))
             if i == 0:
                 casti.append(ilustrace.karty_html(odstavce))
+            casti.append(_fotky_html(clanek.get("fotky"), i + 1))
 
     if clanek.get("typ") == "prispevek":
         casti.append(_podpis(clanek))
@@ -848,6 +852,46 @@ def _clanek(clanek, souvisejici):
         telo += ('<section class="dalsi"><h2>Další z Kroměříže</h2>'
                  '<div class="mrizka">{0}</div></section>'.format(karty))
     return telo
+
+
+FOTO_CESTA = "/foto/"
+_FOTO_SOUBOR = re.compile(r"^[a-z0-9-]+\.webp$")
+
+
+def _fotky_html(fotky, po_odstavci):
+    """Fotky, které mají v článku stát za odstavcem `po_odstavci` (od 1).
+
+    Jen u článku, ke kterému máme souhlas majitele fotek: pole `fotky` píše
+    redakce ručně, model ani formulář ho nevyplní. Soubor leží ve
+    `static/foto/` (WebP bez EXIF), popisek nese autora a odkaz na originál.
+    Vadná položka se vynechá, článek kvůli ní nepadá.
+    """
+    kusy = []
+    for foto in fotky if isinstance(fotky, list) else []:
+        if not isinstance(foto, dict) or foto.get("za_odstavcem") != po_odstavci:
+            continue
+        soubor = str(foto.get("soubor") or "")
+        if not _FOTO_SOUBOR.match(soubor):
+            continue
+        sirka, vyska = foto.get("sirka"), foto.get("vyska")
+        rozmery = (' width="{0}" height="{1}"'.format(int(sirka), int(vyska))
+                   if isinstance(sirka, int) and isinstance(vyska, int) else "")
+        popisek = str(foto.get("popisek") or "")
+        autor = str(foto.get("autor") or "")
+        zdroj = _e(foto.get("zdroj") or "")
+        odkaz = str(foto.get("odkaz") or "")
+        if zdroj and odkaz.lower().startswith(("http://", "https://")):
+            zdroj = '<a href="{0}" rel="noopener">{1}</a>'.format(
+                _e(_ven(odkaz, "foto")), zdroj)
+        kredit = ", ".join(k for k in (_e(autor), zdroj) if k)
+        kusy.append(
+            '<figure class="foto"><img src="{cesta}{soubor}"{rozmery} alt="{alt}" '
+            'loading="lazy" decoding="async"><figcaption>{popisek}{kredit}</figcaption>'
+            '</figure>'.format(
+                cesta=FOTO_CESTA, soubor=soubor, rozmery=rozmery, alt=_e(popisek),
+                popisek=_e(popisek) + (". " if popisek and kredit else ""),
+                kredit=("Foto: " + kredit) if kredit else ""))
+    return "".join(kusy)
 
 
 def _podpis(clanek):

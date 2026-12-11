@@ -1,0 +1,84 @@
+{
+  "autor": "Zdeněk Dvořák",
+  "body": [
+    "Tohle si ulož do záložek hned. Retro Kroměříž, kterou jsi možná znal z Facebooku, má vlastní web retrokromeriz.cz. Najdeš na něm 1 648 starých fotek a pohlednic města a většina z nich má i GPS, takže si místa projdeš na mapě. Web postavila firma MAVIDET a fotky třídí tým dobrovolníků. Největší photo dump, jaký Kroměříž má, fr.",
+    "Nejvíc to hits different u míst, kolem kterých chodíš každý den. Zimák na Obvodové začínal na začátku sedmdesátých let jako otevřená ledová plocha. Na fotce zhruba z roku 1982 už nad ledem stojí konstrukce střechy, jenže ještě bez krytiny, takže se bruslí skoro pod širým nebem. Na Bělidlech rostly paneláky na ulici, která se tehdy jmenovala Leninova, dnes je to Spáčilova.",
+    "Na náměstí Míru stála v roce 1969 benzinka. Kino Slovan promítalo od roku 1986 do roku 1996 a od roku 1997 je v budově knihovna. Pod ní leží protiatomový kryt, který je od roku 2014 přístupný veřejnosti, takže máš rovnou tip na výlet. Glow-up, nebo glow-down? Rozhodni sám.",
+    "Pak je tu herní konzole a ta je návyková. V Kdy a kde? hádáš z fotky rok a místo a body dostaneš podle toho, jak přesně trefíš. Odkrývačka ti fotku ukazuje po dílcích a čím míň vidíš, když místo poznáš, tím víc bodů. K tomu puzzle od 3×3 do 6×6 a kvíz s deseti otázkami z víc než 300. Puzzle a Kdy a kde? mají žebříček, takže je kde flexnout.",
+    "Bez přihlášení si zahraješ dvakrát, s účtem bez omezení. Web se pořád staví a další hry přibývají, chystá se třeba denní výzva s jednou fotkou pro všechny hráče. Až půjdeš příště přes Riegrovo náměstí nebo kolem zimáku, mrkni, jak to tam vypadalo dřív. Kvíz o vlastním městě, ve kterém můžeš porazit i rodiče, je za mě W."
+  ],
+  "fotky": [
+    {
+      "autor": "Aleš Karban",
+      "odkaz": "https://retrokromeriz.cz/photo/54592881-1c11-4d98-8b6d-01a0065d411d",
+      "popisek": "Zimní stadion s ještě nezakrytou střechou, asi 1982",
+      "sirka": 1200,
+      "soubor": "retro-kromeriz-zimak.webp",
+      "vyska": 774,
+      "za_odstavcem": 2,
+      "zdroj": "Retro Kroměříž"
+    },
+    {
+      "autor": "",
+      "odkaz": "https://retrokromeriz.cz/photo/9f79809e-92c2-474e-8e2c-026b188ed6d6",
+      "popisek": "Bělidla, stavba paneláků na tehdejší Leninově, dnes Spáčilově",
+      "sirka": 1200,
+      "soubor": "retro-kromeriz-belidla.webp",
+      "vyska": 847,
+      "za_odstavcem": 2,
+      "zdroj": "Retro Kroměříž"
+    },
+    {
+      "autor": "",
+      "odkaz": "https://retrokromeriz.cz/photo/4d41d853-19ba-4553-8fd8-11a083602470",
+      "popisek": "Kino Slovan, 1986",
+      "sirka": 1200,
+      "soubor": "retro-kromeriz-slovan.webp",
+      "vyska": 756,
+      "za_odstavcem": 3,
+      "zdroj": "Retro Kroměříž"
+    },
+    {
+      "autor": "Ivo Hanák",
+      "odkaz": "https://retrokromeriz.cz/photo/7f834e4e-2088-4481-9f2c-e8be9016ac4a",
+      "popisek": "Benzinka na náměstí Míru, 1969",
+      "sirka": 800,
+      "soubor": "retro-kromeriz-benzinka.webp",
+      "vyska": 1200,
+      "za_odstavcem": 3,
+      "zdroj": "Retro Kroměříž"
+    }
+  ],
+  "headline": "Retro Kroměříž: kino Slovan, benzinka na náměstí a hra, kde hádáš rok",
+  "id": "ctenar:9ab91e05dafa4ed5",
+  "model": "claude-opus-5-5",
+  "odkaz": "https://retrokromeriz.cz/",
+  "published": "2026-12-11T15:54:18+01:00",
+  "rewritten_at": "2026-12-11T14:54:18.776343+00:00",
+  "sensitivity": "volny",
+  "slug": "retro-kromeriz-kino-slovan-benzinka-na-namesti-a-hra-kde-hadas-rok",
+  "source": "ctenar",
+  "source_name": "KROMCL",
+  "tags": [
+    "kultura",
+    "lidé"
+  ],
+  "tldr": [
+    {
+      "emoji": "📸🕰️",
+      "label": "Photo Dump",
+      "text": "Retro Kroměříž má vlastní web s 1 648 starými fotkami a pohlednicemi města, většina z nich i s polohou na mapě."
+    },
+    {
+      "emoji": "🏒🏛️",
+      "label": "Then vs Now",
+      "text": "Najdeš tam zimák s ještě nezakrytou střechou, Spáčilovu jako Leninovu nebo kino Slovan, ve kterém je dnes knihovna."
+    },
+    {
+      "emoji": "🎮🧩",
+      "label": "Game Mode",
+      "text": "Z fotek jsou hry: v Kdy a kde? hádáš rok a místo, dál je tu Odkrývačka, puzzle a kvíz o Kroměříži."
+    }
+  ],
+  "typ": "prispevek"
+}
