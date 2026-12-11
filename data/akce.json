@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-11T03:26:50.023542+00:00",
+  "stazeno": "2026-12-11T20:52:15.009860+00:00",
   "terminy": [
     {
       "akce_id": 11895,
@@ -6890,7 +6890,7 @@
       "pro_deti": false,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-10T18:31:14",
+      "upraveno": "2026-12-11T09:36:04",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/lajna-konecne-film",
@@ -6924,6 +6924,38 @@
       "zdarma": false
     },
     {
+      "akce_id": 12105,
+      "cena": 140,
+      "cena_pozn": "",
+      "id": 22047,
+      "konec": "2027-01-06T20:15:00",
+      "misto": "Zimní stadion",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Obvodová 3474"
+      },
+      "misto_gps": [
+        49.293456,
+        17.406441
+      ],
+      "misto_web": "http://www.szmk.cz/sportoviste/zimni-stadion-kromeriz/page1.html",
+      "nazev": "HK Kroměříž – HC Spartak Uherský Brod / 2. hokejová liga",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12105.jpg",
+      "perex": "2. hokejová liga",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Sport",
+      "typ_id": 13,
+      "upraveno": "2026-12-11T18:52:22",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.hkkm.cz",
+      "youtube": "",
+      "zacatek": "2027-01-06T18:00:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 12103,
       "cena": 160,
       "cena_pozn": "",
@@ -6953,7 +6985,7 @@
       "pro_deti": false,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-10T18:31:44",
+      "upraveno": "2026-12-11T09:36:15",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/robert-richardson-bily-dabel",
@@ -7023,7 +7055,7 @@
       "pro_deti": false,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-10T18:32:21",
+      "upraveno": "2026-12-11T09:35:49",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/vlkodlak",
@@ -7060,7 +7092,7 @@
       "pro_deti": false,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-10T18:31:14",
+      "upraveno": "2026-12-11T09:36:04",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/lajna-konecne-film",
@@ -7101,6 +7133,38 @@
       "zdarma": false
     },
     {
+      "akce_id": 12106,
+      "cena": 140,
+      "cena_pozn": "",
+      "id": 22048,
+      "konec": "2027-01-09T19:15:00",
+      "misto": "Zimní stadion",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Obvodová 3474"
+      },
+      "misto_gps": [
+        49.293456,
+        17.406441
+      ],
+      "misto_web": "http://www.szmk.cz/sportoviste/zimni-stadion-kromeriz/page1.html",
+      "nazev": "HK Kroměříž – HC RT Torax Poruba / 2. hokejová liga",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12106.jpg",
+      "perex": "2. hokejová liga",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Sport",
+      "typ_id": 13,
+      "upraveno": "2026-12-11T18:55:25",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.hkkm.cz",
+      "youtube": "",
+      "zacatek": "2027-01-09T17:00:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 12102,
       "cena": 160,
       "cena_pozn": "",
@@ -7129,7 +7193,7 @@
       "pro_deti": false,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-10T18:31:14",
+      "upraveno": "2026-12-11T09:36:04",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/lajna-konecne-film",
@@ -7167,12 +7231,44 @@
       "pro_deti": false,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-10T18:32:21",
+      "upraveno": "2026-12-11T09:35:49",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/vlkodlak",
       "youtube": "Fu_co1rYgVU",
       "zacatek": "2027-01-09T20:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12109,
+      "cena": 60,
+      "cena_pozn": "",
+      "id": 22051,
+      "konec": "2027-01-10T18:15:00",
+      "misto": "Zimní stadion",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Obvodová 3474"
+      },
+      "misto_gps": [
+        49.293456,
+        17.406441
+      ],
+      "misto_web": "http://www.szmk.cz/sportoviste/zimni-stadion-kromeriz/page1.html",
+      "nazev": "HK Kroměříž \"B\" – HC Lvi FOSFA Břeclav / Krajská liga mužů v hokeji",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12109.jpg",
+      "perex": "Krajská liga mužů v hokeji",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Sport",
+      "typ_id": 13,
+      "upraveno": "2026-12-11T19:06:08",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.hkkm.cz",
+      "youtube": "",
+      "zacatek": "2027-01-10T16:00:00",
       "zdarma": false
     }
   ],
