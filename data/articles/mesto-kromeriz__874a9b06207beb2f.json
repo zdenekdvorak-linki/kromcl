@@ -1,0 +1,49 @@
+{
+  "body": [
+    "Bruh, ty prcci, co jsi je nedávno hlídal, jdou do školy. Kroměřížské městské základky zapisují prvňáky 9. a 10. února 2027 a týká se to dětí narozených mezi 1. zářím 2020 a 31. srpnem 2021. Na výběr je 6 základek: Komenského náměstí, Oskol, Slovan, S-MYSL, U Sýpek a Zámoraví. Místostarostka Vladimíra Vondráčková připomněla, že rodiče si můžou vybrat libovolnou. Loni se k zápisu dostavilo 407 dětí, no cap.",
+    "Papíry checkni dopředu. Formulář žádosti najdeš na webu té školy, kterou jste si vybrali. Pošleš ho elektronicky, nebo ho vytiskneš a doneseš s sebou. Na místě pak rodič ukazuje svou občanku a rodný list dítěte.",
+    "Odklad je side quest a pravidla závisí na tom, kdy se dítě narodilo. Kdo přišel na svět od 1. září 2020 do 30. června 2021, dostane ho jen tehdy, když mu zdraví dlouhodobě nedovolí chodit do výuky. Potřeba je doporučení školského poradenského zařízení plus odborného lékaře nebo klinického psychologa, papír od pediatra nestačí. U dětí od 1. července do 31. srpna 2021 jde odklad i kvůli tělesné či duševní nevyzrálosti a tam už dětský lékař valid je.",
+    "Školky jedou 14. a 15. dubna 2027 a v Kroměříži i místních částech jich je 13, vybrat se dá kterákoliv. Zákonný zástupce nese svou občanku, rodný list dítěte a přihlášku, na které nesmí chybět potvrzení, že je dítě povinně naočkované. Loni rodiče podali 325 přihlášek. Kalendář je zamčený, bet."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 8,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.61,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-11T15:01:10.899786+00:00"
+  },
+  "headline": "Main quest pro prcky: zápis do základek v únoru, do školek v dubnu",
+  "id": "mesto-kromeriz:874a9b06207beb2f",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-11T10:07:00+01:00",
+  "rewritten_at": "2026-12-11T15:01:10.899813+00:00",
+  "sensitivity": "volny",
+  "slug": "main-quest-pro-prcky-zapis-do-zakladek-v-unoru-do-skolek-v-dubnu",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "školství"
+  ],
+  "tldr": [
+    {
+      "emoji": "🎒",
+      "label": "School Date",
+      "text": "Prvňáky na školní rok 2027/2028 zapisují městské základky 9. a 10. února 2027."
+    },
+    {
+      "emoji": "🧸",
+      "label": "Kindergarten Time",
+      "text": "Městské školky berou přihlášky 14. a 15. dubna 2027."
+    },
+    {
+      "emoji": "✅",
+      "label": "Free Choice",
+      "text": "Dítě můžou rodiče přihlásit na jakoukoliv základku nebo školku podle sebe."
+    }
+  ]
+}

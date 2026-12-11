@@ -1,0 +1,51 @@
+{
+  "body": [
+    "Tohle si ulož, jestli máš v hlavě nějakou akci pro město. Kroměřížští zastupitelé ve čtvrtek odklepli dotační programy na rok 2027 a na akce můžeš žádat i jako fyzická osoba. Stejnou možnost mají podnikatelé, firmy a střední školy, které chystají něco pro mladé, místní nebo návštěvníky. Lowkey dost otevřená pravidla.",
+    "V kase jsou 3 miliony korun, přesně jako letos. První kolo se otevře 11. ledna a zavře 22. ledna 2027, tak si to booknout do kalendáře včas. V lednu jde žádat na akce i na provoz a činnost. Druhé kolo od 31. května do 14. června 2027 bere už jen akce. Žádosti podáváš online v systému Grantys, kde se musíš nejdřív zaregistrovat. Dotace má na starost Adriana Skálová z odboru investic.",
+    "Teď ta méně fancy část. Město pokryje nejvýš 70 % celkových nákladů a zbytek dáváš ty. U akcí s dotací do 10 000 korun může město zaplatit úplně všechno. Na provoz a činnost dosáhnou neziskovky, které v Kroměříži sídlí nebo tu fungují. V sociální a zdravotní oblasti stačí, když aktivity organizace s městem souvisejí. O žádostech do 250 000 korun rozhodují radní, větší jdou před zastupitele.",
+    "Peníze míří do kultury, sportu, turismu, školství, životního prostředí, sociální a zdravotní oblasti, na prezentaci města a partnerských měst a na volný čas dětí, mládeže i seniorů. Starosta Tomáš Opatrný připomněl, že neziskovky dostanou další peníze ještě přímo z městského rozpočtu, protože vedení města považuje jejich podporu za zásadní. Celkově tak půjde o výrazně víc. Máš nápad a chybí ti prachy? Bet, leden je tvůj."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 8,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.622,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-11T15:01:47.857533+00:00"
+  },
+  "headline": "Lowkey šance na prachy: Kroměříž pustí 3 miliony na akce a spolky",
+  "id": "mesto-kromeriz:0019d73031470a6a",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-11T10:06:00+01:00",
+  "rewritten_at": "2026-12-11T15:01:47.857560+00:00",
+  "sensitivity": "volny",
+  "slug": "lowkey-sance-na-prachy-kromeriz-pusti-3-miliony-na-akce-a-spolky",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "peníze",
+    "akce",
+    "radnice"
+  ],
+  "tldr": [
+    {
+      "emoji": "📅",
+      "label": "When To Apply",
+      "text": "První kolo žádostí běží od 11. do 22. ledna 2027, druhé jen pro akce od 31. května do 14. června 2027."
+    },
+    {
+      "emoji": "💸",
+      "label": "Money Pot",
+      "text": "V dotačních programech jsou na příští rok 3 miliony korun, stejně jako letos."
+    },
+    {
+      "emoji": "🙋",
+      "label": "Who Can Apply",
+      "text": "O peníze na akci si řeknou i jednotlivci, podnikatelé, firmy a střední školy, nejen neziskovky."
+    }
+  ]
+}
