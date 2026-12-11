@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-10T09:36:43.063863+00:00",
+  "stazeno": "2026-12-11T03:26:50.023542+00:00",
   "terminy": [
     {
       "akce_id": 11895,
@@ -4711,102 +4711,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11953,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21848,
-      "konec": "2026-12-10T17:00:00",
-      "misto": "Knihovna Kroměřížska",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Slovanské náměstí 3920"
-      },
-      "misto_gps": [
-        49.292074,
-        17.395305
-      ],
-      "misto_web": "http://www.knihkm.cz/",
-      "nazev": "O čertovi",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11953.jpg",
-      "perex": "Klub Puntička - zastavení nad knihou Pavla Čecha.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-11-05T10:58:14",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.knihkm.cz/kalendar-akci.html",
-      "youtube": "",
-      "zacatek": "2026-12-10T10:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11926,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21809,
-      "konec": "2026-12-10T20:00:00",
-      "misto": "Galerie Pekelné sáně",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Malý Val 1512"
-      },
-      "misto_gps": [
-        49.297769,
-        17.389164
-      ],
-      "misto_web": "https://www.pekelnesane.cz",
-      "nazev": "Komentovaná prohlídka sbírky Pekelné sáně",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11926.jpg",
-      "perex": "Opět budete mít příležitost projít si sbírku zakladatele galerie a soukromého sběratele Josefa Maixnera. Tentokrát se zaměříme nejnovější přírůstky a také kmenové koberce, které se nevešly do nedávné výstavy a dosud ještě nebyly vystaveny.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Přednášky a besedy",
-      "typ_id": 12,
-      "upraveno": "2026-10-20T13:31:55",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.pekelnesane.cz/ctvrtky/komentovana-prohlidka-sbirky-pekelne-sane-120",
-      "youtube": "",
-      "zacatek": "2026-12-10T18:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11687,
-      "cena": 160,
-      "cena_pozn": "zahájení předprodeje 22. 9. 2026",
-      "id": 21516,
-      "konec": "2026-12-10T20:30:00",
-      "misto": "Klub Starý pivovar",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Prusinovského 114"
-      },
-      "misto_gps": [
-        49.29772,
-        17.393386
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24802-stary-pivovar",
-      "nazev": "Den, kdy unesli papeže",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11687.jpg",
-      "perex": "Newyorský taxikář Samuel Leibowitz, muž s velkým srdcem a svérázným smyslem pro spravedlnost, využije zmatku při papežově návštěvě New Yorku a prostě ho „unese“. Jako výkupné však nechce peníze, ale aby se na celém světě na 24 hodin přestalo válčit. A zatímco venku šílí policie, armáda i média, uvnitř Samuelova domu Papež Albrecht IV. v zástěře pomáhá Samuelově ženě Sáře loupat brambory k obědu….",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Divadlo",
-      "typ_id": 8,
-      "upraveno": "2026-09-23T14:57:26",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/den-kdy-unesli-papeze",
-      "youtube": "",
-      "zacatek": "2026-12-10T19:00:00",
       "zdarma": false
     },
     {
@@ -6958,6 +6862,43 @@
       "zdarma": false
     },
     {
+      "akce_id": 12102,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 22041,
+      "kino": {
+        "format": "česky | 2D",
+        "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
+        "stopaz": "asi 1 hodina a 49 minut"
+      },
+      "konec": "2027-01-03T19:19:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Lajna - konečně film! (CZE 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12102.jpg",
+      "perex": "Komedie Režie: Vladimír Skorka Hrají: Jiří Langmajer, Hana Vagnerová, Václav Neužil, Michal Suchánek, Michal Isteník a další",
+      "poznamka": "předpremiéra",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-12-10T18:31:14",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/lajna-konecne-film",
+      "youtube": "xSlefMRlDPs",
+      "zacatek": "2027-01-03T17:30:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 12092,
       "cena": 0,
       "cena_pozn": "Benefice pro DOZP Barborka",
@@ -6980,6 +6921,44 @@
       "web": "",
       "youtube": "",
       "zacatek": "2027-01-06T16:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12103,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 22044,
+      "kino": {
+        "format": "titulky | 2D",
+        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
+        "puvodni_nazev": "Robert Richardson: The White Devil",
+        "stopaz": "asi 1 hodina a 45 minut"
+      },
+      "konec": "2027-01-06T21:45:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Robert Richardson: Bílý ďábel (USA/CZE 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12103.jpg",
+      "perex": "Dokumentární / Životopisný Režie: Jana Hojdová Hrají: Robert Richardson, Jana Hojdová, Oliver Stone, Quentin Tarantino, Martin Scorsese, Woody Harrelson a další",
+      "poznamka": "titulky",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-12-10T18:31:44",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/robert-richardson-bily-dabel",
+      "youtube": "yZQsQPfK64w",
+      "zacatek": "2027-01-06T20:00:00",
       "zdarma": false
     },
     {
@@ -7015,6 +6994,81 @@
       "zdarma": false
     },
     {
+      "akce_id": 12104,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 22045,
+      "kino": {
+        "format": "titulky | 2D",
+        "pristupnost": "nepřístupné pro nezletilé osoby do 18 let",
+        "puvodni_nazev": "Werwulf",
+        "stopaz": "asi 2 hodiny"
+      },
+      "konec": "2027-01-07T21:00:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Vlkodlak (USA/UK 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12104.jpg",
+      "perex": "Upozornění! Film je klasifikován jako NEPŘÍSTUPNÝ pro nezletileté osoby do 18 LET!",
+      "poznamka": "titulky",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-12-10T18:32:21",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/vlkodlak",
+      "youtube": "Fu_co1rYgVU",
+      "zacatek": "2027-01-07T19:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12102,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 22042,
+      "kino": {
+        "format": "česky | 2D",
+        "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
+        "stopaz": "asi 1 hodina a 49 minut"
+      },
+      "konec": "2027-01-08T21:49:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Lajna - konečně film! (CZE 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12102.jpg",
+      "perex": "Komedie Režie: Vladimír Skorka Hrají: Jiří Langmajer, Hana Vagnerová, Václav Neužil, Michal Suchánek, Michal Isteník a další",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-12-10T18:31:14",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/lajna-konecne-film",
+      "youtube": "xSlefMRlDPs",
+      "zacatek": "2027-01-08T20:00:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 12101,
       "cena": 250,
       "cena_pozn": "",
@@ -7044,6 +7098,81 @@
       "web": "https://www.klubickokm.cz/vzdelani-pro-rodice/",
       "youtube": "",
       "zacatek": "2027-01-09T09:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12102,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 22043,
+      "kino": {
+        "format": "česky | 2D",
+        "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
+        "stopaz": "asi 1 hodina a 49 minut"
+      },
+      "konec": "2027-01-09T19:19:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Lajna - konečně film! (CZE 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12102.jpg",
+      "perex": "Komedie Režie: Vladimír Skorka Hrají: Jiří Langmajer, Hana Vagnerová, Václav Neužil, Michal Suchánek, Michal Isteník a další",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-12-10T18:31:14",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/lajna-konecne-film",
+      "youtube": "xSlefMRlDPs",
+      "zacatek": "2027-01-09T17:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12104,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 22046,
+      "kino": {
+        "format": "titulky | 2D",
+        "pristupnost": "nepřístupné pro nezletilé osoby do 18 let",
+        "puvodni_nazev": "Werwulf",
+        "stopaz": "asi 2 hodiny"
+      },
+      "konec": "2027-01-09T22:00:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Vlkodlak (USA/UK 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12104.jpg",
+      "perex": "Upozornění! Film je klasifikován jako NEPŘÍSTUPNÝ pro nezletileté osoby do 18 LET!",
+      "poznamka": "titulky",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-12-10T18:32:21",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/vlkodlak",
+      "youtube": "Fu_co1rYgVU",
+      "zacatek": "2027-01-09T20:00:00",
       "zdarma": false
     }
   ],

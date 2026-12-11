@@ -195,6 +195,11 @@
     "pristupnost": "přístupné bez omezení",
     "stopaz": "asi 1 hodina a 47 minut"
   },
+  "https://www.dk-kromeriz.cz/lajna-konecne-film": {
+    "format": "česky | 2D",
+    "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
+    "stopaz": "asi 1 hodina a 49 minut"
+  },
   "https://www.dk-kromeriz.cz/lecive-ucinky-sebeklamu": {
     "format": "česky | 2D",
     "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
@@ -249,6 +254,12 @@
     "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
     "stopaz": "asi 1 hodina a 50 minut"
   },
+  "https://www.dk-kromeriz.cz/robert-richardson-bily-dabel": {
+    "format": "titulky | 2D",
+    "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
+    "puvodni_nazev": "Robert Richardson: The White Devil",
+    "stopaz": "asi 1 hodina a 45 minut"
+  },
   "https://www.dk-kromeriz.cz/rozum-a-cit": {
     "format": "titulky | 2D",
     "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
@@ -289,6 +300,12 @@
     "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
     "puvodni_nazev": "Villeneuve: Rise of a Champion",
     "stopaz": "asi 1 hodina a 42 minut"
+  },
+  "https://www.dk-kromeriz.cz/vlkodlak": {
+    "format": "titulky | 2D",
+    "pristupnost": "nepřístupné pro nezletilé osoby do 18 let",
+    "puvodni_nazev": "Werwulf",
+    "stopaz": "asi 2 hodiny"
   },
   "https://www.dk-kromeriz.cz/vsichni-fotri-jsou-lotri": {
     "format": "dabing | 2D",
