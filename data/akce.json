@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-11T20:52:15.009860+00:00",
+  "stazeno": "2026-12-12T11:05:56.713794+00:00",
   "terminy": [
     {
       "akce_id": 11895,
@@ -4711,75 +4711,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12026,
-      "cena": 160,
-      "cena_pozn": "",
-      "id": 21952,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
-        "stopaz": "asi 1 hodina a 47 minut"
-      },
-      "konec": "2026-12-11T19:17:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Primetime (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12026.jpg",
-      "perex": "Thriller / Drama / Krimi Režie: Lance Oppenheim Hrají: Robert Pattinson, Merritt Wever, Anna Faris, Skyler Gisondo, Bokeem Woodbine a další",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-19T09:34:47",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/primetime",
-      "youtube": "xFMiM6myxQs",
-      "zacatek": "2026-12-11T17:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12088,
-      "cena": 250,
-      "cena_pozn": "",
-      "id": 22023,
-      "konec": "2026-12-11T23:45:00",
-      "misto": "Stará masna",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Hulínská 2352"
-      },
-      "misto_gps": [
-        49.307275,
-        17.406919
-      ],
-      "misto_web": "https://www.stara-masna.cz/",
-      "nazev": "Sting 4.0",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12088.jpg",
-      "perex": "Koncert tribute bandu",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Divadlo",
-      "typ_id": 8,
-      "upraveno": "2026-12-08T06:49:52",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.stara-masna.cz",
-      "youtube": "",
-      "zacatek": "2026-12-11T20:30:00",
       "zdarma": false
     },
     {
@@ -7269,6 +7200,38 @@
       "web": "https://www.hkkm.cz",
       "youtube": "",
       "zacatek": "2027-01-10T16:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 9639,
+      "cena": 100,
+      "cena_pozn": "",
+      "id": 22037,
+      "konec": "2027-01-11T18:30:00",
+      "misto": "Klubíčko Kroměříž",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Albertova 4062"
+      },
+      "misto_gps": [
+        49.290614,
+        17.385099
+      ],
+      "misto_web": "http://www.klubickokm.cz/",
+      "nazev": "Diskuzní skupina: Sdílecí ženský kruh",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/9639.jpg",
+      "perex": "Setkání vhodné pro každou ženu, která je ráda v přítomnosti ženské energie.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-07-05T16:27:07",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.klubickokm.cz",
+      "youtube": "",
+      "zacatek": "2027-01-11T16:30:00",
       "zdarma": false
     }
   ],
