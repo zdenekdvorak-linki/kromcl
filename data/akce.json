@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-12T11:05:56.713794+00:00",
+  "stazeno": "2026-12-13T02:53:44.031688+00:00",
   "terminy": [
     {
       "akce_id": 11895,
@@ -4714,63 +4714,6 @@
       "zdarma": false
     },
     {
-      "akce_id": 11186,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 20772,
-      "konec": "2026-12-12T13:00:00",
-      "misto": "Hanácké náměstí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Hanácké náměstí"
-      },
-      "misto_gps": [
-        49.293428,
-        17.389753
-      ],
-      "misto_web": "",
-      "nazev": "Farmářské trhy",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11186.jpg",
-      "perex": "Farmářské trhy",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Jarmarky, trhy a gastro",
-      "typ_id": 15,
-      "upraveno": "2026-03-16T07:18:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-12T09:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11940,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21830,
-      "konec": "2026-12-12T20:00:00",
-      "misto": "",
-      "misto_adresa": {},
-      "misto_gps": [],
-      "misto_web": "",
-      "nazev": "Vánoční Ztracená ✨",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11940.jpg",
-      "perex": "Ztracená ulice pod rouškou Vánoc. Živá hudba, jazz, groove, piano, viola, saxofon i zpěv, jedinečné trhy, vůně svařáku a dobrého jídla. Přijďte se setkat a užít si jedinečni předvánoční čas.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Jarmarky, trhy a gastro",
-      "typ_id": 15,
-      "upraveno": "2026-10-26T12:36:27",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-12T09:00:00",
-      "zdarma": false
-    },
-    {
       "akce_id": 12034,
       "cena": 80,
       "cena_pozn": "Ceník jednosměrného jízdného pro cestující starší 15 let: 01 - 05 km = 30 Kč 06 - 09 km = 40 Kč 10 - 13 km = 50 Kč 14 - 17 km = 60 Kč 18 - 20 km = 80 Kč Ceník jednosměrného jízdného pro děti od 6 do 15 let: 01 - 09 km = 20 Kč 10 - 13 km = 30 Kč 14 - 17 km = 40 Kč 18 - 20 km = 50 Kč Jednosměrná jízdenka pro zvíře = 30 Kč. Děti do 6 let jezdí zdarma. Prodej jízdenek pouze ve vlaku, předprodej ani rezervace jízdenek se nezavádí. Platba je možná pouze v hotovosti nebo prostřednictvím QR kódu.",
@@ -4793,38 +4736,6 @@
       "web": "https://www.kmdraha.cz/akce/75-adventni-jizdy-hurvinkem-do-tovacova",
       "youtube": "",
       "zacatek": "2026-12-12T09:15:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11971,
-      "cena": 0,
-      "cena_pozn": "350 Kč za osobu",
-      "id": 21869,
-      "konec": "2026-12-12T16:00:00",
-      "misto": "Muzeum Kroměřížska",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Velké náměstí 38"
-      },
-      "misto_gps": [
-        49.299106,
-        17.392644
-      ],
-      "misto_web": "http://www.muzeum-km.cz/",
-      "nazev": "Vánoční vlnění s Ivanou Langrovou",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11971.jpg",
-      "perex": "Vánoční dílna",
-      "poznamka": "Tvoření probíhá ve dvou blocích, a to od 10 do 12 a od 14 do 16 hodin.",
-      "pro_deti": true,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-11-09T15:25:30",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-12T10:00:00",
       "zdarma": false
     },
     {
@@ -4857,76 +4768,6 @@
       "web": "",
       "youtube": "",
       "zacatek": "2026-12-12T15:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12010,
-      "cena": 180,
-      "cena_pozn": "děti: 130 Kč, zahájení předprodeje 15. 11. 2026",
-      "id": 21913,
-      "konec": "2026-12-12T16:30:00",
-      "misto": "Dům kultury v Kroměříži",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Tovačovského 2828"
-      },
-      "misto_gps": [
-        49.298481,
-        17.399122
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/",
-      "nazev": "Vánoce v naší chaloupce",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12010.jpg",
-      "perex": "Andílek chce chytit kouzelného kapříka, aby o vánocích dětem plnil jejich přání. Jenže čert nikdy nespí. Kapříka získá pro sebe, aby nemusel sám nic dělat a mohl jen lenošit. Andílek naštěstí zabloudí k tetce Lidušce, která má pro každého dobrou radu. Čertisko nakonec odtáhne s nepořízenou a andílkův kapřík je zase volný.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Divadlo",
-      "typ_id": 8,
-      "upraveno": "2026-11-13T16:56:00",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/vanoce-v-nasi-chaloupce",
-      "youtube": "",
-      "zacatek": "2026-12-12T15:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12027,
-      "cena": 160,
-      "cena_pozn": "",
-      "id": 21953,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
-        "puvodni_nazev": "Ink",
-        "stopaz": "asi 1 hodina a 56 minut"
-      },
-      "konec": "2026-12-12T21:56:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Bulvár (USA/UK 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12027.jpg",
-      "perex": "Drama / Thriller / Životopisný Režie: Danny Boyle Hrají: Jack O'Connell, Guy Pearce, Claire Foy, Brian Gleeson, Jonathan Hyde, Patrick Kennedy a další",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-19T09:34:35",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/bulvar",
-      "youtube": "3hQzHpbJiHU",
-      "zacatek": "2026-12-12T20:00:00",
       "zdarma": false
     },
     {
