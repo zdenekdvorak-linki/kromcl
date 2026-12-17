@@ -1,0 +1,48 @@
+{
+  "body": [
+    "Jestli tě ještě čeká nějaké papírování na úřadě, času máš lowkey míň, než si myslíš. Kroměřížská radnice na konci roku 2026 zkracuje provoz. Ve středu 23. prosince tam můžeš dorazit jen dopoledne, protože radnice má otevřeno do 13:00.",
+    "O týden později to radnice zopakuje. Ve středu 30. prosince máš na vyřízení věcí zase čas jen do 13:00. Odpoledne už si můžeš v klidu jít chillovat.",
+    "Ve čtvrtek 31. prosince tě radnice vyghostí na celý den, protože má zavřeno. Kdo počítal s tím, že všechno dořeší na Silvestra, chytí L. Nechávat úřední věci na poslední den v roce byl stejně red flag."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 4,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.252,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-17T16:34:38.575022+00:00"
+  },
+  "headline": "Radnice na konci roku jede v nerf režimu, Silvestr si dává úplně off",
+  "id": "mesto-kromeriz:b948a0998a8aa507",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-17T13:07:44+01:00",
+  "rewritten_at": "2026-12-17T16:34:38.575041+00:00",
+  "sensitivity": "volny",
+  "slug": "radnice-na-konci-roku-jede-v-nerf-rezimu-silvestr-si-dava-uplne-off",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "radnice"
+  ],
+  "tldr": [
+    {
+      "emoji": "🕐",
+      "label": "Short Wednesday",
+      "text": "Ve středu 23. prosince má radnice v Kroměříži otevřeno jen do 13:00."
+    },
+    {
+      "emoji": "🔁",
+      "label": "Round Two",
+      "text": "Ve středu 30. prosince platí znovu zkrácený provoz do 13:00."
+    },
+    {
+      "emoji": "🚪🔒",
+      "label": "Closed Doors",
+      "text": "Ve čtvrtek 31. prosince je radnice zavřená."
+    }
+  ]
+}
