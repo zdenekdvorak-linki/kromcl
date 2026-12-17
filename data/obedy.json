@@ -1,30 +1,30 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-16",
+      "den": "2026-12-17",
       "menu": {},
-      "stazeno": "2026-12-16T12:23:48+00:00"
+      "stazeno": "2026-12-17T09:48:55+00:00"
     },
     "earnest": {
-      "den": "2026-12-16",
+      "den": "2026-12-17",
       "menu": {},
-      "stazeno": "2026-12-16T12:23:50+00:00"
+      "stazeno": "2026-12-17T09:48:57+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-16",
+      "den": "2026-12-17",
       "menu": {
         "jidla": [
           {
             "cena": 139,
-            "nazev": "Bramborové šulánky s mákem, přelité máslem"
+            "nazev": "Srbské vepřové rizoto, strouhaný sýr, okurek"
           },
           {
             "cena": 149,
-            "nazev": "Farmářská krkovička (restované fazolky, anglická slanina), americké brambory"
+            "nazev": "Uzené maso s cibulkou, kysané zelí, bramborový knedlík"
           },
           {
-            "cena": 159,
-            "nazev": "Kuřecí roláda, jasmínová rýže, okurek"
+            "cena": 179,
+            "nazev": "Vepřová líčka na červeném víně a kořenové zelenině, bramborová kaše"
           },
           {
             "cena": 199,
@@ -34,20 +34,20 @@
         "polevky": [
           {
             "cena": 20,
-            "nazev": "Čočková"
+            "nazev": "Staročeský oukrop"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-12-16T12:23:52+00:00"
+      "stazeno": "2026-12-17T09:48:58+00:00"
     },
     "nova-bohemia": {
-      "den": "2026-12-16",
+      "den": "2026-12-17",
       "menu": {
         "jidla": [
           {
-            "cena": 185,
-            "nazev": "M1: Steak z kotlety 160g se sázeným vejcem a slaninovým chipsem, pepřová omáčka, hranolky, domácí tatarka"
+            "cena": 175,
+            "nazev": "M1: Kuřecí prsíčka 150g grilovaná ve slanině, BBQ omáčka, sweet kukuřice, domácí americké brambory, bluecheese dip"
           },
           {
             "cena": 180,
@@ -68,20 +68,20 @@
         ],
         "polevky": [
           {
-            "cena": 35,
-            "nazev": "Krupicová s vejci"
+            "cena": 40,
+            "nazev": "Čočková s párkem"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-12-16T12:23:53+00:00"
+      "stazeno": "2026-12-17T09:48:58+00:00"
     },
     "sladovna": {
-      "den": "2026-12-16",
+      "den": "2026-12-17",
       "menu": {},
       "otisk": "5745eb5e908dd60a",
       "otisk_od": "2026-12-14",
-      "stazeno": "2026-12-16T12:23:54+00:00"
+      "stazeno": "2026-12-17T09:48:59+00:00"
     }
   }
 }

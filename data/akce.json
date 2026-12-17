@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-16T21:44:11.021598+00:00",
+  "stazeno": "2026-12-17T09:48:53.824239+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4647,202 +4647,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11993,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21896,
-      "konec": "2026-12-16T17:00:00",
-      "misto": "Velké náměstí - Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Velké náměstí"
-      },
-      "misto_gps": [
-        49.298815,
-        17.393019
-      ],
-      "misto_web": "",
-      "nazev": "Tradiční vánoční polévka",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11993.jpg",
-      "perex": "Tradiční vánoční polévka 16.12.2026 11:00-17:00 pod vánočním stromem, Velké náměstí polévka je vydávána zdarma",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Jarmarky, trhy a gastro",
-      "typ_id": 15,
-      "upraveno": "2026-11-11T15:27:40",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-16T11:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12015,
-      "cena": 180,
-      "cena_pozn": "3D: 190 Kč",
-      "id": 21921,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "stopaz": "asi 2 hodiny a 50 minut"
-      },
-      "konec": "2026-12-16T19:20:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Avengers: Doomsday (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12015.jpg",
-      "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
-      "poznamka": "titulky, předpremiéra",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
-      "youtube": "gVndBKAeoYM",
-      "zacatek": "2026-12-16T16:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12097,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 22032,
-      "konec": "2026-12-16T18:30:00",
-      "misto": "",
-      "misto_adresa": {},
-      "misto_gps": [],
-      "misto_web": "",
-      "nazev": "Vánoční koncert",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12097.jpg",
-      "perex": "Vánoční koncert ZUŠ Kroměříž ve Společenském sále Domu kultury",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-12-10T07:19:53",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-16T17:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12030,
-      "cena": 140,
-      "cena_pozn": "",
-      "id": 21956,
-      "konec": "2026-12-16T20:15:00",
-      "misto": "Zimní stadion",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Obvodová 3474"
-      },
-      "misto_gps": [
-        49.293456,
-        17.406441
-      ],
-      "misto_web": "http://www.szmk.cz/sportoviste/zimni-stadion-kromeriz/page1.html",
-      "nazev": "2. hokejová liga / HK Kroměříž – LHK Jestřábi Prostějov",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12030.jpg",
-      "perex": "2. hokejová liga",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Sport",
-      "typ_id": 13,
-      "upraveno": "2026-11-19T09:34:05",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.hkkm.cz",
-      "youtube": "",
-      "zacatek": "2026-12-16T18:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12016,
-      "cena": 180,
-      "cena_pozn": "",
-      "id": 21932,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "puvodni_nazev": "Dune: Part Three",
-        "stopaz": "asi 2 hodiny a 30 minut"
-      },
-      "konec": "2026-12-16T22:30:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Duna: Část třetí (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12016.jpg",
-      "perex": "Sci-Fi / Akční / Dobrodružný / Drama Režie: Denis Villeneuve Hrají: Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson a další",
-      "poznamka": "titulky, předpremiéra",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:12",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/duna-cast-treti",
-      "youtube": "jNcdoqcOdgk",
-      "zacatek": "2026-12-16T20:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11851,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21720,
-      "konec": "2026-12-16T23:00:00",
-      "misto": "Hvězdárna Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Braunerova 2397"
-      },
-      "misto_gps": [
-        49.2962,
-        17.419075
-      ],
-      "misto_web": "https://www.dk-kromeriz.cz/hvezdarna-kromeriz",
-      "nazev": "Pravidelná pozorování hvězd",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11851.jpg",
-      "perex": "Pravidelná pozorování podzim 2026",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-09-30T10:44:50",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-16T20:00:00",
       "zdarma": false
     },
     {
@@ -6992,6 +6796,38 @@
       "web": "https://www.dk-kromeriz.cz/fleret-2",
       "youtube": "",
       "zacatek": "2027-01-15T19:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11949,
+      "cena": 890,
+      "cena_pozn": "890,- /990,-",
+      "id": 21839,
+      "konec": "2027-01-17T02:00:00",
+      "misto": "Dům kultury v Kroměříži",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Tovačovského 2828"
+      },
+      "misto_gps": [
+        49.298481,
+        17.399122
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/",
+      "nazev": "Kroměřížský ples 2027",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11949.jpg",
+      "perex": "Město Kroměříž, Dům kultury v Kroměříži a Radio Haná vás zvou na večer v té nejlepší společnosti! V sobotu 16. ledna 2027 roztančí Dům kultury už pátý ročník Kroměřížského plesu, tentokrát s elegantním bondovským podtitulem Protřepat, nemíchat.",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Hudba a tanec",
+      "typ_id": 10,
+      "upraveno": "2026-11-04T10:19:17",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/kromerizsky-ples-2027",
+      "youtube": "",
+      "zacatek": "2027-01-16T19:00:00",
       "zdarma": false
     }
   ],
