@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-18T00:36:28.897586+00:00",
+  "stazeno": "2026-12-18T13:52:37.723084+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -5398,6 +5398,31 @@
       "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
       "youtube": "gVndBKAeoYM",
       "zacatek": "2026-12-23T19:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12112,
+      "cena": 0,
+      "cena_pozn": "Dobrovolný příspěvek",
+      "id": 22056,
+      "konec": "2026-12-24T12:00:00",
+      "misto": "",
+      "misto_adresa": {},
+      "misto_gps": [],
+      "misto_web": "",
+      "nazev": "Vánoční krmení koní",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12112.jpg",
+      "perex": "Ve stáji Spolek Farské Dvůr se letos bude konat krmeni koní na Štědrý den.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Zábava",
+      "typ_id": 14,
+      "upraveno": "2026-12-18T06:51:00",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2026-12-24T09:00:00",
       "zdarma": false
     },
     {

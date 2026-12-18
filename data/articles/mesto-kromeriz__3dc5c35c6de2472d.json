@@ -1,0 +1,50 @@
+{
+  "body": [
+    "Konečně W pro všechny, co mají skříň plnou věcí, které už nenosí. Radnice v lednu přidá 6 kontejnerů na textil. Teď jich po Kroměříži stojí 15.",
+    "Nové kontejnery zamíří do místních částí. Dostanou je Kotojedy, Trávník, Postoupky, Těšnovice i Bílany. Další bude na Barbořině, konkrétně v ulici Kazimíra Rudého. Jestli ses odtamtud se starou mikinou musel trmácet přes půl města, tohle je pro tebe fr dobrá zpráva.",
+    "Místostarosta Pavel Motyčka to zdůvodnil tím, že lidi to budou mít s tříděním jednodušší a celý sběr bude efektivnější. Kontejnery radnice přidává spolu s firmou Dimatex CS, která ve městě textil sváží. BTW, zákon obcím ukládá, že textilní odpad musí sbírat zvlášť.",
+    "Loni Kroměřížští vytřídili 180 tun textilu. Z kontejnerů z toho přišlo 140 tun. Plechové krabice na hadry jsou tedy v třídění textilu hlavní hráč, period. Šest dalších kusů je malá věc, ale green flag."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 4,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.404,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-18T13:53:53.735006+00:00"
+  },
+  "headline": "Kroměříž dostane buff na staré hadry: 6 nových kontejnerů na textil",
+  "id": "mesto-kromeriz:3dc5c35c6de2472d",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-18T10:33:56+01:00",
+  "rewritten_at": "2026-12-18T13:53:53.735035+00:00",
+  "sensitivity": "volny",
+  "slug": "kromeriz-dostane-buff-na-stare-hadry-6-novych-kontejneru-na-textil",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "příroda",
+    "radnice"
+  ],
+  "tldr": [
+    {
+      "emoji": "👕",
+      "label": "More Bins",
+      "text": "V lednu přibude po městě 6 kontejnerů na textil, teď jich je 15."
+    },
+    {
+      "emoji": "📍",
+      "label": "New Spots",
+      "text": "Nové kontejnery dostanou Kotojedy, Trávník, Postoupky, Těšnovice, Bílany a Barbořina."
+    },
+    {
+      "emoji": "♻️",
+      "label": "Last Year",
+      "text": "Kroměřížští loni vytřídili 180 tun textilu."
+    }
+  ]
+}
