@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-18T13:52:37.723084+00:00",
+  "stazeno": "2026-12-19T02:10:02.345880+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4647,151 +4647,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12056,
-      "cena": 160,
-      "cena_pozn": "děti: 140 Kč",
-      "id": 21985,
-      "kino": {
-        "format": "dabing | 2D",
-        "pristupnost": "přístupné bez omezení",
-        "puvodni_nazev": "Julenissens verksted",
-        "stopaz": "asi 1 hodina a 13 minut"
-      },
-      "konec": "2026-12-18T15:43:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Santova kouzelná dílna (NOR 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12056.jpg",
-      "perex": "Animovaný / Rodinný / Muzikál / Dobrodružný / Komedie Režie: Mette Tange, Rasmus A. Sivertsen Hrají: Hennie Vanay-Almaas, Jan Gunnar Røise, Lene Kongsvik Johansen, Gisken Armand a další",
-      "poznamka": "dabing",
-      "pro_deti": true,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-12-01T07:29:50",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/santova-kouzelna-dilna",
-      "youtube": "5UTKlmEG4Q4",
-      "zacatek": "2026-12-18T14:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12016,
-      "cena": 180,
-      "cena_pozn": "",
-      "id": 21934,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "puvodni_nazev": "Dune: Part Three",
-        "stopaz": "asi 2 hodiny a 30 minut"
-      },
-      "konec": "2026-12-18T19:00:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Duna: Část třetí (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12016.jpg",
-      "perex": "Sci-Fi / Akční / Dobrodružný / Drama Režie: Denis Villeneuve Hrají: Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson a další",
-      "poznamka": "dabing",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:12",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/duna-cast-treti",
-      "youtube": "jNcdoqcOdgk",
-      "zacatek": "2026-12-18T16:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11802,
-      "cena": 1090,
-      "cena_pozn": "základní od 10. řady: 990 Kč, základní od 17. řady: 890 Kč, zahájení předprodeje 16. 9. 2026",
-      "id": 21654,
-      "konec": "2026-12-18T20:30:00",
-      "misto": "Dům kultury v Kroměříži",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Tovačovského 2828"
-      },
-      "misto_gps": [
-        49.298481,
-        17.399122
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/",
-      "nazev": "Vánoční Čechomor",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11802.jpg",
-      "perex": "Česko-moravská hudební skupina, která originálním způsobem zpracovává lidové písně. Na scéně působí již přes třicet let. Za tu dobu se Čechomor mnohokrát proměnil jak personálně, tak stylem hudby. Jeho charakteristickým rysem ale vždy zůstala nápaditost aranžmá, osobitá interpretace a inspirace v lidové písni.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-09-16T09:11:10",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/vanocni-cechomor",
-      "youtube": "",
-      "zacatek": "2026-12-18T19:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12015,
-      "cena": 180,
-      "cena_pozn": "3D: 190 Kč",
-      "id": 21923,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "stopaz": "asi 2 hodiny a 50 minut"
-      },
-      "konec": "2026-12-18T22:50:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Avengers: Doomsday (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12015.jpg",
-      "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
-      "poznamka": "dabing",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
-      "youtube": "gVndBKAeoYM",
-      "zacatek": "2026-12-18T20:00:00",
       "zdarma": false
     },
     {
@@ -6815,6 +6670,38 @@
       "web": "https://www.dk-kromeriz.cz/milovnik-ne-bojovnik",
       "youtube": "fmkeOvR46Hc",
       "zacatek": "2027-01-17T20:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 10377,
+      "cena": 100,
+      "cena_pozn": "",
+      "id": 22038,
+      "konec": "2027-01-18T18:30:00",
+      "misto": "Klubíčko Kroměříž",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Albertova 4062"
+      },
+      "misto_gps": [
+        49.290614,
+        17.385099
+      ],
+      "misto_web": "http://www.klubickokm.cz/",
+      "nazev": "Cyklus besed: Skloubení podnikání a mateřství",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/10377.jpg",
+      "perex": "Besedy pro rodiče malých dětí, kteří přemýšlí nad slaďování rodinného a pracovního života.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-09T19:00:53",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.klubickokm.cz",
+      "youtube": "",
+      "zacatek": "2027-01-18T16:30:00",
       "zdarma": false
     }
   ],
