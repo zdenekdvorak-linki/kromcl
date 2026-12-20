@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-19T14:10:19.232852+00:00",
+  "stazeno": "2026-12-20T06:19:27.535060+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4679,131 +4679,6 @@
       "web": "",
       "youtube": "zqJ8e-Q-aL0",
       "zacatek": "2026-12-19T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11991,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21894,
-      "konec": "2026-12-19T21:00:00",
-      "misto": "",
-      "misto_adresa": {},
-      "misto_gps": [],
-      "misto_web": "",
-      "nazev": "Vánoční setkání v útulku",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11991.jpg",
-      "perex": "Naši pejsci a kočičky vás srdečně zvou na vánoční setkání, které se bude konat dne 19.12.2026 v Městském útulku Čápka v Kroměříži. Přijďte s námi posedět u kávičky nebo čaje a povyprávět příběhy o svých mazlíčcích. Rádi uvítáme: deky, ručníky, prostěradla, dezinfekční prostředky, piškoty (lidské i psí), pamlsky a granulky jak pro pejsky, tak pro kočičky. Děkujeme. Budeme se na vás těšit!",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-11-11T15:21:14",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-19T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12038,
-      "cena": 150,
-      "cena_pozn": "Ceník jednosměrného jízdného pro cestující starší 15 let: 01 - 19 km = 70 Kč 20 - 49 km = 110 Kč 50 km a více = 150 Kč Ceník jednosměrného jízdného pro děti od 6 do 15 let: 01 - 19 km = 40 Kč 20 - 49 km = 70 Kč 50 km a více = 110 Kč Děti do 6 let jezdí zdarma. Platba pouze v hotovosti nebo přes QR kód.",
-      "id": 21964,
-      "konec": "2026-12-19T18:00:00",
-      "misto": "",
-      "misto_adresa": {},
-      "misto_gps": [],
-      "misto_web": "",
-      "nazev": "Historickými vlaky z Kroměříže na Vánoční trhy Olomouc",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12038.jpg",
-      "perex": "V sobotu 19. prosince 2026 vypraví spolek Kroměřížská dráha zvláštní vlaky z Kroměříže na Vánoční trhy v Olomouci.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-12-15T10:10:41",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.kmdraha.cz/akce/106-olomouc",
-      "youtube": "",
-      "zacatek": "2026-12-19T07:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12015,
-      "cena": 180,
-      "cena_pozn": "3D: 190 Kč",
-      "id": 21924,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "stopaz": "asi 2 hodiny a 50 minut"
-      },
-      "konec": "2026-12-19T16:50:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Avengers: Doomsday (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12015.jpg",
-      "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
-      "poznamka": "3D, dabing",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
-      "youtube": "gVndBKAeoYM",
-      "zacatek": "2026-12-19T14:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12023,
-      "cena": 160,
-      "cena_pozn": "",
-      "id": 21986,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 15 let",
-        "puvodni_nazev": "Violent Night 2",
-        "stopaz": "asi 1 hodina a 50 minut"
-      },
-      "konec": "2026-12-19T22:20:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Šílená noc 2 (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12023.jpg",
-      "perex": "Akční / Komedie / Thriller Režie: Tommy Wirkola Hrají: David Harbour, Kristen Bell, Jared Harris, Joe Pantoliano, Daniela Melchior, Andrew Bachelor a další",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-30T16:36:29",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/silena-noc-2",
-      "youtube": "0Avn2QAxyMc",
-      "zacatek": "2026-12-19T20:30:00",
       "zdarma": false
     },
     {
@@ -6702,6 +6577,38 @@
       "web": "https://www.klubickokm.cz",
       "youtube": "",
       "zacatek": "2027-01-18T16:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12071,
+      "cena": 0,
+      "cena_pozn": "Vstupné dobrovolné",
+      "id": 22003,
+      "konec": "2027-01-19T20:30:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Koncert pedagogů konzervatoře",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12071.jpg",
+      "perex": "Na koncertě uslyšíte renomované pedagogy Konzervatoře P. J. Vejvanovského v pestrém programu skladeb. Jako bonus vystoupí pěvecký sbor sestavený jen pro tento koncert z mnoha pedagogů - přijďte si poslechnout!",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Hudba a tanec",
+      "typ_id": 10,
+      "upraveno": "2026-12-08T06:45:04",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.konzkm.cz",
+      "youtube": "",
+      "zacatek": "2027-01-19T19:00:00",
       "zdarma": false
     }
   ],
