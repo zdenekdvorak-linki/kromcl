@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-20T06:19:27.535060+00:00",
+  "stazeno": "2026-12-20T18:21:51.973533+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4797,7 +4797,7 @@
       "pro_deti": true,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-01T07:29:40",
+      "upraveno": "2026-12-20T18:03:22",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
@@ -5047,7 +5047,7 @@
       "pro_deti": true,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-01T07:29:40",
+      "upraveno": "2026-12-20T18:03:22",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
@@ -5242,7 +5242,7 @@
       "pro_deti": true,
       "typ": "Kino",
       "typ_id": 11,
-      "upraveno": "2026-12-01T07:29:40",
+      "upraveno": "2026-12-20T18:03:22",
       "vicedenni": false,
       "vstupenky": "",
       "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
@@ -6049,6 +6049,44 @@
       "web": "https://www.dk-kromeriz.cz/vlkodlak",
       "youtube": "Fu_co1rYgVU",
       "zacatek": "2027-01-09T20:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12057,
+      "cena": 160,
+      "cena_pozn": "děti: 140 Kč",
+      "id": 22058,
+      "kino": {
+        "format": "dabing | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "The Angry Birds Movie 3",
+        "stopaz": "asi 1 hodina a 36 minut"
+      },
+      "konec": "2027-01-10T16:36:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "Angry Birds ve filmu 3 (USA 2026)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12057.jpg",
+      "perex": "Animovaný / Komedie / Dobrodružný Režie: John Rice Hrají: Jason Sudeikis, Josh Gad, Emma Myers, Lily James, Danny McBride, Keke Palmer a další",
+      "poznamka": "dabing",
+      "pro_deti": true,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-12-20T18:03:22",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
+      "youtube": "vgj9TYn26I4",
+      "zacatek": "2027-01-10T15:00:00",
       "zdarma": false
     },
     {
