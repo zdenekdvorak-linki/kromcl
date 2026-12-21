@@ -1,0 +1,511 @@
+{
+  "body": [
+    "Bruh, kino Nadsklepí jede o svátcích jak o závod. Celý týden tam promítají Avengers ve 3D, Dunu, Jumanji i Angry Birds, takže máš kam utéct od cukroví. K tomu přidej Rybovu mši, koně na Štědrý den a v neděli historické motoráčky, a máš vánoční týden, za který se nemusíš stydět."
+  ],
+  "dny": [
+    {
+      "den": "2026-12-21",
+      "terminy": [
+        {
+          "akce_id": 12015,
+          "cena": 180,
+          "cena_pozn": "3D: 190 Kč",
+          "id": 21926,
+          "kino": {
+            "format": "titulky | 2D",
+            "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
+            "stopaz": "asi 2 hodiny a 50 minut"
+          },
+          "konec": "2026-12-21T17:50:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Avengers: Doomsday (USA 2026)",
+          "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
+          "poznamka": "dabing",
+          "pro_deti": false,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
+          "youtube": "gVndBKAeoYM",
+          "zacatek": "2026-12-21T15:00:00",
+          "zdarma": false
+        },
+        {
+          "akce_id": 12016,
+          "cena": 180,
+          "cena_pozn": "",
+          "id": 21936,
+          "kino": {
+            "format": "titulky | 2D",
+            "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
+            "puvodni_nazev": "Dune: Part Three",
+            "stopaz": "asi 2 hodiny a 30 minut"
+          },
+          "konec": "2026-12-21T21:30:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Duna: Část třetí (USA 2026)",
+          "perex": "Sci-Fi / Akční / Dobrodružný / Drama Režie: Denis Villeneuve Hrají: Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson a další",
+          "poznamka": "titulky",
+          "pro_deti": false,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/duna-cast-treti",
+          "youtube": "jNcdoqcOdgk",
+          "zacatek": "2026-12-21T19:00:00",
+          "zdarma": false
+        }
+      ],
+      "text": "Duna a Avengers v jeden den, to je double feature, co se nevidí často. Na Avengers počítej s 3D brýlemi typu CinemaNext, bez nich to bude dost Ohio-coded zážitek."
+    },
+    {
+      "den": "2026-12-22",
+      "terminy": [
+        {
+          "akce_id": 12015,
+          "cena": 180,
+          "cena_pozn": "3D: 190 Kč",
+          "id": 21927,
+          "kino": {
+            "format": "titulky | 2D",
+            "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
+            "stopaz": "asi 2 hodiny a 50 minut"
+          },
+          "konec": "2026-12-22T21:50:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Avengers: Doomsday (USA 2026)",
+          "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
+          "poznamka": "3D, dabing",
+          "pro_deti": false,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
+          "youtube": "gVndBKAeoYM",
+          "zacatek": "2026-12-22T19:00:00",
+          "zdarma": false
+        }
+      ],
+      "text": "Úterý patří jenom Avengers ve 3D. Jestli jsi je v pondělí nestihl, tohle je druhá šance, bet."
+    },
+    {
+      "den": "2026-12-23",
+      "terminy": [
+        {
+          "akce_id": 12057,
+          "cena": 160,
+          "cena_pozn": "děti: 140 Kč",
+          "id": 21988,
+          "kino": {
+            "format": "dabing | 2D",
+            "pristupnost": "přístupné bez omezení",
+            "puvodni_nazev": "The Angry Birds Movie 3",
+            "stopaz": "asi 1 hodina a 36 minut"
+          },
+          "konec": "2026-12-23T15:36:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Angry Birds ve filmu 3 (USA 2026)",
+          "perex": "Animovaný / Komedie / Dobrodružný Režie: John Rice Hrají: Jason Sudeikis, Josh Gad, Emma Myers, Lily James, Danny McBride, Keke Palmer a další",
+          "poznamka": "dabing",
+          "pro_deti": true,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
+          "youtube": "vgj9TYn26I4",
+          "zacatek": "2026-12-23T14:00:00",
+          "zdarma": false
+        },
+        {
+          "akce_id": 12049,
+          "cena": 160,
+          "cena_pozn": "",
+          "id": 21976,
+          "kino": {
+            "format": "dabing | 2D",
+            "pristupnost": "přístupné bez omezení",
+            "puvodni_nazev": "Jumanji: Open World",
+            "stopaz": "asi 2 hodiny a 1 minuta"
+          },
+          "konec": "2026-12-23T18:31:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Jumanji: Velký útěk (USA 2026)",
+          "perex": "Akční / Dobrodružný / Komedie / Fantasy Režie: Jake Kasdan Hrají: Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Awkwafina, Nick Jonas a další",
+          "poznamka": "dabing, předpremiéra",
+          "pro_deti": false,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/jumanji-velky-utek",
+          "youtube": "8KuFi3_jr3M",
+          "zacatek": "2026-12-23T16:30:00",
+          "zdarma": false
+        },
+        {
+          "akce_id": 12015,
+          "cena": 180,
+          "cena_pozn": "3D: 190 Kč",
+          "id": 21928,
+          "kino": {
+            "format": "titulky | 2D",
+            "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
+            "stopaz": "asi 2 hodiny a 50 minut"
+          },
+          "konec": "2026-12-23T22:20:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Avengers: Doomsday (USA 2026)",
+          "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
+          "poznamka": "dabing",
+          "pro_deti": false,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
+          "youtube": "gVndBKAeoYM",
+          "zacatek": "2026-12-23T19:30:00",
+          "zdarma": false
+        }
+      ],
+      "text": "Kino dneska jede ve třech vlnách: Angry Birds pro mladší sourozence, Jumanji s Dwaynem Johnsonem a Jackem Blackem a večer Avengers ve 3D. Tenhle týden je to pro Avengers poslední projekce, kdo ji prošvihne, press F."
+    },
+    {
+      "den": "2026-12-24",
+      "terminy": [
+        {
+          "akce_id": 12112,
+          "cena": 0,
+          "cena_pozn": "Dobrovolný příspěvek",
+          "id": 22056,
+          "konec": "2026-12-24T12:00:00",
+          "misto": "",
+          "nazev": "Vánoční krmení koní",
+          "perex": "Ve stáji Spolek Farské Dvůr se letos bude konat krmeni koní na Štědrý den.",
+          "poznamka": "",
+          "pro_deti": true,
+          "typ": "Zábava",
+          "vicedenni": false,
+          "web": "",
+          "youtube": "",
+          "zacatek": "2026-12-24T09:00:00",
+          "zdarma": false
+        }
+      ],
+      "text": "Štědrý den začíná ve stáji spolku Farské Dvůr krmením koní. Ráno u koní, než doma vypukne štědrovečerní chaos, to je W rozhodnutí."
+    },
+    {
+      "den": "2026-12-25",
+      "terminy": [
+        {
+          "akce_id": 11894,
+          "cena": 50,
+          "cena_pozn": "konkrétní částka vstupného není známa",
+          "id": 21777,
+          "konec": "2026-12-25T23:00:00",
+          "misto": "Kostel Nanebevzetí Panny Marie",
+          "nazev": "Vánoční koncert Jakub Jan Ryba - Česká mše vánoční",
+          "perex": "Vánoční koncert Jakub Jan Ryba - Česká mše vánoční",
+          "poznamka": "",
+          "pro_deti": true,
+          "typ": "Hudba a tanec",
+          "vicedenni": false,
+          "web": "",
+          "youtube": "",
+          "zacatek": "2026-12-25T18:00:00",
+          "zdarma": false
+        }
+      ],
+      "text": "Na Boží hod zní v kostele Nanebevzetí Panny Marie Česká mše vánoční od Jakuba Jana Ryby. Tuhle klasiku znáš i z rádia, ale naživo v kostele má úplně jiné vibes, no cap."
+    },
+    {
+      "den": "2026-12-26",
+      "terminy": [],
+      "text": "Sobota je prázdná, takže se dneska oficiálně chilluje."
+    },
+    {
+      "den": "2026-12-27",
+      "terminy": [
+        {
+          "akce_id": 12039,
+          "cena": 120,
+          "cena_pozn": "Jednosměrné jízdné (dospělý / dítě 6-15 let): 01 - 06 km: 30 Kč / 30 Kč 07 - 15 km: 60 Kč / 30 Kč 16 - 25 km: 90 Kč / 60 Kč 26 a více km: 120 Kč / 90 Kč",
+          "id": 21965,
+          "konec": "2026-12-27T21:45:00",
+          "misto": "",
+          "nazev": "Historickými motoráčky z Kroměříže do Zlína a Vizovic",
+          "perex": "Na poslední prosincovou neděli roku 2026 spolek Kroměřížská dráha připravuje jízdy zvláštních vlaků mezi Kroměříží, Otrokovicemi, Zlínem a Vizovicemi.",
+          "poznamka": "",
+          "pro_deti": false,
+          "typ": "Zábava",
+          "vicedenni": false,
+          "web": "https://www.kmdraha.cz/akce/110-zimni-ozvd",
+          "youtube": "",
+          "zacatek": "2026-12-27T07:45:00",
+          "zdarma": false
+        },
+        {
+          "akce_id": 12057,
+          "cena": 160,
+          "cena_pozn": "děti: 140 Kč",
+          "id": 21989,
+          "kino": {
+            "format": "dabing | 2D",
+            "pristupnost": "přístupné bez omezení",
+            "puvodni_nazev": "The Angry Birds Movie 3",
+            "stopaz": "asi 1 hodina a 36 minut"
+          },
+          "konec": "2026-12-27T16:06:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Angry Birds ve filmu 3 (USA 2026)",
+          "perex": "Animovaný / Komedie / Dobrodružný Režie: John Rice Hrají: Jason Sudeikis, Josh Gad, Emma Myers, Lily James, Danny McBride, Keke Palmer a další",
+          "poznamka": "dabing",
+          "pro_deti": true,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
+          "youtube": "vgj9TYn26I4",
+          "zacatek": "2026-12-27T14:30:00",
+          "zdarma": false
+        },
+        {
+          "akce_id": 12035,
+          "cena": 0,
+          "cena_pozn": "Vstupné dobrovolné.",
+          "id": 21961,
+          "konec": "2026-12-27T17:15:00",
+          "misto": "Kostel Nanebevzetí Panny Marie",
+          "nazev": "Vánoční koncert Moravských madrigalistů",
+          "perex": "Moravští madrigalisté vás srdečně zvou na vánoční koncert! Přijďte si v čase vánočním vychutnat slavnostní hudební odpoledne plné krásných melodií, radosti a sváteční atmosféry.",
+          "poznamka": "",
+          "pro_deti": true,
+          "typ": "Hudba a tanec",
+          "vicedenni": false,
+          "web": "",
+          "youtube": "",
+          "zacatek": "2026-12-27T16:00:00",
+          "zdarma": false
+        },
+        {
+          "akce_id": 12049,
+          "cena": 160,
+          "cena_pozn": "",
+          "id": 21977,
+          "kino": {
+            "format": "dabing | 2D",
+            "pristupnost": "přístupné bez omezení",
+            "puvodni_nazev": "Jumanji: Open World",
+            "stopaz": "asi 2 hodiny a 1 minuta"
+          },
+          "konec": "2026-12-27T19:01:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Jumanji: Velký útěk (USA 2026)",
+          "perex": "Akční / Dobrodružný / Komedie / Fantasy Režie: Jake Kasdan Hrají: Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Awkwafina, Nick Jonas a další",
+          "poznamka": "dabing",
+          "pro_deti": false,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/jumanji-velky-utek",
+          "youtube": "8KuFi3_jr3M",
+          "zacatek": "2026-12-27T17:00:00",
+          "zdarma": false
+        },
+        {
+          "akce_id": 12016,
+          "cena": 180,
+          "cena_pozn": "",
+          "id": 21937,
+          "kino": {
+            "format": "titulky | 2D",
+            "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
+            "puvodni_nazev": "Dune: Part Three",
+            "stopaz": "asi 2 hodiny a 30 minut"
+          },
+          "konec": "2026-12-27T22:30:00",
+          "misto": "Kino Nadsklepí",
+          "nazev": "Duna: Část třetí (USA 2026)",
+          "perex": "Sci-Fi / Akční / Dobrodružný / Drama Režie: Denis Villeneuve Hrají: Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson a další",
+          "poznamka": "titulky",
+          "pro_deti": false,
+          "typ": "Kino",
+          "vicedenni": false,
+          "web": "https://www.dk-kromeriz.cz/duna-cast-treti",
+          "youtube": "jNcdoqcOdgk",
+          "zacatek": "2026-12-27T20:00:00",
+          "zdarma": false
+        }
+      ],
+      "text": "Spolek Kroměřížská dráha vypravuje historické motoráčky mezi Kroměříží, Otrokovicemi, Zlínem a Vizovicemi, Moravští madrigalisté mají vánoční koncert v kostele Nanebevzetí Panny Marie a kino dává ještě jednou Dunu. Neděle je highlight celého týdne."
+    }
+  ],
+  "headline": "Avengers ve 3D, Duna a motoráček do Vizovic: svátky v Kroměříži jsou peak",
+  "id": "pozvanka:2026-12-21",
+  "model": "claude-opus-5-5",
+  "published": "2026-12-21T09:53:59+01:00",
+  "rewritten_at": "2026-12-21T08:53:59.521472+00:00",
+  "sensitivity": "volny",
+  "slug": "akce-v-kromerizi-21-27-prosince-2026",
+  "source": "pozvanka",
+  "source_name": "KROMCL",
+  "tags": [
+    "akce"
+  ],
+  "tldr": [
+    {
+      "emoji": "🎬🍿",
+      "label": "Movie Marathon",
+      "text": "Kino Nadsklepí celý týden promítá Avengers ve 3D, Dunu, Jumanji i Angry Birds."
+    },
+    {
+      "emoji": "🐴🎄",
+      "label": "Christmas Eve",
+      "text": "Štědrý den začíná krmením koní ve stáji spolku Farské Dvůr."
+    },
+    {
+      "emoji": "🚂🎶",
+      "label": "Sunday Banger",
+      "text": "V neděli vyjíždějí historické motoráčky do Zlína a Vizovic a v kostele zpívají Moravští madrigalisté."
+    }
+  ],
+  "typ": "pozvanka",
+  "vystavy": [
+    {
+      "akce_id": 11969,
+      "cena": 0,
+      "cena_pozn": "30 Kč za osobu, která bude vyrábět",
+      "id": 21867,
+      "konec": "2026-12-23T17:00:00",
+      "misto": "Muzeum Kroměřížska",
+      "nazev": "Vánoční tvoření v Muzeu Kroměřížska",
+      "perex": "Samoobslužná dílna",
+      "poznamka": "Tvořit je možné od 9 do 12 a od 12.30 do 17 hodin.",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "vicedenni": true,
+      "web": "",
+      "youtube": "",
+      "zacatek": "2026-12-01T09:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11893,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 21776,
+      "konec": "2026-12-23T19:00:00",
+      "misto": "Velké náměstí - Kroměříž",
+      "nazev": "Šťastné a veselé",
+      "perex": "Vánoční trhy s doprovodným kulturním programem.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Jarmarky, trhy a gastro",
+      "vicedenni": true,
+      "web": "https://www.dk-kromeriz.cz/stastne-a-vesele-2026",
+      "youtube": "",
+      "zacatek": "2026-11-29T10:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12059,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 21991,
+      "konec": "2026-12-31T00:00:00",
+      "misto": "Flow yoga studio",
+      "nazev": "JÓGA NA ZKOUŠKU ve FLOW YOGA STUDIU",
+      "perex": "první návštěva zdarma",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Sport",
+      "vicedenni": true,
+      "web": "https://www.flow-yoga.cz",
+      "youtube": "",
+      "zacatek": "2026-12-03T00:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11116,
+      "cena": 80,
+      "cena_pozn": "snížené: 60 Kč rodinné: 190 Kč",
+      "id": 20676,
+      "konec": "2027-01-03T17:00:00",
+      "misto": "Muzeum Kroměřížska",
+      "nazev": "Nechtěné fotografie a jiné věci. Klára a Jaroslav Stojaníkovi",
+      "perex": "Nechtěné fotografie a jiné věci. Klára a Jaroslav Stojaníkovi",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "vicedenni": true,
+      "web": "https://www.muzeum-km.cz/pripravovane-vystavy/405-nechtene-fotografie-a-jine-veci-klara-a-jaroslav-stojanikovi",
+      "youtube": "",
+      "zacatek": "2026-10-09T09:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11981,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 21884,
+      "konec": "2027-01-31T00:00:00",
+      "misto": "Dům kultury v Kroměříži",
+      "nazev": "Dialog",
+      "perex": "Společná výstava, jejichž dílo představuje uměleckou tvorba Miroslavy Rychtářové a Pavla Gregora, nese název DIALOG a návštěvníci ji mohou vidět od 3. prosince 2026 do konce ledna 2027 ve foyer Domu kultury v Kroměříži. Vernisáž je stanovena na čtvrtek 3. prosince v 17 hodin. Výstavu zahájí Romana Blažková.",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Muzea, výstavy, galerie",
+      "vicedenni": true,
+      "web": "https://www.dk-kromeriz.cz/dialog",
+      "youtube": "",
+      "zacatek": "2026-12-03T17:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12012,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 21915,
+      "konec": "2027-01-31T00:00:00",
+      "misto": "Knihovna Kroměřížska",
+      "nazev": "Kroměříž. Stavební a architektonický vývoj města od 13. do poloviny 17. století",
+      "perex": "Výstava, která byla na konci září zahájena ve foyer kroměřížské radnice, bude nyní přístupná návštěvníkům Knihovny Kroměřížska. Přibližuje podobu města ve středověku a raném novověku, tedy v období před jeho zásadními barokními proměnami.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "vicedenni": true,
+      "web": "https://www.knihkm.cz/",
+      "youtube": "",
+      "zacatek": "2026-12-01T00:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11115,
+      "cena": 80,
+      "cena_pozn": "snížené: 60 Kč rodinné: 190 Kč",
+      "id": 20675,
+      "konec": "2027-02-14T17:00:00",
+      "misto": "Muzeum Kroměřížska",
+      "nazev": "Vyšla hvězda na kraj světa. Vánoční souznění Ludmily Vaškové a Ivany Langrové",
+      "perex": "Vyšla hvězda na kraj světa. Vánoční souznění Ludmily Vaškové a Ivany Langrové",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "vicedenni": true,
+      "web": "https://www.muzeum-km.cz/pripravovane-vystavy/404-vysla-hvezda-na-kraj-sveta-vanocni-souzneni-ludmily-vaskove-a-ivany-langrove",
+      "youtube": "",
+      "zacatek": "2026-11-20T09:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11982,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 21885,
+      "konec": "2027-02-28T00:00:00",
+      "misto": "Dům kultury v Kroměříži",
+      "nazev": "Momentky a momenty",
+      "perex": "Momentky a momenty – tak nazval svou aktuální výstavu Robert Rohál. Jeho fotografická tvorba je k vidění od 10. prosince 2026 do konce února 2027 v Pravé klubovně. Autor nebude tentokrát vystavuje černobílé a velkoformátové portréty známých tváří, ale v drtivé většině představí fotografie v barvě, které zachycující krásu či detaily jeho oblíbených míst. Vedle toho nechybějí ani momentky lidí, kteří neměli problém se vyfotit.",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Muzea, výstavy, galerie",
+      "vicedenni": true,
+      "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
+      "youtube": "",
+      "zacatek": "2026-12-10T00:00:00",
+      "zdarma": false
+    }
+  ],
+  "vystavy_text": "Trhy Šťastné a veselé na Velkém náměstí a samoobslužná vánoční dílna v muzeu končí ve středu, tak to checkni včas. V kulturáku visí výstava Dialog a barevné fotky Roberta Rohála, v knihovně uvidíš, jak Kroměříž vypadala před barokem, a ve Flow yoga studiu můžeš jógu zkusit na zkoušku.",
+  "zaver": "Kam vyrazit, až dojíš poslední cukroví, najdeš v celém programu na měsíc dopředu, a ten je bombex."
+}

@@ -1,87 +1,73 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-17",
+      "den": "2026-12-21",
       "menu": {},
-      "stazeno": "2026-12-17T09:48:55+00:00"
+      "stazeno": "2026-12-21T08:53:14+00:00"
     },
     "earnest": {
-      "den": "2026-12-17",
+      "den": "2026-12-21",
       "menu": {},
-      "stazeno": "2026-12-17T09:48:57+00:00"
+      "stazeno": "2026-12-21T08:53:17+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-17",
+      "den": "2026-12-21",
       "menu": {
         "jidla": [
           {
             "cena": 139,
-            "nazev": "Srbské vepřové rizoto, strouhaný sýr, okurek"
+            "nazev": "Špagety pomodoro, bazalka, strouhaný Grana Padano"
           },
           {
             "cena": 149,
-            "nazev": "Uzené maso s cibulkou, kysané zelí, bramborový knedlík"
-          },
-          {
-            "cena": 179,
-            "nazev": "Vepřová líčka na červeném víně a kořenové zelenině, bramborová kaše"
+            "nazev": "Čevapčiči z mletého vepřového masa s hořčicí a cibulí, brambory"
           },
           {
             "cena": 199,
-            "nazev": "Smažený sýr, hranolky, tatarka"
+            "nazev": "Smažené česnekové řízečky z panenky, šťouchané brambory s cibulkou, okurek"
           }
         ],
         "polevky": [
           {
             "cena": 20,
-            "nazev": "Staročeský oukrop"
+            "nazev": "Česneková s krutony"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-12-17T09:48:58+00:00"
+      "stazeno": "2026-12-21T08:53:18+00:00"
     },
     "nova-bohemia": {
-      "den": "2026-12-17",
+      "den": "2026-12-21",
+      "menu": {},
+      "stazeno": "2026-12-21T08:53:19+00:00"
+    },
+    "sladovna": {
+      "den": "2026-12-21",
       "menu": {
         "jidla": [
           {
-            "cena": 175,
-            "nazev": "M1: Kuřecí prsíčka 150g grilovaná ve slanině, BBQ omáčka, sweet kukuřice, domácí americké brambory, bluecheese dip"
-          },
-          {
-            "cena": 180,
-            "nazev": "M2: Masové kuličky 180g v rajské omáčce, těstoviny/houskové knedlíky"
-          },
-          {
-            "cena": 200,
-            "nazev": "M3: Hovězí chuck roll 200g (mladý býk Bio farma Podhoran) na červeném víně (kořenová zelenina, slanina, žampióny, kapustičky), bramborová kaše"
+            "cena": 190,
+            "nazev": "Bramborová lokše plněná trhaným vepřovým masem, nakládané červené zelí, švestková mayo, vídeňská cibulka (1,3,7,9,10)"
           },
           {
             "cena": 185,
-            "nazev": "M4: Steak z kuřecích prsíček 150g marinovaný ve sweechilli a jogurtu na smažené zeleninové rýži s hoisin omáčkou, srirachou a sezamem"
-          },
-          {
-            "cena": 215,
-            "nazev": "M5: Mini steaky z panenky 180g, zelené fazolky se slaninou, pepřová omáčka, brambory zapečené s česnekem, cibulkou a sýrem"
+            "nazev": "Smažený kuřecí řízek, máslová bramborová kaše, okurkový salát (1,3,7)"
           }
         ],
         "polevky": [
           {
-            "cena": 40,
-            "nazev": "Čočková s párkem"
+            "cena": 35,
+            "nazev": "Hovězí vývar se zeleninou a nudlemi (1,3,9)"
           }
         ],
-        "poznamky": []
+        "poznamky": [
+          "pondělí 21. prosince - úterý 22. prosince 2026"
+        ]
       },
-      "stazeno": "2026-12-17T09:48:58+00:00"
-    },
-    "sladovna": {
-      "den": "2026-12-17",
-      "menu": {},
-      "otisk": "5745eb5e908dd60a",
-      "otisk_od": "2026-12-14",
-      "stazeno": "2026-12-17T09:48:59+00:00"
+      "otisk": "8be320097760ad35",
+      "otisk_od": "2026-12-21",
+      "stazeno": "2026-12-21T08:53:20+00:00"
     }
   }
 }

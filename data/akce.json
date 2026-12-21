@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-20T18:21:51.973533+00:00",
+  "stazeno": "2026-12-21T08:53:12.810679+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4263,134 +4263,6 @@
       "web": "https://www.muzeum-km.cz/pripravovane-vystavy/405-nechtene-fotografie-a-jine-veci-klara-a-jaroslav-stojanikovi",
       "youtube": "",
       "zacatek": "2026-10-09T09:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11838,
-      "cena": 10,
-      "cena_pozn": "",
-      "id": 21697,
-      "konec": "2026-12-20T17:00:00",
-      "misto": "Galerie Pekelné sáně",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Malý Val 1512"
-      },
-      "misto_gps": [
-        49.297769,
-        17.389164
-      ],
-      "misto_web": "https://www.pekelnesane.cz",
-      "nazev": "Podmínky viditelnosti",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11838.jpg",
-      "perex": "Oba autoři tak zastávají opačné role. Jan Poupě tu volí od začátku jasně ustanovený postup, jenž by člověk čekal spíše od fotografa, a fotograf tu zas dává velký prostor intuici, jež by člověk čekal od malíře.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-09-30T06:51:21",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-10-10T13:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11840,
-      "cena": 10,
-      "cena_pozn": "",
-      "id": 21699,
-      "konec": "2026-12-20T17:00:00",
-      "misto": "Galerie Pekelné sáně",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Malý Val 1512"
-      },
-      "misto_gps": [
-        49.297769,
-        17.389164
-      ],
-      "misto_web": "https://www.pekelnesane.cz",
-      "nazev": "Strom poznání dobrého a zlého",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11840.jpg",
-      "perex": "Adam Kašpar (*1993, Litomyšl) vystudoval Akademii výtvarných umění v Praze v ateliéru Malby IV prof. Martina Mainera, přičemž následně absolvoval několik zahraničních expedic. Například cestoval a maloval v letech 2019 a 2022 po Mongolsku s Českou geologickou službou nebo v roce 2024 po střední Africe v rámci Umělecké expedice Kongo. Jako vycházející talent začal být velmi populární už v rámci studií, a to zejména přes výstavy v Nové galerii (lze zmínit výstavu Mapa hor, 2018), přičemž v posledních letech jej lidé znají především přes výstavy v Galerii Kvalitář (URPFLANZE, 2025 aj.).",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-09-30T06:49:56",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-10-10T13:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11852,
-      "cena": 10,
-      "cena_pozn": "",
-      "id": 21721,
-      "konec": "2026-12-20T17:00:00",
-      "misto": "Galerie Pekelné sáně",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Malý Val 1512"
-      },
-      "misto_gps": [
-        49.297769,
-        17.389164
-      ],
-      "misto_web": "https://www.pekelnesane.cz",
-      "nazev": "Světlakmit",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11852.jpg",
-      "perex": "Autorovou doménou, kterou můžeme sledovat i na výstavě Světlakmit, je práce se sklem, kovem a entitou světla, které se stává nejen nositelem významu, ale doslova také třetím materiálem, s nímž Petr Stanický dovedně pracuje.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-10-01T06:42:31",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-10-10T13:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11839,
-      "cena": 10,
-      "cena_pozn": "",
-      "id": 21698,
-      "konec": "2026-12-20T17:00:00",
-      "misto": "Galerie Pekelné sáně",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Malý Val 1512"
-      },
-      "misto_gps": [
-        49.297769,
-        17.389164
-      ],
-      "misto_web": "https://www.pekelnesane.cz",
-      "nazev": "Pouliční bodegón",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11839.jpg",
-      "perex": "Bodegón jsou původně španělská barokní zátiší ze spíže, jež maloval zejména Juan Sanchéz Cotán. Tento typ zátiší je specifický svojí asketickou pozorností vůči úplně obyčejným předmětům (tehdy zejména jídlům), jejichž citlivé zaznamenání na plátno znamenalo až vzdor vůči pompéznosti, bohatosti a rozmařilosti tehdejší doby.",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-09-30T06:49:33",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-10-10T18:00:00",
       "zdarma": false
     },
     {
@@ -4586,38 +4458,6 @@
       "zdarma": false
     },
     {
-      "akce_id": 12032,
-      "cena": 260,
-      "cena_pozn": "Snížené vstupné 180 Kč: děti do 15 let, studenti do 26 let s platným průkazem o studiu/ ISIC, senioři nad 65 let, držitelé senior pasu, držitelé průkazu ZTP a ZTP/P, děti do 6 let zdarma, průvodce ZTP/P zdarma Rodinné vstupné 700 Kč: 2 dospělí a 2-3 děti do 15 let, držitelé rodinných pasů Pro skupiny nad 15 osob je nutná rezervace",
-      "id": 21958,
-      "konec": "2026-12-20T17:30:00",
-      "misto": "Arcibiskupský zámek Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Sněmovní náměstí 1"
-      },
-      "misto_gps": [
-        49.300236,
-        17.393244
-      ],
-      "misto_web": "http://www.zamek-kromeriz.cz",
-      "nazev": "Advent na zámku",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12032.jpg",
-      "perex": "Adventní prohlídky svátečně vyzdobenými reprezentačními sály i zimním bytem arcibiskupa, který je přístupný jen ve výjimečných případech.",
-      "poznamka": "Termíny adventních prohlídek pro veřejnost: 5. a 6. 12.| 12. a 13. 12.| 19. a 20. 12.",
-      "pro_deti": true,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-11-20T06:59:20",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "https://www.zamek-kromeriz.cz/navstevni-trasy/advent/",
-      "youtube": "",
-      "zacatek": "2026-12-05T09:30:00",
-      "zdarma": false
-    },
-    {
       "akce_id": 11982,
       "cena": 0,
       "cena_pozn": "",
@@ -4647,262 +4487,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12090,
-      "cena": 350,
-      "cena_pozn": "od 15.let",
-      "id": 22025,
-      "konec": "2026-12-20T00:00:00",
-      "misto": "Stará masna",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Hulínská 2352"
-      },
-      "misto_gps": [
-        49.307275,
-        17.406919
-      ],
-      "misto_web": "https://www.stara-masna.cz/",
-      "nazev": "Ingott",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12090.jpg",
-      "perex": "Vánoční koncert-pocta Karlu Krylovi",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-12-09T07:29:19",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "zqJ8e-Q-aL0",
-      "zacatek": "2026-12-19T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 10986,
-      "cena": 70,
-      "cena_pozn": "Děti do 150 cm, držitelé ZTP a ZTP/P ZDARMA",
-      "id": 20477,
-      "konec": "2026-12-20T10:00:00",
-      "misto": "Výstaviště Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "K Výstavišti 4069/8"
-      },
-      "misto_gps": [
-        49.284548,
-        17.392976
-      ],
-      "misto_web": "http://www.vystavistekromeriz.cz",
-      "nazev": "Chovatelské trhy - prosinec",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/10986.jpg",
-      "perex": "Pravidelné chovatelské trhy - každou třetí neděli v měsíci",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Jarmarky, trhy a gastro",
-      "typ_id": 15,
-      "upraveno": "2025-11-13T13:07:49",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.vystavistekromeriz.cz/akce/2026-12-20-chovatelske-trhy---prosinec",
-      "youtube": "",
-      "zacatek": "2026-12-20T06:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12098,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 22033,
-      "konec": "2026-12-20T11:30:00",
-      "misto": "",
-      "misto_adresa": {},
-      "misto_gps": [],
-      "misto_web": "",
-      "nazev": "Vánoční koncert kapely ZUSHOW",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12098.jpg",
-      "perex": "Vánoční vystoupení kapely ZUSHOW na Velkém náměstí",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-12-10T07:19:28",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-20T10:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11988,
-      "cena": 259,
-      "cena_pozn": "Akce je v rámci vstupného do Dětského světa.",
-      "id": 21891,
-      "konec": "2026-12-20T17:00:00",
-      "misto": "Dětský svět Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Velehradská 4080/111"
-      },
-      "misto_gps": [],
-      "misto_web": "https://www.detskysvetkromeriz.cz/",
-      "nazev": "Čtvrtá adventní neděle v Dětském světě",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11988.jpg",
-      "perex": "Poslední adventní neděle bude také plná tvoření",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-11-11T10:41:50",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.detskysvetkromeriz.cz/akce/2026-12-20-ctvrta-adventni-nedele",
-      "youtube": "",
-      "zacatek": "2026-12-20T13:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12057,
-      "cena": 160,
-      "cena_pozn": "děti: 140 Kč",
-      "id": 21987,
-      "kino": {
-        "format": "dabing | 2D",
-        "pristupnost": "přístupné bez omezení",
-        "puvodni_nazev": "The Angry Birds Movie 3",
-        "stopaz": "asi 1 hodina a 36 minut"
-      },
-      "konec": "2026-12-20T15:36:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Angry Birds ve filmu 3 (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12057.jpg",
-      "perex": "Animovaný / Komedie / Dobrodružný Režie: John Rice Hrají: Jason Sudeikis, Josh Gad, Emma Myers, Lily James, Danny McBride, Keke Palmer a další",
-      "poznamka": "dabing, předpremiéra",
-      "pro_deti": true,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-12-20T18:03:22",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
-      "youtube": "vgj9TYn26I4",
-      "zacatek": "2026-12-20T14:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11966,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21864,
-      "konec": "2026-12-20T16:30:00",
-      "misto": "",
-      "misto_adresa": {},
-      "misto_gps": [],
-      "misto_web": "",
-      "nazev": "Zdobení stromečku pro zvířátka",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11966.jpg",
-      "perex": "Nedělní procházka na Barbořinu, kde ozdobíme stromeček pro zvířátka.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-11-09T07:06:28",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.sokolkromeriz.eu/stromecek-pro-zviratka/",
-      "youtube": "",
-      "zacatek": "2026-12-20T14:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12016,
-      "cena": 180,
-      "cena_pozn": "",
-      "id": 21935,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "puvodni_nazev": "Dune: Part Three",
-        "stopaz": "asi 2 hodiny a 30 minut"
-      },
-      "konec": "2026-12-20T19:00:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Duna: Část třetí (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12016.jpg",
-      "perex": "Sci-Fi / Akční / Dobrodružný / Drama Režie: Denis Villeneuve Hrají: Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson a další",
-      "poznamka": "dabing",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:12",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/duna-cast-treti",
-      "youtube": "jNcdoqcOdgk",
-      "zacatek": "2026-12-20T16:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12015,
-      "cena": 180,
-      "cena_pozn": "3D: 190 Kč",
-      "id": 21925,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "stopaz": "asi 2 hodiny a 50 minut"
-      },
-      "konec": "2026-12-20T22:50:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Avengers: Doomsday (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12015.jpg",
-      "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
-      "youtube": "gVndBKAeoYM",
-      "zacatek": "2026-12-20T20:00:00",
       "zdarma": false
     },
     {
@@ -5463,6 +5047,38 @@
       "web": "https://www.dk-kromeriz.cz/jumanji-velky-utek",
       "youtube": "8KuFi3_jr3M",
       "zacatek": "2026-12-29T16:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12114,
+      "cena": 160,
+      "cena_pozn": "zahájení předprodeje 21. 12. 2026",
+      "id": 22059,
+      "konec": "2026-12-29T19:20:00",
+      "misto": "Klub Starý pivovar",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Prusinovského 114"
+      },
+      "misto_gps": [
+        49.29772,
+        17.393386
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24802-stary-pivovar",
+      "nazev": "Tchyně na zabití",
+      "obrazek": "",
+      "perex": "Komedie o dospělých dětech a jejich nedospělých matkách. Komedie o vztazích mezi tchyní a zetěm, snachou a tchyní, matkou a dcerou, synem a matkou, mezi mladými manžely a konečně (a hlavně) mezi tchyněmi samotnými...",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Divadlo",
+      "typ_id": 8,
+      "upraveno": "2026-12-20T19:40:51",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/tchyne-na-zabiti-4",
+      "youtube": "",
+      "zacatek": "2026-12-29T18:00:00",
       "zdarma": false
     },
     {
@@ -6647,6 +6263,38 @@
       "web": "https://www.konzkm.cz",
       "youtube": "",
       "zacatek": "2027-01-19T19:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12107,
+      "cena": 140,
+      "cena_pozn": "",
+      "id": 22049,
+      "konec": "2027-01-20T20:15:00",
+      "misto": "Zimní stadion",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Obvodová 3474"
+      },
+      "misto_gps": [
+        49.293456,
+        17.406441
+      ],
+      "misto_web": "http://www.szmk.cz/sportoviste/zimni-stadion-kromeriz/page1.html",
+      "nazev": "HK Kroměříž – SHKM Baník Hodonín / 2. hokejová liga",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12107.jpg",
+      "perex": "2. hokejová liga",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Sport",
+      "typ_id": 13,
+      "upraveno": "2026-12-14T07:28:13",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.hkkm.cz",
+      "youtube": "",
+      "zacatek": "2027-01-20T18:00:00",
       "zdarma": false
     }
   ],
