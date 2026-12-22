@@ -1,26 +1,26 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-21",
+      "den": "2026-12-22",
       "menu": {},
-      "stazeno": "2026-12-21T08:53:14+00:00"
+      "stazeno": "2026-12-22T08:53:15+00:00"
     },
     "earnest": {
-      "den": "2026-12-21",
+      "den": "2026-12-22",
       "menu": {},
-      "stazeno": "2026-12-21T08:53:17+00:00"
+      "stazeno": "2026-12-22T08:53:17+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-21",
+      "den": "2026-12-22",
       "menu": {
         "jidla": [
           {
             "cena": 139,
-            "nazev": "Špagety pomodoro, bazalka, strouhaný Grana Padano"
+            "nazev": "Zapékané šunkofleky s uzeným masem, okurek u"
           },
           {
             "cena": 149,
-            "nazev": "Čevapčiči z mletého vepřového masa s hořčicí a cibulí, brambory"
+            "nazev": "Pečené kuřecí stehno na italském koření, jasmínová rýže"
           },
           {
             "cena": 199,
@@ -30,44 +30,24 @@
         "polevky": [
           {
             "cena": 20,
-            "nazev": "Česneková s krutony"
+            "nazev": "Masový vývar s fritátovými nudlemi"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-12-21T08:53:18+00:00"
+      "stazeno": "2026-12-22T08:53:18+00:00"
     },
     "nova-bohemia": {
-      "den": "2026-12-21",
+      "den": "2026-12-22",
       "menu": {},
-      "stazeno": "2026-12-21T08:53:19+00:00"
+      "stazeno": "2026-12-22T08:53:19+00:00"
     },
     "sladovna": {
-      "den": "2026-12-21",
-      "menu": {
-        "jidla": [
-          {
-            "cena": 190,
-            "nazev": "Bramborová lokše plněná trhaným vepřovým masem, nakládané červené zelí, švestková mayo, vídeňská cibulka (1,3,7,9,10)"
-          },
-          {
-            "cena": 185,
-            "nazev": "Smažený kuřecí řízek, máslová bramborová kaše, okurkový salát (1,3,7)"
-          }
-        ],
-        "polevky": [
-          {
-            "cena": 35,
-            "nazev": "Hovězí vývar se zeleninou a nudlemi (1,3,9)"
-          }
-        ],
-        "poznamky": [
-          "pondělí 21. prosince - úterý 22. prosince 2026"
-        ]
-      },
+      "den": "2026-12-22",
+      "menu": {},
       "otisk": "8be320097760ad35",
       "otisk_od": "2026-12-21",
-      "stazeno": "2026-12-21T08:53:20+00:00"
+      "stazeno": "2026-12-22T08:53:20+00:00"
     }
   }
 }
