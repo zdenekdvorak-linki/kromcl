@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-21T08:53:12.810679+00:00",
+  "stazeno": "2026-12-22T01:24:50.933262+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4487,81 +4487,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12015,
-      "cena": 180,
-      "cena_pozn": "3D: 190 Kč",
-      "id": 21926,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "stopaz": "asi 2 hodiny a 50 minut"
-      },
-      "konec": "2026-12-21T17:50:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Avengers: Doomsday (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12015.jpg",
-      "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
-      "poznamka": "dabing",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
-      "youtube": "gVndBKAeoYM",
-      "zacatek": "2026-12-21T15:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12016,
-      "cena": 180,
-      "cena_pozn": "",
-      "id": 21936,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "puvodni_nazev": "Dune: Part Three",
-        "stopaz": "asi 2 hodiny a 30 minut"
-      },
-      "konec": "2026-12-21T21:30:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Duna: Část třetí (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12016.jpg",
-      "perex": "Sci-Fi / Akční / Dobrodružný / Drama Režie: Denis Villeneuve Hrají: Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson a další",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:12",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/duna-cast-treti",
-      "youtube": "jNcdoqcOdgk",
-      "zacatek": "2026-12-21T19:00:00",
       "zdarma": false
     },
     {
@@ -6037,6 +5962,134 @@
       "zdarma": false
     },
     {
+      "akce_id": 12115,
+      "cena": 10,
+      "cena_pozn": "",
+      "id": 22060,
+      "konec": "2027-03-28T17:00:00",
+      "misto": "Galerie Pekelné sáně",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Malý Val 1512"
+      },
+      "misto_gps": [
+        49.297769,
+        17.389164
+      ],
+      "misto_web": "https://www.pekelnesane.cz",
+      "nazev": "Podoby světla",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12115.jpg",
+      "perex": "Jednou ze základních otázek sochařství je vztah mezi podstatou uměleckého díla a způsobem, jakým jej zakoušíme. Hmota se světlem zde nepředstavují izolované veličiny. Jejich interakcí se utváří naše představa o plastickém tvaru. Právě do této oblasti směřuje tvorba Moniky Immrové a Jindřicha Zeithammla. Oba autory spojuje zvláštní dynamika bez pohybu. Proměnou vzdálenosti či úhlu pohledu se nám odkrývají další kvality uměleckého díla. Jeho estetická existence se tak rozvíjí v samotném procesu vnímání.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "typ_id": 9,
+      "upraveno": "2026-12-21T11:45:38",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-15T18:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12116,
+      "cena": 10,
+      "cena_pozn": "",
+      "id": 22061,
+      "konec": "2027-03-28T17:00:00",
+      "misto": "Galerie Pekelné sáně",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Malý Val 1512"
+      },
+      "misto_gps": [
+        49.297769,
+        17.389164
+      ],
+      "misto_web": "https://www.pekelnesane.cz",
+      "nazev": "Protipóly",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12116.jpg",
+      "perex": "Jeden námět je rozvíjen v podobě dialogu, v němž se jednotlivé formy vzájemně definují. Skutečným námětem obrazu tak mnohdy není ani jedna ze zobrazených forem, nýbrž událost jejich vzájemného zrcadlení. Geometrizující redukce Trsova malířského jazyka umožňuje tento vztah oprostit od nahodilostí viditelného světa. Zatímco geometrie obrazu propůjčuje řád, světlo do něj vnáší nadčasovost. Pozoruhodným paradoxem Trsovy malby je skutečnost, že prostřednictvím radikální úspornosti výtvarných prostředků dospívá k vizualizaci něčeho, co samo o sobě nemá žádnou konkrétní podobu.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "typ_id": 9,
+      "upraveno": "2026-12-21T11:47:45",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-15T18:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12117,
+      "cena": 10,
+      "cena_pozn": "",
+      "id": 22062,
+      "konec": "2027-03-28T17:00:00",
+      "misto": "Galerie Pekelné sáně",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Malý Val 1512"
+      },
+      "misto_gps": [
+        49.297769,
+        17.389164
+      ],
+      "misto_web": "https://www.pekelnesane.cz",
+      "nazev": "Romantismus uvnitř racionality",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12117.jpg",
+      "perex": "Umělec v dynamických strukturách nachází analogie k procesům odehrávajících se v živých organismech. Předmět se může stát metaforou univerza, mikroskopický detail zase obrazem makrokosmu. Podstatnou roli pro Jiřího Lindovského sehrává samotný proces kreslení. Ten není primárně metodou reprezentace, ale specifickou formou myšlení. Autor procesuálností (např. vrstvení, zhušťování, rytmizace) sleduje nejen principy konstituování řádu, ale také okamžiky jeho destabilizace.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "typ_id": 9,
+      "upraveno": "2026-12-21T11:49:04",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-15T18:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12118,
+      "cena": 10,
+      "cena_pozn": "",
+      "id": 22063,
+      "konec": "2027-03-28T17:00:00",
+      "misto": "Galerie Pekelné sáně",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Malý Val 1512"
+      },
+      "misto_gps": [
+        49.297769,
+        17.389164
+      ],
+      "misto_web": "https://www.pekelnesane.cz",
+      "nazev": "Stébly",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12118.jpg",
+      "perex": "Miroslav Koval během téměř padesáti let života a tvorby v podhůří Jeseníků soustavně rozvíjel cestu, na níž prostřednictvím kreseb, fotografií a fotoprůsvitů odhaloval vnitřní řád světa, přírody a vesmíru. Kosmos je obsažen stejně tak v drnu trávy jako ve skupince stébel či v seskupení přírodnin – klacíků, kamínků a střípků naplavených potokem. V podstatě každá drobná Kovalova výtvarná práce, nejčastěji kresba, zachycuje řád a rytmus, a tím bezděčně odhaluje i celek. Jeden vesmír, jednu součást mnohem většího řádu, který nás převyšuje, kam oko dohlédne i nedohlédne.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "typ_id": 9,
+      "upraveno": "2026-12-21T11:53:21",
+      "vicedenni": true,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-15T18:00:00",
+      "zdarma": false
+    },
+    {
       "akce_id": 12077,
       "cena": 0,
       "cena_pozn": "",
@@ -6295,6 +6348,198 @@
       "web": "https://www.hkkm.cz",
       "youtube": "",
       "zacatek": "2027-01-20T18:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12079,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 22014,
+      "konec": "2027-01-21T11:00:00",
+      "misto": "Knihovna Kroměřížska",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Slovanské náměstí 3920"
+      },
+      "misto_gps": [
+        49.292074,
+        17.395305
+      ],
+      "misto_web": "http://www.knihkm.cz/",
+      "nazev": "O veliké řepě",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12079.jpg",
+      "perex": "Klub Puntička - určeno dětem 0-3 letým a jejich doprovod.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-08T06:44:46",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.knihkm.cz/kalendar-akci.html",
+      "youtube": "",
+      "zacatek": "2027-01-21T10:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12078,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 22013,
+      "konec": "2027-01-21T17:00:00",
+      "misto": "Knihovna Kroměřížska",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Slovanské náměstí 3920"
+      },
+      "misto_gps": [
+        49.292074,
+        17.395305
+      ],
+      "misto_web": "http://www.knihkm.cz/",
+      "nazev": "O veliké řepě",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12078.jpg",
+      "perex": "Klub Puntík - určeno pro děti 3-6 leté a jejich doprovod.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-08T06:44:29",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.knihkm.cz/kalendar-akci.html",
+      "youtube": "",
+      "zacatek": "2027-01-21T15:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12080,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 22015,
+      "konec": "2027-01-21T17:30:00",
+      "misto": "Knihovna Kroměřížska",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Slovanské náměstí 3920"
+      },
+      "misto_gps": [
+        49.292074,
+        17.395305
+      ],
+      "misto_web": "http://www.knihkm.cz/",
+      "nazev": "Nálezy mincí v hlavních centrech Velké Moravy a jejich blízkém okolí",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12080.jpg",
+      "perex": "Přednáška ing. Jana Videmana.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-08T06:44:14",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.knihkm.cz/kalendar-akci.html",
+      "youtube": "",
+      "zacatek": "2027-01-21T16:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12094,
+      "cena": 50,
+      "cena_pozn": "",
+      "id": 22029,
+      "konec": "2027-01-21T17:30:00",
+      "misto": "Muzeum Kroměřížska",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Velké náměstí 38"
+      },
+      "misto_gps": [
+        49.299106,
+        17.392644
+      ],
+      "misto_web": "http://www.muzeum-km.cz/",
+      "nazev": "Pohřebiště v Postoupkách a otázka existence mocenského centra Velké Moravy v srdci Hané",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12094.jpg",
+      "perex": "přednáška archeologa Miroslava Popelky",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Divadlo",
+      "typ_id": 8,
+      "upraveno": "2026-12-09T13:27:52",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-21T16:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12042,
+      "cena": 0,
+      "cena_pozn": "",
+      "id": 21968,
+      "konec": "2027-01-21T20:00:00",
+      "misto": "Galerie Pekelné sáně",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Malý Val 1512"
+      },
+      "misto_gps": [
+        49.297769,
+        17.389164
+      ],
+      "misto_web": "https://www.pekelnesane.cz",
+      "nazev": "Petr Kvíčala: Ve víru ornamentu",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12042.jpg",
+      "perex": "Petr Kvíčala patří k nejvýznamnějším osobnostem abstraktní malby u nás. Jeho umělecké vstupy do architektury najdeme v České republice i zahraničí (např. Lausanne, Chemnitzu a Mnichově). Při besedě si budeme povídat o jeho studiích i složitých začátcích, nepřízni komunistického režimu, vstupu do undergroundu i pozitivních ohlasech teoretiků umění a přijetí mezi profesionální autory. Probereme jeho realizace po revoluci a zastoupení v mnoha soukromých i státních sbírkách. Besedu s Petrem Kvíčalou si nenechejte ujít ve čtvrtek 21. 1. 2027 v 18:00 na Malém Vale 1552.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-11-25T06:41:33",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.pekelnesane.cz/ctvrtky/ve-viru-ornamentu-123",
+      "youtube": "",
+      "zacatek": "2027-01-21T18:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11688,
+      "cena": 160,
+      "cena_pozn": "",
+      "id": 21517,
+      "konec": "2027-01-21T20:30:00",
+      "misto": "Klub Starý pivovar",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Prusinovského 114"
+      },
+      "misto_gps": [
+        49.29772,
+        17.393386
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24802-stary-pivovar",
+      "nazev": "Taková normální rodinka",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11688.jpg",
+      "perex": "Čtyři generace pod jednou střechou, to nikdy nevěstí nic dobrého. Obzvlášť když Hanákovi nejsou tak docela normální. Babička vraždí všechny kolem sebe a píše detektivky, které nikdy nikdo nevydává. Maminka Cilka miluje operní árie a tatínka Oldřicha zajímají jen želvy Poldinky. Jejich dcera Pavla vášnivě cvičí jógu, její manžel Petr nejraději čte noviny, jí nebo spí. Nejmladší členové rodiny, kterým nikdo neřekne jinak než raubíři, s rozkoší vymýšlejí lumpárny. A nejmladší dcera Kačenka se právě chystá představit rodině svého nastávajícího Zdeňka. Nastává tudíž okamžik, kdy se život celé rodiny převrátí úplně naruby.",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Divadlo",
+      "typ_id": 8,
+      "upraveno": "2026-09-23T14:58:06",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/takova-normalni-rodinka",
+      "youtube": "",
+      "zacatek": "2027-01-21T19:00:00",
       "zdarma": false
     }
   ],
