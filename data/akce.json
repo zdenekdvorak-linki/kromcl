@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-22T16:45:31.281534+00:00",
+  "stazeno": "2026-12-23T09:58:22.428320+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4487,43 +4487,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12015,
-      "cena": 180,
-      "cena_pozn": "3D: 190 Kč",
-      "id": 21927,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "stopaz": "asi 2 hodiny a 50 minut"
-      },
-      "konec": "2026-12-22T21:50:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Avengers: Doomsday (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12015.jpg",
-      "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
-      "poznamka": "3D, dabing",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
-      "youtube": "gVndBKAeoYM",
-      "zacatek": "2026-12-22T19:00:00",
       "zdarma": false
     },
     {
@@ -6540,6 +6503,38 @@
       "web": "https://www.dk-kromeriz.cz/takova-normalni-rodinka",
       "youtube": "",
       "zacatek": "2027-01-21T19:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11363,
+      "cena": 430,
+      "cena_pozn": "zahájení předprodeje 10. 4. 2026",
+      "id": 21037,
+      "konec": "2027-01-22T20:30:00",
+      "misto": "Klub Starý pivovar",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Prusinovského 114"
+      },
+      "misto_gps": [
+        49.29772,
+        17.393386
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24802-stary-pivovar",
+      "nazev": "Libor Macháček",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11363.jpg",
+      "perex": "Druhý stand-up speciál Libora Macháčka je tady. Nejlepší vtipy, které momentálně má: svatby, blbci nebo třeba čeští řidiči. Všechno, na co Libor nemůže přestat myslet a musí se o to podělit.",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Zábava",
+      "typ_id": 14,
+      "upraveno": "2026-04-08T14:47:47",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/libor-machacek-1",
+      "youtube": "",
+      "zacatek": "2027-01-22T19:00:00",
       "zdarma": false
     }
   ],

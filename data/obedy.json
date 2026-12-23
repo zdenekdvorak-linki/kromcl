@@ -1,26 +1,26 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-22",
+      "den": "2026-12-23",
       "menu": {},
-      "stazeno": "2026-12-22T08:53:15+00:00"
+      "stazeno": "2026-12-23T09:58:24+00:00"
     },
     "earnest": {
-      "den": "2026-12-22",
+      "den": "2026-12-23",
       "menu": {},
-      "stazeno": "2026-12-22T08:53:17+00:00"
+      "stazeno": "2026-12-23T09:58:27+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-22",
+      "den": "2026-12-23",
       "menu": {
         "jidla": [
           {
             "cena": 139,
-            "nazev": "Zapékané šunkofleky s uzeným masem, okurek u"
+            "nazev": "Gratinované brambory s pórkem, nivou a smetanou"
           },
           {
             "cena": 149,
-            "nazev": "Pečené kuřecí stehno na italském koření, jasmínová rýže"
+            "nazev": "Vepřové medailonky se žampiónovou omáčkou, knedlík"
           },
           {
             "cena": 199,
@@ -30,24 +30,24 @@
         "polevky": [
           {
             "cena": 20,
-            "nazev": "Masový vývar s fritátovými nudlemi"
+            "nazev": "Valašská kyselice"
           }
         ],
         "poznamky": []
       },
-      "stazeno": "2026-12-22T08:53:18+00:00"
+      "stazeno": "2026-12-23T09:58:28+00:00"
     },
     "nova-bohemia": {
-      "den": "2026-12-22",
+      "den": "2026-12-23",
       "menu": {},
-      "stazeno": "2026-12-22T08:53:19+00:00"
+      "stazeno": "2026-12-23T09:58:29+00:00"
     },
     "sladovna": {
-      "den": "2026-12-22",
+      "den": "2026-12-23",
       "menu": {},
       "otisk": "8be320097760ad35",
       "otisk_od": "2026-12-21",
-      "stazeno": "2026-12-22T08:53:20+00:00"
+      "stazeno": "2026-12-23T09:58:30+00:00"
     }
   }
 }
