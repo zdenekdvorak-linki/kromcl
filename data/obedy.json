@@ -1,53 +1,55 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-23",
+      "den": "2026-12-24",
       "menu": {},
-      "stazeno": "2026-12-23T09:58:24+00:00"
+      "stazeno": "2026-12-24T10:22:02+00:00"
     },
     "earnest": {
-      "den": "2026-12-23",
+      "den": "2026-12-24",
       "menu": {},
-      "stazeno": "2026-12-23T09:58:27+00:00"
+      "stazeno": "2026-12-24T10:22:04+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-23",
+      "den": "2026-12-24",
+      "menu": {},
+      "stazeno": "2026-12-24T10:22:05+00:00"
+    },
+    "nova-bohemia": {
+      "den": "2026-12-24",
+      "menu": {},
+      "stazeno": "2026-12-24T10:22:06+00:00"
+    },
+    "sladovna": {
+      "den": "2026-12-24",
       "menu": {
         "jidla": [
           {
-            "cena": 139,
-            "nazev": "Gratinované brambory s pórkem, nivou a smetanou"
+            "cena": 185,
+            "nazev": "Segedínský guláš s vepřovým žebrem, houskový knedlík (1,3,7,9)"
           },
           {
-            "cena": 149,
-            "nazev": "Vepřové medailonky se žampiónovou omáčkou, knedlík"
+            "cena": 185,
+            "nazev": "Lasagne Bolognese, rajčatová omáčka, pecorino (1,3,9)"
           },
           {
-            "cena": 199,
-            "nazev": "Smažené česnekové řízečky z panenky, šťouchané brambory s cibulkou, okurek"
+            "cena": 170,
+            "nazev": "Drůbeží játra na slanině a cibulce, jasmínová rýže (7,9)"
           }
         ],
         "polevky": [
           {
-            "cena": 20,
-            "nazev": "Valašská kyselice"
+            "cena": 35,
+            "nazev": "Bramboračka s houbami (1,7,9)"
           }
         ],
-        "poznamky": []
+        "poznamky": [
+          "pondělí 28. prosince - středa 30. prosince 2026"
+        ]
       },
-      "stazeno": "2026-12-23T09:58:28+00:00"
-    },
-    "nova-bohemia": {
-      "den": "2026-12-23",
-      "menu": {},
-      "stazeno": "2026-12-23T09:58:29+00:00"
-    },
-    "sladovna": {
-      "den": "2026-12-23",
-      "menu": {},
-      "otisk": "8be320097760ad35",
-      "otisk_od": "2026-12-21",
-      "stazeno": "2026-12-23T09:58:30+00:00"
+      "otisk": "96e54fdeb185a079",
+      "otisk_od": "2026-12-24",
+      "stazeno": "2026-12-24T10:22:07+00:00"
     }
   }
 }

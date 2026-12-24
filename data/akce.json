@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-23T21:58:26.166912+00:00",
+  "stazeno": "2026-12-24T10:21:59.957909+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4298,38 +4298,6 @@
       "zdarma": false
     },
     {
-      "akce_id": 11893,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21776,
-      "konec": "2026-12-23T19:00:00",
-      "misto": "Velké náměstí - Kroměříž",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Velké náměstí"
-      },
-      "misto_gps": [
-        49.298815,
-        17.393019
-      ],
-      "misto_web": "",
-      "nazev": "Šťastné a veselé",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11893.jpg",
-      "perex": "Vánoční trhy s doprovodným kulturním programem.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Jarmarky, trhy a gastro",
-      "typ_id": 15,
-      "upraveno": "2026-11-06T09:51:06",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/stastne-a-vesele-2026",
-      "youtube": "",
-      "zacatek": "2026-11-29T10:00:00",
-      "zdarma": false
-    },
-    {
       "akce_id": 12012,
       "cena": 0,
       "cena_pozn": "",
@@ -4359,38 +4327,6 @@
       "web": "https://www.knihkm.cz/",
       "youtube": "",
       "zacatek": "2026-12-01T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11969,
-      "cena": 0,
-      "cena_pozn": "30 Kč za osobu, která bude vyrábět",
-      "id": 21867,
-      "konec": "2026-12-23T17:00:00",
-      "misto": "Muzeum Kroměřížska",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Velké náměstí 38"
-      },
-      "misto_gps": [
-        49.299106,
-        17.392644
-      ],
-      "misto_web": "http://www.muzeum-km.cz/",
-      "nazev": "Vánoční tvoření v Muzeu Kroměřížska",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11969.jpg",
-      "perex": "Samoobslužná dílna",
-      "poznamka": "Tvořit je možné od 9 do 12 a od 12.30 do 17 hodin.",
-      "pro_deti": true,
-      "typ": "Muzea, výstavy, galerie",
-      "typ_id": 9,
-      "upraveno": "2026-11-10T11:07:52",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-01T09:00:00",
       "zdarma": false
     },
     {
@@ -4487,119 +4423,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12057,
-      "cena": 160,
-      "cena_pozn": "děti: 140 Kč",
-      "id": 21988,
-      "kino": {
-        "format": "dabing | 2D",
-        "pristupnost": "přístupné bez omezení",
-        "puvodni_nazev": "The Angry Birds Movie 3",
-        "stopaz": "asi 1 hodina a 36 minut"
-      },
-      "konec": "2026-12-23T15:36:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Angry Birds ve filmu 3 (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12057.jpg",
-      "perex": "Animovaný / Komedie / Dobrodružný Režie: John Rice Hrají: Jason Sudeikis, Josh Gad, Emma Myers, Lily James, Danny McBride, Keke Palmer a další",
-      "poznamka": "dabing",
-      "pro_deti": true,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-12-20T18:03:22",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/angry-birds-ve-filmu-3",
-      "youtube": "vgj9TYn26I4",
-      "zacatek": "2026-12-23T14:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12049,
-      "cena": 160,
-      "cena_pozn": "",
-      "id": 21976,
-      "kino": {
-        "format": "dabing | 2D",
-        "pristupnost": "přístupné bez omezení",
-        "puvodni_nazev": "Jumanji: Open World",
-        "stopaz": "asi 2 hodiny a 1 minuta"
-      },
-      "konec": "2026-12-23T18:31:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Jumanji: Velký útěk (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12049.jpg",
-      "perex": "Akční / Dobrodružný / Komedie / Fantasy Režie: Jake Kasdan Hrají: Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Awkwafina, Nick Jonas a další",
-      "poznamka": "dabing, předpremiéra",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-30T14:29:07",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/jumanji-velky-utek",
-      "youtube": "8KuFi3_jr3M",
-      "zacatek": "2026-12-23T16:30:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12015,
-      "cena": 180,
-      "cena_pozn": "3D: 190 Kč",
-      "id": 21928,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "stopaz": "asi 2 hodiny a 50 minut"
-      },
-      "konec": "2026-12-23T22:20:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Avengers: Doomsday (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12015.jpg",
-      "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
-      "poznamka": "dabing",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
-      "youtube": "gVndBKAeoYM",
-      "zacatek": "2026-12-23T19:30:00",
       "zdarma": false
     },
     {
@@ -6535,6 +6358,108 @@
       "web": "https://www.dk-kromeriz.cz/libor-machacek-1",
       "youtube": "",
       "zacatek": "2027-01-22T19:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 11149,
+      "cena": 250,
+      "cena_pozn": "",
+      "id": 22036,
+      "konec": "2027-01-23T12:00:00",
+      "misto": "Klubíčko Kroměříž",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Albertova 4062"
+      },
+      "misto_gps": [
+        49.290614,
+        17.385099
+      ],
+      "misto_web": "http://www.klubickokm.cz/",
+      "nazev": "Workshop: Šestinedělí, kojení a rané mateřství",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11149.jpg",
+      "perex": "Workshop pro těhotné či \"čerstvé\" maminky na téma šestinedělí, kojení a rané mateřství.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-09T18:57:17",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.klubickokm.cz/vzdelani-pro-rodice/",
+      "youtube": "",
+      "zacatek": "2027-01-23T09:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12111,
+      "cena": 200,
+      "cena_pozn": "",
+      "id": 22055,
+      "konec": "2027-01-23T16:00:00",
+      "misto": "Muzeum Kroměřížska",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Velké náměstí 38"
+      },
+      "misto_gps": [
+        49.299106,
+        17.392644
+      ],
+      "misto_web": "http://www.muzeum-km.cz/",
+      "nazev": "Kouzlo otisku",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12111.jpg",
+      "perex": "workshop s výtvarnicí Ludmilou Vaškovou",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Muzea, výstavy, galerie",
+      "typ_id": 9,
+      "upraveno": "2026-12-17T09:37:09",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-23T14:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12072,
+      "cena": 150,
+      "cena_pozn": "",
+      "id": 22004,
+      "kino": {
+        "format": "titulky | 2D",
+        "pristupnost": "přístupné bez omezení",
+        "puvodni_nazev": "E.T. the Extra-Terrestrial",
+        "stopaz": "asi 1 hodina a 55 minut"
+      },
+      "konec": "2027-01-23T19:25:00",
+      "misto": "Kino Nadsklepí",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Milíčovo náměstí 488"
+      },
+      "misto_gps": [
+        49.296484,
+        17.391565
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
+      "nazev": "E.T. - Mimozemšťan (USA 1982)",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12072.jpg",
+      "perex": "Sci-Fi / Dobrodružný / Drama Režie: Steven Spielberg Hrají: Henry Thomas, Dee Wallace, Peter Coyote, Robert MacNaughton, Drew Barrymore a další",
+      "poznamka": "titulky",
+      "pro_deti": false,
+      "typ": "Kino",
+      "typ_id": 11,
+      "upraveno": "2026-12-08T06:43:46",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/e-t-mimozemstan",
+      "youtube": "wZNInG8kSiA",
+      "zacatek": "2027-01-23T17:30:00",
       "zdarma": false
     }
   ],
