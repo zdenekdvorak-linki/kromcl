@@ -1,55 +1,40 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-24",
+      "den": "2026-12-25",
       "menu": {},
-      "stazeno": "2026-12-24T10:22:02+00:00"
+      "stazeno": "2026-12-25T10:30:30+00:00"
     },
     "earnest": {
-      "den": "2026-12-24",
+      "den": "2026-12-25",
       "menu": {},
-      "stazeno": "2026-12-24T10:22:04+00:00"
+      "stazeno": "2026-12-25T10:30:31+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-24",
-      "menu": {},
-      "stazeno": "2026-12-24T10:22:05+00:00"
-    },
-    "nova-bohemia": {
-      "den": "2026-12-24",
-      "menu": {},
-      "stazeno": "2026-12-24T10:22:06+00:00"
-    },
-    "sladovna": {
-      "den": "2026-12-24",
+      "den": "2026-12-25",
       "menu": {
         "jidla": [
           {
-            "cena": 185,
-            "nazev": "Segedínský guláš s vepřovým žebrem, houskový knedlík (1,3,7,9)"
-          },
-          {
-            "cena": 185,
-            "nazev": "Lasagne Bolognese, rajčatová omáčka, pecorino (1,3,9)"
-          },
-          {
-            "cena": 170,
-            "nazev": "Drůbeží játra na slanině a cibulce, jasmínová rýže (7,9)"
+            "cena": null,
+            "nazev": "Svátek vánoční - státní svátek - zavřeno"
           }
         ],
-        "polevky": [
-          {
-            "cena": 35,
-            "nazev": "Bramboračka s houbami (1,7,9)"
-          }
-        ],
-        "poznamky": [
-          "pondělí 28. prosince - středa 30. prosince 2026"
-        ]
+        "polevky": [],
+        "poznamky": []
       },
+      "stazeno": "2026-12-25T10:30:32+00:00"
+    },
+    "nova-bohemia": {
+      "den": "2026-12-25",
+      "menu": {},
+      "stazeno": "2026-12-25T10:30:33+00:00"
+    },
+    "sladovna": {
+      "den": "2026-12-25",
+      "menu": {},
       "otisk": "96e54fdeb185a079",
       "otisk_od": "2026-12-24",
-      "stazeno": "2026-12-24T10:22:07+00:00"
+      "stazeno": "2026-12-25T10:30:33+00:00"
     }
   }
 }
