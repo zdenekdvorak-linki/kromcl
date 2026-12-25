@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-24T22:53:51.411249+00:00",
+  "stazeno": "2026-12-25T17:45:04.750242+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4423,31 +4423,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12112,
-      "cena": 0,
-      "cena_pozn": "Dobrovolný příspěvek",
-      "id": 22056,
-      "konec": "2026-12-24T12:00:00",
-      "misto": "",
-      "misto_adresa": {},
-      "misto_gps": [],
-      "misto_web": "",
-      "nazev": "Vánoční krmení koní",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12112.jpg",
-      "perex": "Ve stáji Spolek Farské Dvůr se letos bude konat krmeni koní na Štědrý den.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-12-18T06:51:00",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-24T09:00:00",
       "zdarma": false
     },
     {
@@ -6460,6 +6435,70 @@
       "web": "https://www.dk-kromeriz.cz/e-t-mimozemstan",
       "youtube": "wZNInG8kSiA",
       "zacatek": "2027-01-23T17:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12110,
+      "cena": 60,
+      "cena_pozn": "",
+      "id": 22052,
+      "konec": "2027-01-24T18:15:00",
+      "misto": "Zimní stadion",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Obvodová 3474"
+      },
+      "misto_gps": [
+        49.293456,
+        17.406441
+      ],
+      "misto_web": "http://www.szmk.cz/sportoviste/zimni-stadion-kromeriz/page1.html",
+      "nazev": "HK Kroměříž \"B\" – HC Uherské Hradiště / Krajská liga mužů v hokeji",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12110.jpg",
+      "perex": "Krajská liga mužů v hokeji",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Sport",
+      "typ_id": 13,
+      "upraveno": "2026-12-14T07:28:01",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.hkkm.cz",
+      "youtube": "",
+      "zacatek": "2027-01-24T16:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12068,
+      "cena": 150,
+      "cena_pozn": "zahájení předprodeje 2. 1. 2027",
+      "id": 22000,
+      "konec": "2027-01-24T20:00:00",
+      "misto": "Klub Starý pivovar",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Prusinovského 114"
+      },
+      "misto_gps": [
+        49.29772,
+        17.393386
+      ],
+      "misto_web": "http://www.dk-kromeriz.cz/24802-stary-pivovar",
+      "nazev": "Telegraf",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12068.jpg",
+      "perex": "Kapela vznikla na přelomu let 1995 - 1996 a původně se zaměřovala spíše na hraní pro sebe a pro kamarády na různých oslavách. Postupem času se však stylový záběr zužoval až se ustálil v žánru country a bluegrass music. Hudebně se skupina inspiruje především americkým bluegrassem, který vznikl ve čtyřicátých letech minulého století a vychází z původní americké hudby bílých přistěhovalců. Ročně odehraje Telegraf kolem třiceti vystoupení v různých formách - koncerty, countrybály, plesy a oslavy. Kapela také každoročně pořádá v Uherském Hradišti svůj countrybál - letos (2019) byl osmnáctý. Své hudební snažení kapela zachytila na 2 CD. První se jmenuje Mám svůj sen (2010) a druhé Cesty (2015). Na repertoáru má Telegraf známé skladby, ale jsou zařazovány i skladby méně známé či neznámé, které členové kapely a jejich přátelé opatřují vlastními texty. Vedle instrumentálních skladeb kapela zařazuje také gospely - skladby zpívané a capella - čtyřhlasé skladby bez doprovodu nástrojů. V kapele hrají a zpívají Robert Adamec (šestistrunna kytara, zpěv), Vladimír Doskočil (mandolina, zpěv), Zdeněk Hasala (pětistrunné banjo, zpěv), a Roman Rathúský (kontrabas, zpěv).",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Hudba a tanec",
+      "typ_id": 10,
+      "upraveno": "2026-12-04T07:04:18",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.dk-kromeriz.cz/telegraf-2",
+      "youtube": "",
+      "zacatek": "2027-01-24T17:00:00",
       "zdarma": false
     }
   ],
