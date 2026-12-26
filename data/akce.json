@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-25T17:45:04.750242+00:00",
+  "stazeno": "2026-12-26T09:57:41.095294+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4423,38 +4423,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11894,
-      "cena": 50,
-      "cena_pozn": "konkrétní částka vstupného není známa",
-      "id": 21777,
-      "konec": "2026-12-25T23:00:00",
-      "misto": "Kostel Nanebevzetí Panny Marie",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Riegrovo náměstí 165"
-      },
-      "misto_gps": [
-        49.297705,
-        17.395866
-      ],
-      "misto_web": "http://www.farnostpm.cz/",
-      "nazev": "Vánoční koncert Jakub Jan Ryba - Česká mše vánoční",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11894.jpg",
-      "perex": "Vánoční koncert Jakub Jan Ryba - Česká mše vánoční",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Hudba a tanec",
-      "typ_id": 10,
-      "upraveno": "2026-10-12T12:56:37",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "",
-      "youtube": "",
-      "zacatek": "2026-12-25T18:00:00",
       "zdarma": false
     },
     {
@@ -6499,6 +6467,38 @@
       "web": "https://www.dk-kromeriz.cz/telegraf-2",
       "youtube": "",
       "zacatek": "2027-01-24T17:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12100,
+      "cena": 200,
+      "cena_pozn": "",
+      "id": 22035,
+      "konec": "2027-01-25T18:30:00",
+      "misto": "Klubíčko Kroměříž",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Albertova 4062"
+      },
+      "misto_gps": [
+        49.290614,
+        17.385099
+      ],
+      "misto_web": "http://www.klubickokm.cz/",
+      "nazev": "Workshop: Kváskování aneb pečivo zdravě",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12100.jpg",
+      "perex": "Workshop vhodná pro každého, kdo rád a zdravě jí a rád by se naučil péct z kvásku.",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-10T07:19:03",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.klubickokm.cz/vzdelani-pro-rodice/",
+      "youtube": "",
+      "zacatek": "2027-01-25T16:30:00",
       "zdarma": false
     }
   ],
