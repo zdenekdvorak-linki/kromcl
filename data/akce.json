@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-26T09:57:41.095294+00:00",
+  "stazeno": "2026-12-27T00:47:43.853726+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -6499,6 +6499,38 @@
       "web": "https://www.klubickokm.cz/vzdelani-pro-rodice/",
       "youtube": "",
       "zacatek": "2027-01-25T16:30:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12095,
+      "cena": 60,
+      "cena_pozn": "",
+      "id": 22030,
+      "konec": "2027-01-26T11:00:00",
+      "misto": "Muzeum Kroměřížska",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Velké náměstí 38"
+      },
+      "misto_gps": [
+        49.299106,
+        17.392644
+      ],
+      "misto_web": "http://www.muzeum-km.cz/",
+      "nazev": "Poznej kouzlo grafiky",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12095.jpg",
+      "perex": "akce pro seniory",
+      "poznamka": "",
+      "pro_deti": false,
+      "typ": "Muzea, výstavy, galerie",
+      "typ_id": 9,
+      "upraveno": "2026-12-09T13:27:24",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "",
+      "youtube": "",
+      "zacatek": "2027-01-26T09:30:00",
       "zdarma": false
     }
   ],
