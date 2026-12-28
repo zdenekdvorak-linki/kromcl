@@ -1,0 +1,47 @@
+{
+  "body": [
+    "Kalendář pořád ukazuje prosinec a radnice už žije v roce 2027. Město Kroměříž poslalo 28. prosince 2026 do světa přání PF 2027. Novoroční achievement má tím pádem odemčený dřív než většina z nás.",
+    "Zkratka PF pochází z francouzského pour féliciter a v Česku se s ní tradičně přeje do nového roku. Trochu unc zvyk, ale pořád funguje. Ty máš do Silvestra ještě pár dní, tak checkni, komu ses letos zapomněl ozvat. Bet, Kroměříži, ať je 2027 banger."
+  ],
+  "doklad": {
+    "kontaktnich_udaju": 0,
+    "nejdelsi_shoda_slov": 2,
+    "prah_shody": 8,
+    "prekryv_slovniku": 0.083,
+    "primych_citaci": 0,
+    "verze_pojistek": "1.1",
+    "zmereno": "2026-12-28T17:48:29.591722+00:00"
+  },
+  "headline": "Radnice odemkla achievement PF 2027 ještě před Silvestrem",
+  "id": "mesto-kromeriz:a37b07d1e170dde0",
+  "image_h": 0,
+  "image_local": "",
+  "image_w": 0,
+  "model": "claude-opus-5-5",
+  "published": "2026-12-28T13:14:18+01:00",
+  "rewritten_at": "2026-12-28T17:48:29.591745+00:00",
+  "sensitivity": "volny",
+  "slug": "radnice-odemkla-achievement-pf-2027-jeste-pred-silvestrem",
+  "source": "mesto-kromeriz",
+  "source_name": "Město Kroměříž",
+  "tags": [
+    "radnice"
+  ],
+  "tldr": [
+    {
+      "emoji": "🎆",
+      "label": "What Happened",
+      "text": "Město Kroměříž poslalo 28. prosince 2026 novoroční přání PF 2027."
+    },
+    {
+      "emoji": "📜",
+      "label": "Quick Explainer",
+      "text": "PF je zkratka francouzského pour féliciter a znamená přání do nového roku."
+    },
+    {
+      "emoji": "🥂",
+      "label": "Your Move",
+      "text": "Do konce roku ti zbývá pár dní na vlastní přání pro kámoše a rodinu."
+    }
+  ]
+}
