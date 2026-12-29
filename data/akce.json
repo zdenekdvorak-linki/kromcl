@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-28T06:31:06.379818+00:00",
+  "stazeno": "2026-12-29T01:53:52.640758+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4423,75 +4423,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11996,
-      "cena": 160,
-      "cena_pozn": "zahájení předprodeje 18. 11. 2026",
-      "id": 21899,
-      "konec": "2026-12-28T19:20:00",
-      "misto": "Klub Starý pivovar",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Prusinovského 114"
-      },
-      "misto_gps": [
-        49.29772,
-        17.393386
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24802-stary-pivovar",
-      "nazev": "Tchyně na zabití",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11996.jpg",
-      "perex": "Komedie o dospělých dětech a jejich nedospělých matkách. Komedie o vztazích mezi tchyní a zetěm, snachou a tchyní, matkou a dcerou, synem a matkou, mezi mladými manžely a konečně (a hlavně) mezi tchyněmi samotnými...",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Divadlo",
-      "typ_id": 8,
-      "upraveno": "2026-11-13T16:51:34",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/tchyne-na-zabiti-3",
-      "youtube": "",
-      "zacatek": "2026-12-28T18:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 12015,
-      "cena": 180,
-      "cena_pozn": "3D: 190 Kč",
-      "id": 21929,
-      "kino": {
-        "format": "titulky | 2D",
-        "pristupnost": "nevhodné pro nezletilé osoby do 12 let",
-        "stopaz": "asi 2 hodiny a 50 minut"
-      },
-      "konec": "2026-12-28T21:50:00",
-      "misto": "Kino Nadsklepí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Milíčovo náměstí 488"
-      },
-      "misto_gps": [
-        49.296484,
-        17.391565
-      ],
-      "misto_web": "http://www.dk-kromeriz.cz/24801-nadsklepi",
-      "nazev": "Avengers: Doomsday (USA 2026)",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12015.jpg",
-      "perex": "NA TUTO PROJEKCI JE NUTNO POUŽITÍ 3D BRÝLÍ – standardní typ: CinemaNext 3D glasses.",
-      "poznamka": "titulky",
-      "pro_deti": false,
-      "typ": "Kino",
-      "typ_id": 11,
-      "upraveno": "2026-11-18T07:22:39",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/avengers-doomsday",
-      "youtube": "gVndBKAeoYM",
-      "zacatek": "2026-12-28T19:00:00",
       "zdarma": false
     },
     {
@@ -6493,6 +6424,38 @@
       "web": "https://www.dk-kromeriz.cz/5p-lubose-pospisila",
       "youtube": "",
       "zacatek": "2027-01-27T19:00:00",
+      "zdarma": false
+    },
+    {
+      "akce_id": 12113,
+      "cena": 0,
+      "cena_pozn": "Zdarma pro členy A3V, ostatní 10,-.",
+      "id": 22057,
+      "konec": "2027-01-28T16:00:00",
+      "misto": "Knihovna Kroměřížska",
+      "misto_adresa": {
+        "mesto": "Kroměříž",
+        "psc": "767 01",
+        "ulice": "Slovanské náměstí 3920"
+      },
+      "misto_gps": [
+        49.292074,
+        17.395305
+      ],
+      "misto_web": "http://www.knihkm.cz/",
+      "nazev": "Zajímavosti Sala Terreny aneb Povídání nejen o ametystech",
+      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12113.jpg",
+      "perex": "Přednáška zámeckého knihovníka Cyrila Měsíce.",
+      "poznamka": "",
+      "pro_deti": true,
+      "typ": "Přednášky a besedy",
+      "typ_id": 12,
+      "upraveno": "2026-12-18T06:50:18",
+      "vicedenni": false,
+      "vstupenky": "",
+      "web": "https://www.knihkm.cz/kalendar-akci.html",
+      "youtube": "",
+      "zacatek": "2027-01-28T15:00:00",
       "zdarma": false
     }
   ],
