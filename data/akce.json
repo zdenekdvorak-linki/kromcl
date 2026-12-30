@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-30T06:24:59.900486+00:00",
+  "stazeno": "2026-12-30T21:23:14.490677+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4752,10 +4752,10 @@
       "pro_deti": false,
       "typ": "Přednášky a besedy",
       "typ_id": 12,
-      "upraveno": "2026-12-09T10:06:46",
+      "upraveno": "2026-12-30T12:50:06",
       "vicedenni": false,
       "vstupenky": "",
-      "web": "",
+      "web": "https://www.muzeum-km.cz/",
       "youtube": "",
       "zacatek": "2027-01-07T17:00:00",
       "zdarma": false
