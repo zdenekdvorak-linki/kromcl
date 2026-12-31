@@ -1,77 +1,31 @@
 {
   "podniky": {
     "beer-bowl": {
-      "den": "2026-12-29",
+      "den": "2026-12-31",
       "menu": {},
-      "stazeno": "2026-12-29T09:34:42+00:00"
+      "stazeno": "2026-12-31T10:54:00+00:00"
     },
     "earnest": {
-      "den": "2026-12-29",
+      "den": "2026-12-31",
       "menu": {},
-      "stazeno": "2026-12-29T09:34:44+00:00"
+      "stazeno": "2026-12-31T10:54:02+00:00"
     },
     "kozlovna-oskol": {
-      "den": "2026-12-29",
-      "menu": {
-        "jidla": [
-          {
-            "cena": 149,
-            "nazev": "Bramborový guláš s uzeninou, chléb"
-          },
-          {
-            "cena": 179,
-            "nazev": "Pečené vepřové koleno s vepřovou krkovičkou, zelí, knedlík"
-          },
-          {
-            "cena": 199,
-            "nazev": "Filírovaný kuřecí steak s čedarovým přelivem, hranolky"
-          }
-        ],
-        "polevky": [
-          {
-            "cena": 20,
-            "nazev": "Kulajda"
-          }
-        ],
-        "poznamky": []
-      },
-      "stazeno": "2026-12-29T09:34:44+00:00"
+      "den": "2026-12-31",
+      "menu": {},
+      "stazeno": "2026-12-31T10:54:04+00:00"
     },
     "nova-bohemia": {
-      "den": "2026-12-29",
+      "den": "2026-12-31",
       "menu": {},
-      "stazeno": "2026-12-29T09:34:45+00:00"
+      "stazeno": "2026-12-31T10:54:37+00:00"
     },
     "sladovna": {
-      "den": "2026-12-29",
-      "menu": {
-        "jidla": [
-          {
-            "cena": 185,
-            "nazev": "Segedínský guláš s vepřovým žebrem, houskový knedlík (1,3,7,9)"
-          },
-          {
-            "cena": 185,
-            "nazev": "Lasagne Bolognese, rajčatová omáčka, pecorino (1,3,7,9)"
-          },
-          {
-            "cena": 170,
-            "nazev": "Drůbeží játra na slanině a cibulce, jasmínová rýže (7,9)"
-          }
-        ],
-        "polevky": [
-          {
-            "cena": 35,
-            "nazev": "Bramboračka s houbami (1,7,9)"
-          }
-        ],
-        "poznamky": [
-          "pondělí 28. prosince - středa 30. prosince 2026"
-        ]
-      },
+      "den": "2026-12-31",
+      "menu": {},
       "otisk": "ffe95617ed5bc1f1",
       "otisk_od": "2026-12-29",
-      "stazeno": "2026-12-29T09:34:46+00:00"
+      "stazeno": "2026-12-31T10:54:38+00:00"
     }
   }
 }
