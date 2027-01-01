@@ -4231,7 +4231,7 @@
       "web": "https://www.kcarkada.cz/"
     }
   },
-  "stazeno": "2026-12-31T10:53:57.847234+00:00",
+  "stazeno": "2027-01-01T00:34:16.549670+00:00",
   "terminy": [
     {
       "akce_id": 11116,
@@ -4330,38 +4330,6 @@
       "zdarma": false
     },
     {
-      "akce_id": 12059,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21991,
-      "konec": "2026-12-31T00:00:00",
-      "misto": "Flow yoga studio",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Ztracená 68"
-      },
-      "misto_gps": [
-        49.299527,
-        17.39467
-      ],
-      "misto_web": "https://www.flow-yoga.cz",
-      "nazev": "JÓGA NA ZKOUŠKU ve FLOW YOGA STUDIU",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/12059.jpg",
-      "perex": "první návštěva zdarma",
-      "poznamka": "",
-      "pro_deti": false,
-      "typ": "Sport",
-      "typ_id": 13,
-      "upraveno": "2026-12-04T07:05:17",
-      "vicedenni": true,
-      "vstupenky": "",
-      "web": "https://www.flow-yoga.cz",
-      "youtube": "",
-      "zacatek": "2026-12-03T00:00:00",
-      "zdarma": false
-    },
-    {
       "akce_id": 11981,
       "cena": 0,
       "cena_pozn": "",
@@ -4423,38 +4391,6 @@
       "web": "https://www.dk-kromeriz.cz/momentky-a-momenty",
       "youtube": "",
       "zacatek": "2026-12-10T00:00:00",
-      "zdarma": false
-    },
-    {
-      "akce_id": 11985,
-      "cena": 0,
-      "cena_pozn": "",
-      "id": 21888,
-      "konec": "2026-12-31T20:00:00",
-      "misto": "Hanácké náměstí",
-      "misto_adresa": {
-        "mesto": "Kroměříž",
-        "psc": "767 01",
-        "ulice": "Hanácké náměstí"
-      },
-      "misto_gps": [
-        49.293428,
-        17.389753
-      ],
-      "misto_web": "",
-      "nazev": "Silvestr 2026",
-      "obrazek": "https://opendata.mesto-kromeriz.cz/akce/images/events/11985.jpg",
-      "perex": "Silvestrovský program s laser show a kapelou Polygon.",
-      "poznamka": "",
-      "pro_deti": true,
-      "typ": "Zábava",
-      "typ_id": 14,
-      "upraveno": "2026-11-11T10:41:42",
-      "vicedenni": false,
-      "vstupenky": "",
-      "web": "https://www.dk-kromeriz.cz/silvestr-2026",
-      "youtube": "",
-      "zacatek": "2026-12-31T18:00:00",
       "zdarma": false
     },
     {
